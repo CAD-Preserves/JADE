@@ -1,0 +1,505 @@
+{
+  "stem": "mongol_empire_and_qing_mongolia",
+  "valid_pdfs": [
+    "b_ntgen_2016_climatic_and_environmental_aspec.pdf",
+    "cao_shuji_2001_zhongguo_renkou_shi_vol5.pdf",
+    "cosmo_2021_climate_and_environmental_contex.pdf",
+    "cosmo_2024_climate_variability_and_medieval.pdf",
+    "franklin_2023_archaeology_of_the_silk_road_chall.pdf",
+    "honichud_2022_on_the_mongolian_ovog.pdf",
+    "mills_2019_the_effects_of_regime_changes_st.pdf",
+    "n_rsaikhan_2025_buddhist_practices_among_the_als.pdf",
+    "paper_2025_vi_19_21_2023_2025.pdf",
+    "seddon_2009_the_writings_of_general_lu_relig.pdf",
+    "shuji_cao_the_population_history_of_china_1368_195.pdf",
+    "shultz_2019_modeling_environmental_variabili.pdf",
+    "struck_2022_central_mongolian_lake_sediments.pdf",
+    "teneg_2024_the_reintroduction_of_the_mongol.pdf",
+    "ujeed_2015_establishment_of_the_mergen_trad.pdf",
+    "vasyutin_2026_origins_of_mongolian_urbanization_.pdf",
+    "wu_songdi_2000_zhongguo_renkou_shi_vol3.pdf",
+    "zou_2024_disease_climate_environment_and_.pdf"
+  ],
+  "bib_entries": [
+    {
+      "key": "Bemmann2020Karakorum",
+      "authors": "Jan H. Bemmann and Susanne Reichert",
+      "title": "Karakorum, the first capital of the Mongol world empire: an imperial city in a non-urban society",
+      "journal": "Asian Archaeology",
+      "year": "2020",
+      "doi": "10.1007/s41826-020-00039-x",
+      "url": "https://doi.org/10.1007/s41826-020-00039-x",
+      "has_pdf": false
+    },
+    {
+      "key": "Tolnai2026Tracing",
+      "authors": "Katalin Tolnai and Jan H. Bemmann",
+      "title": "Tracing a Changing River: Reconstructing the Orkhon Landscape of Karakorum (Mongolia) through Historical Cartography",
+      "journal": "Landscapes",
+      "year": "2026",
+      "doi": "10.1080/14662035.2026.2746189",
+      "url": "https://doi.org/10.1080/14662035.2026.2746189",
+      "has_pdf": false
+    },
+    {
+      "key": "Kradin2018Heritage",
+      "authors": "Nikolay Nikolaevich Kradin and Крадин Николай Петрович",
+      "title": "Heritage of Mongols: The Story of a Russian Orthodox Church in Transbaikalia",
+      "journal": "International Journal of Historical Archaeology",
+      "year": "2018",
+      "doi": "10.1007/s10761-018-0472-3",
+      "url": "https://doi.org/10.1007/s10761-018-0472-3",
+      "has_pdf": false
+    },
+    {
+      "key": "Vasyutin2026Origins",
+      "authors": "Sergey A. Vasyutin",
+      "title": "Origins of Mongolian Urbanization and the Role of Towns in the Golden Horde",
+      "journal": "Golden Horde Review",
+      "year": "2026",
+      "doi": "10.22378/2313-6197.2026-14-1.19-36",
+      "url": "https://doi.org/10.22378/2313-6197.2026-14-1.19-36",
+      "has_pdf": true
+    },
+    {
+      "key": "Franklin2023Archaeology",
+      "authors": "Kathryn J. Franklin",
+      "title": "Archaeology of the Silk Road: Challenges of Scale and Storytelling",
+      "journal": "Journal of Archaeological Research",
+      "year": "2023",
+      "doi": "10.1007/s10814-023-09188-w",
+      "url": "https://eprints.bbk.ac.uk/id/eprint/49684/1/Franklin_JARE_SilkRoad_Final_biron.pdf",
+      "has_pdf": true
+    },
+    {
+      "key": "Wright2025Zuun",
+      "authors": "Joshua Wright and Lance Pursey and Sarah Pleuger-Dreibrodt and Anna Misterkiewicz and Batdalai Byambatsuren and Emilie Jean Green",
+      "title": "Zuun Baruun Kherem, a medieval Eurasian center in Eastern Mongolia",
+      "journal": "Asian Archaeology",
+      "year": "2025",
+      "doi": "10.1007/s41826-025-00113-2",
+      "url": "https://doi.org/10.1007/s41826-025-00113-2",
+      "has_pdf": false
+    },
+    {
+      "key": "Anon2021Study",
+      "authors": "Миягашев Денис Алексеевич and Базаров Биликто Александрович and Ярослав Витальевич Дикий",
+      "title": "ПРИМЕНЕНИЕ МЕТОДА ДИСТАНЦИОННОГО ЗОНДИРОВАНИЯ ЗЕМЛИ ДЛЯ ПОИСКА ФОРТИФИЦИРОВАННЫХ ОБЪЕКТОВ НА ТЕРРИТОРИИ МОНГОЛИИ И ЗАПАДНОГО ЗАБАЙКАЛЬЯ",
+      "journal": "Археология Евразийских степей",
+      "year": "2021",
+      "doi": "10.24852/2587-6112.2021.4.80.95",
+      "url": "https://doi.org/10.24852/2587-6112.2021.4.80.95",
+      "has_pdf": false
+    },
+    {
+      "key": "Hayashi2011Trends",
+      "authors": "Toshio Hayashi",
+      "title": "Trends in Central Eurasian Archeology since the Late 1980s",
+      "journal": "Institutional Repositories DataBase (IRDB)",
+      "year": "2011",
+      "doi": "",
+      "url": "https://toyo-bunko.repo.nii.ac.jp/records/3742",
+      "has_pdf": false
+    },
+    {
+      "key": "S2026Spatial",
+      "authors": "Mu S and Zhen J and Xi C",
+      "title": "Spatial and temporal pattern evolution and driving characteristics of rural settlements in Xilingol League from 1915 to 1980",
+      "journal": "PloS one",
+      "year": "2026",
+      "doi": "10.1371/journal.pone.0336034",
+      "url": "https://doi.org/10.1371/journal.pone.0336034",
+      "has_pdf": false
+    },
+    {
+      "key": "L2026Genomic",
+      "authors": "Yuan L and Niu C and Chen S and Chen Q and Wu S and Cui W",
+      "title": "Genomic Epidemiology and Antimicrobial Susceptibility of Human Brucellosis — Shenzhen City, Guangdong Province, China, 2005–2024",
+      "journal": "China CDC weekly",
+      "year": "2026",
+      "doi": "",
+      "url": "https://europepmc.org/article/PMC/PMC13673392",
+      "has_pdf": false
+    },
+    {
+      "key": "J2026Pathogenic",
+      "authors": "Hu J and Zhang L and Guo C and Wang G and Cai H and Yang Y",
+      "title": "Pathogenic characterization and genome-wide evolutionary analysis of Bacillus anthracis from a cutaneous anthrax case in Inner Mongolia, China",
+      "journal": "BMC microbiology",
+      "year": "2026",
+      "doi": "10.1186/s12866-026-05156-8",
+      "url": "https://doi.org/10.1186/s12866-026-05156-8",
+      "has_pdf": false
+    },
+    {
+      "key": "TT2026Pollen",
+      "authors": "Ma TT and Yang MR and Cheng ZL and Wang XD and Shan GL and Hu YD",
+      "title": "Pollen-induced allergic rhinitis in the central region of Inner Mongolia, China: prevalence, risk factors, and regional characteristics",
+      "journal": "Frontiers in allergy",
+      "year": "2026",
+      "doi": "10.3389/falgy.2026.1800197",
+      "url": "https://doi.org/10.3389/falgy.2026.1800197",
+      "has_pdf": false
+    },
+    {
+      "key": "W2026Prevalence",
+      "authors": "Wei W and Bian P and An L and Shi R and Jiao D and Sa R",
+      "title": "Prevalence and Associated Factors of \\&lt;i\\&gt;Borrelia burgdorferi\\&lt;/i\\&gt; Sensu Lato Exposure in Humans and Infection in Questing \\&lt;i\\&gt;Ixodes\\&lt;/i\\&gt; Ticks in China: A Systematic Review and Meta-Analysis",
+      "journal": "Microorganisms",
+      "year": "2026",
+      "doi": "10.3390/microorganisms14071563",
+      "url": "https://doi.org/10.3390/microorganisms14071563",
+      "has_pdf": false
+    },
+    {
+      "key": "L2026Novel",
+      "authors": "Yuan L and Zhang N and Yuan M and Xu J and Liu Z and Li Z",
+      "title": "Novel Species Diversity in China's Northeastern Border Region",
+      "journal": "Viruses",
+      "year": "2026",
+      "doi": "10.3390/v18070735",
+      "url": "https://doi.org/10.3390/v18070735",
+      "has_pdf": false
+    },
+    {
+      "key": "JW2026Sloss",
+      "authors": "Yu JW and Yan YZ and Zhang Q",
+      "title": "The SLOSS debate in fragmented grasslands: A multi-dimensional biodiversity perspective",
+      "journal": "Plant diversity",
+      "year": "2026",
+      "doi": "10.1016/j.pld.2025.10.006",
+      "url": "https://doi.org/10.1016/j.pld.2025.10.006",
+      "has_pdf": false
+    },
+    {
+      "key": "Y2026Following",
+      "authors": "Ding Y and Zhu J and Ma J and Festa M",
+      "title": "Following Camels Between Bone and Culture: Camel-Human Interactions in China from the Neolithic to the Late Imperial Period",
+      "journal": "Animals : an open access journal from MDPI",
+      "year": "2026",
+      "doi": "10.3390/ani16050772",
+      "url": "https://doi.org/10.3390/ani16050772",
+      "has_pdf": false
+    },
+    {
+      "key": "Q2026Longitudinal",
+      "authors": "Song Q and Yang W and Du Z and Wang D and Wen X and Liu J",
+      "title": "Longitudinal brain dynamics and prediction of craving changes in individuals with methamphetamine use disorder",
+      "journal": "Translational psychiatry",
+      "year": "2026",
+      "doi": "10.1038/s41398-026-04401-y",
+      "url": "https://doi.org/10.1038/s41398-026-04401-y",
+      "has_pdf": false
+    },
+    {
+      "key": "T2026Impact",
+      "authors": "Chen T and Niu Y and Pan Y and Zhang X and Liu L and Pang S",
+      "title": "Impact of Manufacturing Stages and Processing Scales on the Microbial Profile of Hurood",
+      "journal": "Foods (Basel, Switzerland)",
+      "year": "2026",
+      "doi": "10.3390/foods15132261",
+      "url": "https://doi.org/10.3390/foods15132261",
+      "has_pdf": false
+    },
+    {
+      "key": "T2026Prevalence",
+      "authors": "Zhang T and Li J and Hai Y and Wang Z and Wang M and Wang Y",
+      "title": "Prevalence and detection of \\&lt;i\\&gt;Brucella\\&lt;/i\\&gt; infection in people with fever of unknown origin in Inner Mongolia, China",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "year": "2026",
+      "doi": "10.3389/fcimb.2026.1838461",
+      "url": "https://doi.org/10.3389/fcimb.2026.1838461",
+      "has_pdf": false
+    },
+    {
+      "key": "Y2026Multi",
+      "authors": "Wang Y and Han X and Zhang Y and Wu X and Li L",
+      "title": "Multi-Objective Optimization of Nitrogen Management for Oat Production in the Agro-Pastoral Ecotone of China Using NSGA-II to Balance Yield, Quality, Nitrogen Use Efficiency and Environmental Sustainability",
+      "journal": "Plants (Basel, Switzerland)",
+      "year": "2026",
+      "doi": "10.3390/plants15203127",
+      "url": "https://doi.org/10.3390/plants15203127",
+      "has_pdf": false
+    },
+    {
+      "key": "X2026Policy",
+      "authors": "Zhang X and Yuan X and Liu H",
+      "title": "Can policy participation behavior improve the production efficiency of grassland and animal husbandry: A test based on the threshold effect perceived by herdsmen",
+      "journal": "PloS one",
+      "year": "2026",
+      "doi": "10.1371/journal.pone.0339538",
+      "url": "https://doi.org/10.1371/journal.pone.0339538",
+      "has_pdf": false
+    },
+    {
+      "key": "X2026Multiscale",
+      "authors": "Jia X and Wei W and Zhang Z and Zhang L and Bai L and Shi R",
+      "title": "Multiscale epidemiology of gastrointestinal nematode infections in small ruminants: field evidence from Inner Mongolia and a national meta-analysis in China",
+      "journal": "BMC veterinary research",
+      "year": "2026",
+      "doi": "10.1186/s12917-026-05738-8",
+      "url": "https://doi.org/10.1186/s12917-026-05738-8",
+      "has_pdf": false
+    },
+    {
+      "key": "R2026Synergistic",
+      "authors": "Geng R and Liu Y and Yang H and Yuan S and Fu H",
+      "title": "Synergistic pollution-climate-host interactions drive nonlinear flea dynamics on Mongolian gerbils",
+      "journal": "BMC veterinary research",
+      "year": "2026",
+      "doi": "10.1186/s12917-026-05454-3",
+      "url": "https://doi.org/10.1186/s12917-026-05454-3",
+      "has_pdf": false
+    },
+    {
+      "key": "C2026Incidence",
+      "authors": "Lv C and Zhao M and Meng Q and Lv Z and Xia X and Xing J",
+      "title": "Incidence and risk factors of LUTS associated with benign prostatic hyperplasia among Chinese men: findings from the CHARLS cohort",
+      "journal": "Scientific reports",
+      "year": "2026",
+      "doi": "10.1038/s41598-026-39227-7",
+      "url": "https://doi.org/10.1038/s41598-026-39227-7",
+      "has_pdf": false
+    },
+    {
+      "key": "ZC2026Systematic",
+      "authors": "Gao ZC and Shuai LY and Wang LQ and Xu MY and Yu D and Liu ZT",
+      "title": "A Systematic Review of the Relationship Between Host Personality Traits and Parasitic Infection",
+      "journal": "Biology",
+      "year": "2026",
+      "doi": "10.3390/biology15060490",
+      "url": "https://doi.org/10.3390/biology15060490",
+      "has_pdf": false
+    },
+    {
+      "key": "Z2026Whole",
+      "authors": "Niyazbekova Z and Gao CY and Makhanbetuly N and Kassen K and Xu Y and Baimirzayev B",
+      "title": "Whole-Genome Sequencing Reveals Population Structure, Genetic Diversity, and Selection Signatures in Kazakh Dromedary and Bactrian Camels",
+      "journal": "Animals : an open access journal from MDPI",
+      "year": "2026",
+      "doi": "10.3390/ani16172793",
+      "url": "https://doi.org/10.3390/ani16172793",
+      "has_pdf": false
+    },
+    {
+      "key": "F2025Impact",
+      "authors": "Ju F and Ouyang W and Zhang C and Zhang J",
+      "title": "Impact of the grassland ecological compensation policy on pastoral production efficiency-evidence from pastoral China",
+      "journal": "PloS one",
+      "year": "2025",
+      "doi": "10.1371/journal.pone.0330059",
+      "url": "https://doi.org/10.1371/journal.pone.0330059",
+      "has_pdf": false
+    },
+    {
+      "key": "J2026Unique",
+      "authors": "Erdenechuluun J and Gombojav B and Batsaikhan T and Lu Y and Danshiitsoodol N and Makhbal Z",
+      "title": "A Unique SLC26A4 Mutation Spectrum in a Mongolian Enlarged Vestibular Aqueduct Cohort via Whole-Exome Sequencing: A Preliminary Study",
+      "journal": "International journal of molecular sciences",
+      "year": "2026",
+      "doi": "",
+      "url": "https://europepmc.org/article/PMC/PMC13300661",
+      "has_pdf": false
+    },
+    {
+      "key": "K2026Ranking",
+      "authors": "Liu K and Batunacun and Mei Y and Feng Y and Guo R and An C",
+      "title": "Ranking land degradation drivers in eastern Inner Mongolia using partial order theory and Hasse diagram analysis",
+      "journal": "Scientific reports",
+      "year": "2026",
+      "doi": "10.1038/s41598-026-47280-5",
+      "url": "https://doi.org/10.1038/s41598-026-47280-5",
+      "has_pdf": false
+    },
+    {
+      "key": "J2026Foodways",
+      "authors": "Chen J and Craig OE and Chunag A and Lucquin A and Lundy J and Carretero LG",
+      "title": "Foodways of “The Wall People”: Organic Residue Analysis and Scanning Electron Microscopy of the Pottery Assemblages from the Long-Wall System in Mongolia",
+      "journal": "Scholarly Publication",
+      "year": "2026",
+      "doi": "10.21203/rs.3.rs-10553724/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-10553724/v1",
+      "has_pdf": false
+    },
+    {
+      "key": "M2025Bioavailable",
+      "authors": "Le Corre M and Douville E and Dapoigny A and Tran KV and Turbat T and Enkhbayar G",
+      "title": "A bioavailable 87Sr/86Sr isoscape of Mongolia: Implications for the reconstruction of past human and animal mobility",
+      "journal": "PloS one",
+      "year": "2025",
+      "doi": "10.1371/journal.pone.0336327",
+      "url": "https://doi.org/10.1371/journal.pone.0336327",
+      "has_pdf": false
+    },
+    {
+      "key": "A2026Genomes",
+      "authors": "Askapuli A and Kanzawa-Kiriyama H and Kakuda T and Kassenali A and Yessen S and Schamiloglu U",
+      "title": "Genomes of the Golden Horde elites and their implications for the rulers of the Mongol Empire",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": "2026",
+      "doi": "10.1073/pnas.2531003123",
+      "url": "https://doi.org/10.1073/pnas.2531003123",
+      "has_pdf": false
+    },
+    {
+      "key": "Z2026Microbial",
+      "authors": "Namsaraev Z and Nanzatov B and Kozlova A and Barkhutova D and Izotova A and Vlaskina A",
+      "title": "Microbial diversity and production of milk spirit using traditional Buryat fermentation and distillation technologies",
+      "journal": "Scientific reports",
+      "year": "2026",
+      "doi": "10.1038/s41598-026-45709-5",
+      "url": "https://doi.org/10.1038/s41598-026-45709-5",
+      "has_pdf": false
+    },
+    {
+      "key": "W2026Drought",
+      "authors": "Yue W and Chen F and Solomina O and Esper J and Davi NK and Büntgen U",
+      "title": "Drought facilitated the westward expansion of the Mongol Empire in the 1230s",
+      "journal": "Fundamental research",
+      "year": "2026",
+      "doi": "10.1016/j.fmre.2025.08.010",
+      "url": "https://doi.org/10.1016/j.fmre.2025.08.010",
+      "has_pdf": false
+    },
+    {
+      "key": "M2025Transboundary",
+      "authors": "Giangaspero M and Al Mahdhouri S and Al Bulushi S and Al-Ghafri MK and Turno P",
+      "title": "Transboundary Diseases and One Health Approach Implications for Global Health Threats, with Particular Interest in Conservation and Bioterrorism",
+      "journal": "Pathogens (Basel, Switzerland)",
+      "year": "2025",
+      "doi": "10.3390/pathogens14121193",
+      "url": "https://doi.org/10.3390/pathogens14121193",
+      "has_pdf": false
+    },
+    {
+      "key": "DR2019Modeling",
+      "authors": "Shultz DR and Costopoulos A",
+      "title": "Modeling environmental variability and network formation among pastoral nomadic households: Implications for the rise of the Mongol Empire",
+      "journal": "PloS one",
+      "year": "2019",
+      "doi": "10.1371/journal.pone.0223677",
+      "url": "https://doi.org/10.1371/journal.pone.0223677",
+      "has_pdf": true
+    },
+    {
+      "key": "Seddon2009Writings",
+      "authors": "Alice W. Seddon",
+      "title": "The Writings of General Lu: Religion and Rule in Khalkha Mongolia at the Turn of the 20th Century",
+      "journal": "IUScholarWorks (Indiana University)",
+      "year": "2009",
+      "doi": "",
+      "url": "http://hdl.handle.net/2022/14657",
+      "has_pdf": true
+    },
+    {
+      "key": "nrsaikhan2025Buddhist",
+      "authors": "Tsogto Önörsaikhan",
+      "title": "Buddhist Practices among the Alshaa Khalkhas from the 1920s to the present day",
+      "journal": "Scholarly Publication",
+      "year": "2025",
+      "doi": "10.22353/prs20251.7",
+      "url": "https://doi.org/10.22353/prs20251.7",
+      "has_pdf": true
+    },
+    {
+      "key": "Anon2025Study",
+      "authors": "Тумэндэмбэрэл Сайнжаргал",
+      "title": "ҮНДЭСНИЙ ТӨВ АРХИВЫН САН ХӨМРӨГ ДЭХ ТҮШЭЭТ ЗАСАГ ГҮН БАЛДАРДОРЖИЙН ЗАХИДЛЫН МЭДЭЭГ МӨШГӨХ НЬ // Культурное наследие монголов: Рукописные и архивные собрания. Сборник докладов VI международной научной конференции. 19-21 апреля 2023 г. Улаанбаатар, Монголия. УБ- СПб., 2025 г.",
+      "journal": "National repository of research data in engineering",
+      "year": "2025",
+      "doi": "10.48612/ivrran/v41k-hut9-mxeg",
+      "url": "https://doi.org/10.48612/ivrran/v41k-hut9-mxeg",
+      "has_pdf": true
+    },
+    {
+      "key": "Teneg2024Reintroduction",
+      "authors": "Terigele Teneg",
+      "title": "The Reintroduction of the Mongolian Script in Mongolia",
+      "journal": "Central Asiatic Journal",
+      "year": "2024",
+      "doi": "10.13173/caj.66.1-2.169",
+      "url": "https://www.repository.cam.ac.uk/handle/1810/377081",
+      "has_pdf": true
+    },
+    {
+      "key": "Mills2019Effects",
+      "authors": "Paul Mills and Helen Ware and Brian Denman",
+      "title": "The effects of regime changes – study of recent political history of Mongolia since the fall of Communism",
+      "journal": "RUNE (Research UNE)",
+      "year": "2019",
+      "doi": "",
+      "url": "https://hdl.handle.net/1959.11/57373",
+      "has_pdf": true
+    },
+    {
+      "key": "Honichud2022Mongolian",
+      "authors": "Geriletu Honichud",
+      "title": "On The Mongolian Ovog",
+      "journal": "Ази судлал",
+      "year": "2022",
+      "doi": "10.22353/asinmongolia.v1i1.966",
+      "url": "http://dx.doi.org/10.22353/asinmongolia.v1i1.966",
+      "has_pdf": true
+    },
+    {
+      "key": "Ujeed2015Establishment",
+      "authors": "Uranchimeg Ujeed",
+      "title": "Establishment of the Mergen Tradition of Mongolian Buddhism",
+      "journal": "Oxford University Press eBooks",
+      "year": "2015",
+      "doi": "10.1093/acprof:oso/9780199958641.003.0006",
+      "url": "https://www.repository.cam.ac.uk/handle/1810/339875",
+      "has_pdf": true
+    },
+    {
+      "key": "Cosmo2021Climate",
+      "authors": "Nicola Di Cosmo and Sebastian Wagner and Ulf Büntgen",
+      "title": "Climate and environmental context of the Mongol invasion of Syria and defeat at ‘Ayn Jālūt (1258–1260 CE)",
+      "journal": "Erdkunde",
+      "year": "2021",
+      "doi": "10.3112/erdkunde.2021.02.02",
+      "url": "https://doi.org/10.3112/erdkunde.2021.02.02",
+      "has_pdf": true
+    },
+    {
+      "key": "Cosmo2024Climate",
+      "authors": "Nicola Di Cosmo",
+      "title": "Climate Variability and Medieval Nomadic Empires: Notes from Case Studies",
+      "journal": "Medieval Worlds",
+      "year": "2024",
+      "doi": "10.1553/medievalworlds_no21_2024s32",
+      "url": "https://doi.org/10.1553/medievalworlds_no21_2024s32",
+      "has_pdf": true
+    },
+    {
+      "key": "Bntgen2016Climatic",
+      "authors": "Ulf Büntgen and Nicola Di Cosmo",
+      "title": "Climatic and environmental aspects of the Mongol withdrawal from Hungary in 1242 CE",
+      "journal": "Scientific Reports",
+      "year": "2016",
+      "doi": "10.1038/srep25606",
+      "url": "https://doi.org/10.1038/srep25606",
+      "has_pdf": true
+    },
+    {
+      "key": "Struck2022Central",
+      "authors": "Julian Struck and Marcel Bliedtner and Paul Strobel and William Timothy Treal Taylor and Sophie Biskop and Birgit Plessen",
+      "title": "Central Mongolian lake sediments reveal new insights on climate change and equestrian empires in the Eastern Steppes",
+      "journal": "Scientific Reports",
+      "year": "2022",
+      "doi": "10.1038/s41598-022-06659-w",
+      "url": "https://doi.org/10.1038/s41598-022-06659-w",
+      "has_pdf": true
+    },
+    {
+      "key": "Zou2024Disease",
+      "authors": "Yi Zou and Jianquan Cheng and Mark P. Cresswell and Jonathan G. A. Lageard",
+      "title": "Disease, climate, environment and the fortunes of Buddhism during the Tibetan Empire 618–842 CE",
+      "journal": "Erdkunde",
+      "year": "2024",
+      "doi": "10.3112/erdkunde.2024.03.02",
+      "url": "https://doi.org/10.3112/erdkunde.2024.03.02",
+      "has_pdf": true
+    }
+  ]
+}

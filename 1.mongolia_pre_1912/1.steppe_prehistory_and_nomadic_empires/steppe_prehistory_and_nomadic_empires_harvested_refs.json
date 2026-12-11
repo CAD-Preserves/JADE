@@ -1,0 +1,555 @@
+{
+  "stem": "steppe_prehistory_and_nomadic_empires",
+  "valid_pdfs": [
+    "almathen_2016_ancient_and_modern_dna_reveal_dy.pdf",
+    "arena_2017_agro_pastoral_diets_in_southern_.pdf",
+    "bennett_2017_taming_the_late_quaternary_phylo.pdf",
+    "chen_2026_broad_spectrum_subsistence_facil.pdf",
+    "ganbaatar_2023_issue_of_anomalous_names_of_arch.pdf",
+    "haak_2015_massive_migration_from_the_stepp.pdf",
+    "jeong_2018_bronze_age_population_dynamics_a.pdf",
+    "jeong_2020_a_dynamic_6_000_year_genetic_his.pdf",
+    "lerch_2022_holocene_vegetation_reconstructi.pdf",
+    "schulte_2022_larix_species_range_dynamics_in_.pdf",
+    "sun_2025_multi_proxy_investigations_of_su.pdf",
+    "taylor_2019_investigating_reindeer_pastorali.pdf",
+    "taylor_2019_radiocarbon_dating_and_cultural_.pdf",
+    "taylor_2020_early_pastoral_economies_and_her.pdf",
+    "ventresca_2022_the_spread_of_herds_and_horses_i.pdf",
+    "willekes_2013_from_steppe_to_stable_horses_and.pdf",
+    "zhang_2021_pastoralism_and_millet_cultivati.pdf",
+    "zhang_2025_genomic_evidence_for_the_holocen.pdf"
+  ],
+  "bib_entries": [
+    {
+      "key": "J2025Slab",
+      "authors": "Lee J and Brosseder U and Moon H and Stahl R and Semerau L and Gantulga JO",
+      "title": "Slab Grave expansion disrupted long co-existence of distinct Bronze Age herders in central Mongolia",
+      "journal": "Nature communications",
+      "year": "2025",
+      "doi": "10.1038/s41467-025-63789-1",
+      "url": "https://doi.org/10.1038/s41467-025-63789-1",
+      "has_pdf": false
+    },
+    {
+      "key": "K2026Ancient",
+      "authors": "Brunson K and Witt KE and Monge S and Williams S and Singleton R and Peede D",
+      "title": "Ancient Mongolian aurochs and cattle genomes reveal population shifts associated with the expansion of herding",
+      "journal": "iScience",
+      "year": "2026",
+      "doi": "10.1016/j.isci.2026.117409",
+      "url": "https://doi.org/10.1016/j.isci.2026.117409",
+      "has_pdf": false
+    },
+    {
+      "key": "M2026Genetic",
+      "authors": "Kusliy MА and Yurlova AA and Vorobyeva NV and Proskuryakova AA and Demin MA and Sitnikov SM",
+      "title": "Genetic diversity of horses of the Sargarinsko-Alexeevskaya and Irmen cultures of the Ob-Irtysh region of Western Siberia and their genetic proximity to modern horses of indigenous breeds",
+      "journal": "Vavilovskii zhurnal genetiki i selektsii",
+      "year": "2026",
+      "doi": "10.18699/vjgb-26-49",
+      "url": "https://doi.org/10.18699/vjgb-26-49",
+      "has_pdf": false
+    },
+    {
+      "key": "D2026Yeniseian",
+      "authors": "Adamov D and Ponomarev G and Damba L and Balanovska E",
+      "title": "The Yeniseian and Andronovo Substrates in the Gene Pools of the Indigenous Southern Siberian Populations Analyzed by Q and R1a Y-Haplogroups",
+      "journal": "Genes",
+      "year": "2026",
+      "doi": "10.3390/genes17080896",
+      "url": "https://doi.org/10.3390/genes17080896",
+      "has_pdf": false
+    },
+    {
+      "key": "M2025Bioavailable",
+      "authors": "Le Corre M and Douville E and Dapoigny A and Tran KV and Turbat T and Enkhbayar G",
+      "title": "A bioavailable 87Sr/86Sr isoscape of Mongolia: Implications for the reconstruction of past human and animal mobility",
+      "journal": "PloS one",
+      "year": "2025",
+      "doi": "10.1371/journal.pone.0336327",
+      "url": "https://doi.org/10.1371/journal.pone.0336327",
+      "has_pdf": false
+    },
+    {
+      "key": "VS2026Genomic",
+      "authors": "Okovantsev VS and Manakhov AD and Rozhdestvenskih EV and Khrapov SE and Dobrovolskaya MV and Svirkina NG",
+      "title": "Genomic profiles of the Khazar-Period inhabitants of Phanagoria",
+      "journal": "Vavilovskii zhurnal genetiki i selektsii",
+      "year": "2026",
+      "doi": "10.18699/vjgb-26-77",
+      "url": "https://doi.org/10.18699/vjgb-26-77",
+      "has_pdf": false
+    },
+    {
+      "key": "M2026Palaeoproteomic",
+      "authors": "Antonosyan M and Hovhannisyan A and Roberts P and Cassidy LM and Mkrtchyan S and Simonyan H",
+      "title": "Palaeoproteomic and genetic insights into millennial-scale dairy consumption in Armenia",
+      "journal": "iScience",
+      "year": "2026",
+      "doi": "10.1016/j.isci.2026.117829",
+      "url": "https://doi.org/10.1016/j.isci.2026.117829",
+      "has_pdf": false
+    },
+    {
+      "key": "R2026Year",
+      "authors": "Wang R and Li S and Han G and Ma H and Lin Y and Jiang L",
+      "title": "A 6000-year genomic transect in the middle Yellow River",
+      "journal": "National science review",
+      "year": "2026",
+      "doi": "10.1093/nsr/nwag395",
+      "url": "https://doi.org/10.1093/nsr/nwag395",
+      "has_pdf": false
+    },
+    {
+      "key": "D2026Horse",
+      "authors": "Anthony D and Trautmann M and Heyd V",
+      "title": "Horse genetics, archaeology, and the beginning of riding",
+      "journal": "Science advances",
+      "year": "2026",
+      "doi": "10.1126/sciadv.ady7336",
+      "url": "https://doi.org/10.1126/sciadv.ady7336",
+      "has_pdf": false
+    },
+    {
+      "key": "A2025Patterns",
+      "authors": "Zazzo A and Le Corre M and Lazzerini N and Marchina C and Bayarkhuu N and Bernard V",
+      "title": "3000 yr-old patterns of mobile pastoralism revealed by multiple isotopes and radiocarbon dating of ancient horses from the Mongolian Altai",
+      "journal": "PloS one",
+      "year": "2025",
+      "doi": "10.1371/journal.pone.0322431",
+      "url": "https://doi.org/10.1371/journal.pone.0322431",
+      "has_pdf": false
+    },
+    {
+      "key": "X2026Tracing",
+      "authors": "Zhao X and Zhang D and Sun B and Yang S and Qi Y and An W",
+      "title": "Tracing bronze to iron age population dynamics in Northwest Xinjiang using ancient time-series genomic data",
+      "journal": "Genome biology",
+      "year": "2026",
+      "doi": "10.1186/s13059-026-03943-0",
+      "url": "https://doi.org/10.1186/s13059-026-03943-0",
+      "has_pdf": false
+    },
+    {
+      "key": "TY2026Ancient",
+      "authors": "Bai TY and Qiu YH and He HF and Wang H and Tao L and Qiu LM",
+      "title": "Ancient genomes reveal the genetic history of domestic goats on the Qinghai-Xizang Plateau approximately 3 600 years ago",
+      "journal": "Zoological research",
+      "year": "2026",
+      "doi": "10.24272/j.issn.2095-8137.2025.080",
+      "url": "https://doi.org/10.24272/j.issn.2095-8137.2025.080",
+      "has_pdf": false
+    },
+    {
+      "key": "ED2026Genetic",
+      "authors": "Aituganova ED and Kon'kov AS and Andreeva TV and Rozhdestvenskikh EV and Manakhov AD and Rogaev EI",
+      "title": "Genetic characterization and meta-analysis of the population of the Northern Black Sea region in the 1st millennium CE based on ancient DNA data",
+      "journal": "Vavilovskii zhurnal genetiki i selektsii",
+      "year": "2026",
+      "doi": "10.18699/vjgb-26-66",
+      "url": "https://doi.org/10.18699/vjgb-26-66",
+      "has_pdf": false
+    },
+    {
+      "key": "T2026Early",
+      "authors": "Yang T and Jia X and Wang J and Wang T and Cui T and Li C",
+      "title": "Early Neolithic genomes suggest a local origin for millet farmers in East Asia",
+      "journal": "Science advances",
+      "year": "2026",
+      "doi": "",
+      "url": "https://europepmc.org/article/PMC/PMC13674475",
+      "has_pdf": false
+    },
+    {
+      "key": "GA2025Ancient",
+      "authors": "Gnecchi-Ruscone GA and Rácz Z and Liccardo S and Lee J and Huang Y and Traverso L",
+      "title": "Ancient genomes reveal trans-Eurasian connections between the European Huns and the Xiongnu Empire",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": "2025",
+      "doi": "10.1073/pnas.2418485122",
+      "url": "https://doi.org/10.1073/pnas.2418485122",
+      "has_pdf": false
+    },
+    {
+      "key": "J2026Foodways",
+      "authors": "Chen J and Craig OE and Chunag A and Lucquin A and Lundy J and Carretero LG",
+      "title": "Foodways of “The Wall People”: Organic Residue Analysis and Scanning Electron Microscopy of the Pottery Assemblages from the Long-Wall System in Mongolia",
+      "journal": "Scholarly Publication",
+      "year": "2026",
+      "doi": "10.21203/rs.3.rs-10553724/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-10553724/v1",
+      "has_pdf": false
+    },
+    {
+      "key": "X2026Population",
+      "authors": "Lv X and Yu Y and Ban L and Du P and Xiong J and Chang X",
+      "title": "Population history and subsistence of farming communities in an agro-pastoral transition zone of northern China: ancient DNA and isotopic evidence from the Erdaojingzi site",
+      "journal": "Scientific reports",
+      "year": "2026",
+      "doi": "10.1038/s41598-026-42242-3",
+      "url": "https://doi.org/10.1038/s41598-026-42242-3",
+      "has_pdf": false
+    },
+    {
+      "key": "Y2026Following",
+      "authors": "Ding Y and Zhu J and Ma J and Festa M",
+      "title": "Following Camels Between Bone and Culture: Camel-Human Interactions in China from the Neolithic to the Late Imperial Period",
+      "journal": "Animals : an open access journal from MDPI",
+      "year": "2026",
+      "doi": "10.3390/ani16050772",
+      "url": "https://doi.org/10.3390/ani16050772",
+      "has_pdf": false
+    },
+    {
+      "key": "A2026Ancient",
+      "authors": "Ghalichi A and Seidualy M and Rohrlach AB and Musralina L and Gnecchi-Ruscone G and Hermes T",
+      "title": "Ancient DNA reveals elite dynastic rule among Iron Age Eurasian Steppe nomads",
+      "journal": "Science advances",
+      "year": "2026",
+      "doi": "10.1126/sciadv.aef0108",
+      "url": "https://doi.org/10.1126/sciadv.aef0108",
+      "has_pdf": false
+    },
+    {
+      "key": "X2026Ancient",
+      "authors": "Yang X and Zou X and Li H and Yang X and Wang B and Ma H",
+      "title": "Ancient genomes uncover dynamic cultural and genetic interplay in the eastern Tianshan",
+      "journal": "Molecular biology and evolution",
+      "year": "2026",
+      "doi": "10.1093/molbev/msag057",
+      "url": "https://doi.org/10.1093/molbev/msag057",
+      "has_pdf": false
+    },
+    {
+      "key": "S2024Cauldrons",
+      "authors": "Wilkin S and Bayarsaikhan J and Ganbold A and Batsuuri A and Ishtseren L and Nakamura D",
+      "title": "Cauldrons of Bronze Age nomads reveals 2700 year old yak milk and the deep antiquity of food preparation techniques",
+      "journal": "Scientific reports",
+      "year": "2024",
+      "doi": "10.1038/s41598-024-60607-4",
+      "url": "https://doi.org/10.1038/s41598-024-60607-4",
+      "has_pdf": false
+    },
+    {
+      "key": "M2026Sourcing",
+      "authors": "Yan M and Liu J and Qin C and He X and Li X and Yu J",
+      "title": "Sourcing the origins of carnelian in early Chinese civilizations",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": "2026",
+      "doi": "10.1073/pnas.2524563123",
+      "url": "https://doi.org/10.1073/pnas.2524563123",
+      "has_pdf": false
+    },
+    {
+      "key": "X2026Ancient_2",
+      "authors": "Wang X and Wang R and Ma H and Zhao J and Dang W and Yang W",
+      "title": "Ancient human genomes reveal farmer-pastoralist interactions in the formation of Iron Age Qin people",
+      "journal": "iScience",
+      "year": "2026",
+      "doi": "10.1016/j.isci.2026.117983",
+      "url": "https://doi.org/10.1016/j.isci.2026.117983",
+      "has_pdf": false
+    },
+    {
+      "key": "G2025Ancient",
+      "authors": "He G and Sun Y and Duan S and Luo L and Sun Q and Li B",
+      "title": "Ancient genomes give insight into 160,000 years of East Asian population dynamics and biological adaptation",
+      "journal": "Genome biology",
+      "year": "2025",
+      "doi": "10.1186/s13059-025-03859-1",
+      "url": "https://doi.org/10.1186/s13059-025-03859-1",
+      "has_pdf": false
+    },
+    {
+      "key": "I2025Evolutionary",
+      "authors": "Jackson I and Neumann GU and Mayr A and Valtueña AA and Hiss AN and Musralina L",
+      "title": "Evolutionary history and recurrent host adaptation in ancient Salmonella enterica",
+      "journal": "Scholarly Publication",
+      "year": "2025",
+      "doi": "10.1101/2025.09.18.676881",
+      "url": "https://doi.org/10.1101/2025.09.18.676881",
+      "has_pdf": false
+    },
+    {
+      "key": "T2026Early_2",
+      "authors": "Yang T and Jia X and Wang J and Wang T and Cui T and Li C",
+      "title": "Early Neolithic genomes suggest a local origin for millet farmers in East Asia",
+      "journal": "Science advances",
+      "year": "2026",
+      "doi": "",
+      "url": "https://europepmc.org/article/PMC/PMC13674475",
+      "has_pdf": false
+    },
+    {
+      "key": "G2026Complex",
+      "authors": "He G and Wang Z and Jiang Y and Yuan H and Luo L and Feng Y",
+      "title": "Complex peopling history and expansion events inferred from large-scale modern and ancient Y chromosome sequences",
+      "journal": "Science advances",
+      "year": "2026",
+      "doi": "10.1126/sciadv.adu7935",
+      "url": "https://doi.org/10.1126/sciadv.adu7935",
+      "has_pdf": false
+    },
+    {
+      "key": "X2026Multiple",
+      "authors": "Chang X and Xu Y and Zhang H and Ma Q and Meng H and Bai T",
+      "title": "Multiple Genetic Shifts at the Crossroads of the Eastern Steppe and Loess Plateau Over 4,000 Years",
+      "journal": "Nature communications",
+      "year": "2026",
+      "doi": "10.1038/s41467-026-73369-6",
+      "url": "https://doi.org/10.1038/s41467-026-73369-6",
+      "has_pdf": false
+    },
+    {
+      "key": "A2026Genomes",
+      "authors": "Askapuli A and Kanzawa-Kiriyama H and Kakuda T and Kassenali A and Yessen S and Schamiloglu U",
+      "title": "Genomes of the Golden Horde elites and their implications for the rulers of the Mongol Empire",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": "2026",
+      "doi": "10.1073/pnas.2531003123",
+      "url": "https://doi.org/10.1073/pnas.2531003123",
+      "has_pdf": false
+    },
+    {
+      "key": "A2025Ancient",
+      "authors": "Dwivedi A and Kumar L and Konar S and Pasupuleti N and Gahlaud SKS and Rajpal R",
+      "title": "Ancient mitogenomes from Neolithic, megalithic and medieval burials suggest complex genetic history of Kashmir valley, India",
+      "journal": "Scientific reports",
+      "year": "2025",
+      "doi": "10.1038/s41598-025-00568-4",
+      "url": "https://doi.org/10.1038/s41598-025-00568-4",
+      "has_pdf": false
+    },
+    {
+      "key": "K2026High",
+      "authors": "Ishiya K and Mizuno F and Gojobori J and Kumagai M and Taniguchi Y and Kondo O",
+      "title": "High-coverage ancient genomes reveal divergent population histories and prehistoric starch-related genetic variation in Japan",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": "2026",
+      "doi": "10.1073/pnas.2606162123",
+      "url": "https://doi.org/10.1073/pnas.2606162123",
+      "has_pdf": false
+    },
+    {
+      "key": "Z2025Ancient",
+      "authors": "Chen Z and Gardner JD and Sun Z and Bennett EA and Han Q and Pei X",
+      "title": "Ancient DNA from Shimao city records kinship practices in Neolithic China",
+      "journal": "Nature",
+      "year": "2025",
+      "doi": "10.1038/s41586-025-09799-x",
+      "url": "https://doi.org/10.1038/s41586-025-09799-x",
+      "has_pdf": false
+    },
+    {
+      "key": "H2026Ancient",
+      "authors": "Tao H and Zheng M and Xiao B and Song S and Xing F and Guan R",
+      "title": "Ancient DNA reveals pig domestication history in Northeastern China",
+      "journal": "Journal, genetic engineering \\& biotechnology",
+      "year": "2026",
+      "doi": "10.1016/j.jgeb.2026.100704",
+      "url": "https://doi.org/10.1016/j.jgeb.2026.100704",
+      "has_pdf": false
+    },
+    {
+      "key": "T2026Genetic",
+      "authors": "Liu T and Zhao Z and Guo M and Bennett EA and Cao P and Zhuang L",
+      "title": "The genetic history around the southeastern Mongolian Plateau traces Neolithic cultural diffusions in northern East Asia",
+      "journal": "Innovation (Cambridge (Mass.))",
+      "year": "2026",
+      "doi": "10.1016/j.xinn.2025.101186",
+      "url": "https://doi.org/10.1016/j.xinn.2025.101186",
+      "has_pdf": false
+    },
+    {
+      "key": "N2026Ancient",
+      "authors": "Patterson N and Mushrif-Tripathy V and Devers Q and Qiu L and Dolma S and Soos G",
+      "title": "Ancient genomes from Ladakh reveal 2800-year-old admixture between Tibetans and South Asians",
+      "journal": "Science advances",
+      "year": "2026",
+      "doi": "10.1126/sciadv.aeb3636",
+      "url": "https://doi.org/10.1126/sciadv.aeb3636",
+      "has_pdf": false
+    },
+    {
+      "key": "AR2022Spread",
+      "authors": "Ventresca Miller AR and Wilkin S and Hendy J and Turbat T and Batsukh D and Bayarkhuu N",
+      "title": "The spread of herds and horses into the Altai: How livestock and dairying drove social complexity in Mongolia",
+      "journal": "PloS one",
+      "year": "2022",
+      "doi": "10.1371/journal.pone.0265775",
+      "url": "https://doi.org/10.1371/journal.pone.0265775",
+      "has_pdf": true
+    },
+    {
+      "key": "Jeong2018Bronze",
+      "authors": "Choongwon Jeong and Shevan Wilkin and Tsend Amgalantugs and Abigail Bouwman and William Timothy Treal Taylor and Richard W. Hagan",
+      "title": "Bronze Age population dynamics and the rise of dairy pastoralism on the eastern Eurasian steppe",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "year": "2018",
+      "doi": "10.1073/pnas.1813608115",
+      "url": "https://doi.org/10.1073/pnas.1813608115",
+      "has_pdf": true
+    },
+    {
+      "key": "Ganbaatar2023Issue",
+      "authors": "Galdan Ganbaatar and nakamura daisuke",
+      "title": "Issue of anomalous names of Archaeological Sites: On example of Archaeological Sites of the Bronze and Early Iron Age in Eastern Mongolia",
+      "journal": "Studia Archaeologica",
+      "year": "2023",
+      "doi": "10.5564/sa.v42i1.2823",
+      "url": "http://dx.doi.org/10.5564/sa.v42i1.2823",
+      "has_pdf": true
+    },
+    {
+      "key": "Zhang2021Pastoralism",
+      "authors": "Yaping Zhang and Ying Zhang and Songmei Hu and Xinying Zhou and Linjing Liu and Junchi Liu",
+      "title": "Pastoralism and Millet Cultivation During the Bronze Age in the Temperate Steppe Region of Northern China",
+      "journal": "Frontiers in Earth Science",
+      "year": "2021",
+      "doi": "10.3389/feart.2021.748327",
+      "url": "https://doi.org/10.3389/feart.2021.748327",
+      "has_pdf": true
+    },
+    {
+      "key": "Taylor2020Early",
+      "authors": "William Timothy Treal Taylor and Julia Clark and Jamsranjav Bayarsaikhan and Tumurbaatar Tuvshinjargal and Jessica Thompson Jobe and William W. Fitzhugh",
+      "title": "Early Pastoral Economies and Herding Transitions in Eastern Eurasia",
+      "journal": "Scientific Reports",
+      "year": "2020",
+      "doi": "10.1038/s41598-020-57735-y",
+      "url": "https://doi.org/10.1038/s41598-020-57735-y",
+      "has_pdf": true
+    },
+    {
+      "key": "Taylor2019Investigating",
+      "authors": "William Timothy Treal Taylor and Julia Clark and Björn Reichhardt and Gregory W. L. Hodgins and Jamsranjav Bayarsaikhan and Oyundelger Batchuluun",
+      "title": "Investigating reindeer pastoralism and exploitation of high mountain zones in northern Mongolia through ice patch archaeology",
+      "journal": "PLoS ONE",
+      "year": "2019",
+      "doi": "10.1371/journal.pone.0224741",
+      "url": "https://doi.org/10.1371/journal.pone.0224741",
+      "has_pdf": true
+    },
+    {
+      "key": "Arena2017Agro",
+      "authors": "F Arena and Marcello A. Mannino and Bente Philippsen and Marie Kanstrup and Jesper Olsen and Emanuela Gualdi‐Russo",
+      "title": "Agro-pastoral diets in southern Italy from the Neolithic to the Bronze Age",
+      "journal": "Scholarly Publication",
+      "year": "2017",
+      "doi": "",
+      "url": "https://pure.au.dk/portal/en/publications/f3cbb291-454e-4fe0-9b3a-aa4405626628",
+      "has_pdf": true
+    },
+    {
+      "key": "Taylor2019Radiocarbon",
+      "authors": "William Timothy Treal Taylor and Shevan Wilkin and Joshua Wright and Michael Dee and Erdene Myagmar and Julia Clark",
+      "title": "Radiocarbon dating and cultural dynamics across Mongolia’s early pastoral transition",
+      "journal": "PLoS ONE",
+      "year": "2019",
+      "doi": "10.1371/journal.pone.0224241",
+      "url": "https://doi.org/10.1371/journal.pone.0224241",
+      "has_pdf": true
+    },
+    {
+      "key": "Sun2025Multi",
+      "authors": "Xin Sun and Xue Shang and Gouming Yue and Qian Li",
+      "title": "Multi-proxy investigations of subsistence strategy during Bronze Age in Inner Mongolia, China",
+      "journal": "npj Heritage Science",
+      "year": "2025",
+      "doi": "10.1038/s40494-025-02090-2",
+      "url": "https://doi.org/10.1038/s40494-025-02090-2",
+      "has_pdf": true
+    },
+    {
+      "key": "Lerch2022Holocene",
+      "authors": "Marcel Lerch and Julia Unkelbach and Florian Schneider and Michael Zech and Michael Klinge",
+      "title": "Holocene vegetation reconstruction in the forest–steppe of Mongolia based on leaf waxes and macro-charcoals in soils",
+      "journal": "E\\&G Quaternary Science Journal",
+      "year": "2022",
+      "doi": "10.5194/egqsj-71-91-2022",
+      "url": "https://doi.org/10.5194/egqsj-71-91-2022",
+      "has_pdf": true
+    },
+    {
+      "key": "Chen2026Broad",
+      "authors": "Jie Chen and Yucheng Wang and Xin Jia and Yu Gao and Zhiping Zhang and Xiaonong Hu",
+      "title": "Broad-spectrum subsistence facilitated early sedentism in the southern Mongolian Plateau revealed by sedimentary ancient DNA",
+      "journal": "Journal of Archaeological Science",
+      "year": "2026",
+      "doi": "10.1016/j.jas.2026.106646",
+      "url": "https://doi.org/10.1016/j.jas.2026.106646",
+      "has_pdf": true
+    },
+    {
+      "key": "Haak2015Massive",
+      "authors": "Wolfgang Haak and Iosif Lazaridis and Nick J. Patterson and Nadin Rohland and Swapan Mallick and Bastien Llamas",
+      "title": "Massive migration from the steppe was a source for Indo-European languages in Europe",
+      "journal": "Nature",
+      "year": "2015",
+      "doi": "10.1038/nature14317",
+      "url": "https://doi.org/10.1101/013433",
+      "has_pdf": true
+    },
+    {
+      "key": "Willekes2013From",
+      "authors": "Carolyn Willekes",
+      "title": "From Steppe to Stable: Horses and Horsemanship in the Ancient World",
+      "journal": "Libraries and Cultural Resources (University of Calgary)",
+      "year": "2013",
+      "doi": "10.11575/prism/26239",
+      "url": "http://hdl.handle.net/11023/698",
+      "has_pdf": true
+    },
+    {
+      "key": "Almathen2016Ancient",
+      "authors": "Faisal S. Almathen and Pauline Charruau and Elmira Mohandesan and Joram M. Mwacharo and Pablo Orozco‐terWengel and Daniel Pitt",
+      "title": "Ancient and modern DNA reveal dynamics of domestication and cross-continental dispersal of the dromedary",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "year": "2016",
+      "doi": "10.1073/pnas.1519508113",
+      "url": "https://doi.org/10.1073/pnas.1519508113",
+      "has_pdf": true
+    },
+    {
+      "key": "Jeong2020Dynamic",
+      "authors": "Choongwon Jeong and Ke Wang and Shevan Wilkin and William Timothy Treal Taylor and Bryan K. Miller and Jan H. Bemmann",
+      "title": "A Dynamic 6,000-Year Genetic History of Eurasia’s Eastern Steppe",
+      "journal": "Cell",
+      "year": "2020",
+      "doi": "10.1016/j.cell.2020.10.015",
+      "url": "https://doi.org/10.1016/j.cell.2020.10.015",
+      "has_pdf": true
+    },
+    {
+      "key": "Schulte2022Larix",
+      "authors": "Luise Schulte and Stefano Meucci and Kathleen R. Stoof‐Leichsenring and Tony Heitkam and Nicola Schmidt and Barbara von Hippel",
+      "title": "Larix species range dynamics in Siberia since the Last Glacial captured from sedimentary ancient DNA",
+      "journal": "Communications Biology",
+      "year": "2022",
+      "doi": "10.1038/s42003-022-03455-0",
+      "url": "https://doi.org/10.1038/s42003-022-03455-0",
+      "has_pdf": true
+    },
+    {
+      "key": "Zhang2025Genomic",
+      "authors": "Shaojie Zhang and Lachie Scarsbrook and Haoran Li and Alberto Carmagnini and Sophy Charlton and Tatiana R. Feuerborn",
+      "title": "Genomic evidence for the Holocene codispersal of dogs and humans across Eastern Eurasia",
+      "journal": "Science",
+      "year": "2025",
+      "doi": "10.1126/science.adu2836",
+      "url": "https://doi.org/10.1126/science.adu2836",
+      "has_pdf": true
+    },
+    {
+      "key": "Bennett2017Taming",
+      "authors": "E. Andrew Bennett and Sophie Champlot and Joris Peters and Benjamin S. Arbuckle and Sílvia Maria Ferreira Guimarães and Mélanie Pruvost",
+      "title": "Taming the late Quaternary phylogeography of the Eurasiatic wild ass through ancient and modern DNA",
+      "journal": "PLoS ONE",
+      "year": "2017",
+      "doi": "10.1371/journal.pone.0174216",
+      "url": "https://doi.org/10.1371/journal.pone.0174216",
+      "has_pdf": true
+    }
+  ]
+}

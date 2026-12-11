@@ -1,0 +1,6374 @@
+{
+  "Ulaanbaatar-Mongolia": {
+    "name": "Ulaanbaatar",
+    "other_names": [
+      "Urga",
+      "Ikh Khüree",
+      "Kulun",
+      "Улаанбаатар",
+      "库伦"
+    ],
+    "coords": [
+      47.918,
+      106.918
+    ],
+    "country": "Mongolia",
+    "key": "Ulaanbaatar-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1650": 4500,
+      "1700": 8500,
+      "1778": 16000,
+      "1820": 25000,
+      "1860": 32000,
+      "1890": 38000,
+      "1911": 50000
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1639
+  },
+  "Karakorum-Mongolia": {
+    "name": "Karakorum",
+    "other_names": [
+      "Kharkhorin",
+      "Qaraqorum",
+      "Хархорин",
+      "哈拉和林"
+    ],
+    "coords": [
+      47.2,
+      102.842
+    ],
+    "country": "Mongolia",
+    "key": "Karakorum-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1223": 18000,
+      "1235": 25000,
+      "1255": 38000,
+      "1270": 34000,
+      "1290": 28000,
+      "1368": 18000,
+      "1586": 8500,
+      "1680": 7500,
+      "1776": 6500,
+      "1820": 6200,
+      "1850": 6000,
+      "1910": 5500,
+      "1911": 5500
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1220
+  },
+  "Avraga Ord-Mongolia": {
+    "name": "Avraga Ord",
+    "other_names": [
+      "Avraga",
+      "Аврага орд"
+    ],
+    "coords": [
+      47.801,
+      109.124
+    ],
+    "country": "Mongolia",
+    "key": "Avraga Ord-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1207": 14000,
+      "1210": 14000,
+      "1240": 12000,
+      "1270": 10000,
+      "1290": 7500,
+      "1368": 3500
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1206
+  },
+  "Uliastai-Mongolia": {
+    "name": "Uliastai",
+    "other_names": [
+      "Uliasutai",
+      "Улиастай",
+      "乌里雅苏台"
+    ],
+    "coords": [
+      47.742,
+      96.844
+    ],
+    "country": "Mongolia",
+    "key": "Uliastai-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1750": 4500,
+      "1776": 6500,
+      "1820": 8000,
+      "1880": 7500,
+      "1911": 6800
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1733
+  },
+  "Khovd-Mongolia": {
+    "name": "Khovd",
+    "other_names": [
+      "Kobdo",
+      "Ховд",
+      "科布多"
+    ],
+    "coords": [
+      48.006,
+      91.642
+    ],
+    "country": "Mongolia",
+    "key": "Khovd-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1750": 3500,
+      "1776": 5500,
+      "1820": 6800,
+      "1880": 6500,
+      "1911": 6200
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1715
+  },
+  "Altanbulag-Mongolia": {
+    "name": "Altanbulag",
+    "other_names": [
+      "Kyakhta Maimaicheng",
+      "Хиагт"
+    ],
+    "coords": [
+      50.307,
+      106.498
+    ],
+    "country": "Mongolia",
+    "key": "Altanbulag-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1750": 3200,
+      "1820": 6500,
+      "1860": 8000,
+      "1911": 5500
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1730
+  },
+  "Kherlen Bars-Mongolia": {
+    "name": "Kherlen Bars",
+    "other_names": [
+      "Bars Khot",
+      "Хэрлэн Барс"
+    ],
+    "coords": [
+      48.053,
+      113.347
+    ],
+    "country": "Mongolia",
+    "key": "Kherlen Bars-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1207": 6500
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 980
+  },
+  "Chin Tolgoi-Mongolia": {
+    "name": "Chin Tolgoi",
+    "other_names": [
+      "Чин толгойн балгас"
+    ],
+    "coords": [
+      47.763,
+      102.498
+    ],
+    "country": "Mongolia",
+    "key": "Chin Tolgoi-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1207": 6000
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 950
+  },
+  "Tsetserleg-Mongolia": {
+    "name": "Tsetserleg",
+    "other_names": [
+      "Zayain Gegeenii Khüree",
+      "Цэцэрлэг"
+    ],
+    "coords": [
+      47.475,
+      101.454
+    ],
+    "country": "Mongolia",
+    "key": "Tsetserleg-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1680": 2200,
+      "1776": 4500,
+      "1850": 5500,
+      "1911": 5200
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1631
+  },
+  "Choibalsan-Mongolia": {
+    "name": "Choibalsan",
+    "other_names": [
+      "San Beisiin Khüree",
+      "Чойбалсан"
+    ],
+    "coords": [
+      48.073,
+      114.533
+    ],
+    "country": "Mongolia",
+    "key": "Choibalsan-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1830": 2500,
+      "1880": 4200,
+      "1911": 5000
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1821
+  },
+  "Khar Bukh-Mongolia": {
+    "name": "Khar Bukh",
+    "other_names": [
+      "Khar Bukhyn Balgas",
+      "Хар бухын балгас"
+    ],
+    "coords": [
+      47.967,
+      104.371
+    ],
+    "country": "Mongolia",
+    "key": "Khar Bukh-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1207": 5000,
+      "1580": 4500
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 960
+  },
+  "Chinggis-Mongolia": {
+    "name": "Chinggis",
+    "other_names": [
+      "Öndörkhaan",
+      "Чингис"
+    ],
+    "coords": [
+      47.319,
+      110.656
+    ],
+    "country": "Mongolia",
+    "key": "Chinggis-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1750": 2000,
+      "1820": 3500,
+      "1911": 4200
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1691
+  },
+  "Tsagaan Baishin-Mongolia": {
+    "name": "Tsagaan Baishin",
+    "other_names": [
+      "Цагаан байшин"
+    ],
+    "coords": [
+      47.76,
+      104.05
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaan Baishin-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1601": 3500,
+      "1680": 4200,
+      "1776": 2500
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1601
+  },
+  "Amarbayasgalant-Mongolia": {
+    "name": "Amarbayasgalant",
+    "other_names": [
+      "Амарбаясгалант"
+    ],
+    "coords": [
+      49.479,
+      105.085
+    ],
+    "country": "Mongolia",
+    "key": "Amarbayasgalant-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1740": 1800,
+      "1820": 2800,
+      "1911": 2400
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1727
+  },
+  "Vangiin khuree-Mongolia": {
+    "name": "Vangiin khuree",
+    "other_names": [],
+    "coords": [
+      48.47577,
+      103.3169
+    ],
+    "country": "Mongolia",
+    "key": "Vangiin khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 7238
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1862
+  },
+  "Sain khaany khuree-Mongolia": {
+    "name": "Sain khaany khuree",
+    "other_names": [
+      "Teeliin uushkhai"
+    ],
+    "coords": [
+      46.27507,
+      102.17469
+    ],
+    "country": "Mongolia",
+    "key": "Sain khaany khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1720": 2789,
+      "1776": 3199,
+      "1820": 3691,
+      "1911": 4101
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1681
+  },
+  "Zayayn Deed Khuree-Mongolia": {
+    "name": "Zayayn Deed Khuree",
+    "other_names": [
+      "Zayayn dood khuree",
+      "Bayantsagaany khural"
+    ],
+    "coords": [
+      47.28767,
+      101.27892
+    ],
+    "country": "Mongolia",
+    "key": "Zayayn Deed Khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1680": 767,
+      "1720": 2607,
+      "1776": 2991,
+      "1820": 3450,
+      "1911": 3833
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1631
+  },
+  "Baruun khuree-Mongolia": {
+    "name": "Baruun khuree",
+    "other_names": [],
+    "coords": [
+      47.03058,
+      102.57258
+    ],
+    "country": "Mongolia",
+    "key": "Baruun khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1680": 1223,
+      "1720": 1513,
+      "1776": 1735,
+      "1820": 2003,
+      "1911": 2225
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1677
+  },
+  "Tesiin khuree-Mongolia": {
+    "name": "Tesiin khuree",
+    "other_names": [],
+    "coords": [
+      49.3014,
+      97.36009
+    ],
+    "country": "Mongolia",
+    "key": "Tesiin khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1820": 1958,
+      "1911": 2175
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1784
+  },
+  "Zuun janjin Choiryn khiid-Mongolia": {
+    "name": "Zuun janjin Choiryn khiid",
+    "other_names": [],
+    "coords": [
+      46.12972,
+      108.45955
+    ],
+    "country": "Mongolia",
+    "key": "Zuun janjin Choiryn khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 1313,
+      "1820": 1516,
+      "1911": 1684
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1738
+  },
+  "Ulgii khiid-Mongolia": {
+    "name": "Ulgii khiid",
+    "other_names": [],
+    "coords": [
+      43.36108,
+      108.12658
+    ],
+    "country": "Mongolia",
+    "key": "Ulgii khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 1310,
+      "1820": 1511,
+      "1911": 1680
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1745
+  },
+  "Munkh khaany khuree-Mongolia": {
+    "name": "Munkh khaany khuree",
+    "other_names": [],
+    "coords": [
+      46.52248,
+      112.38587
+    ],
+    "country": "Mongolia",
+    "key": "Munkh khaany khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1680": 860,
+      "1720": 1062,
+      "1776": 1218,
+      "1820": 1406,
+      "1911": 1562
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1666
+  },
+  "Gundgavarlin khiid-Mongolia": {
+    "name": "Gundgavarlin khiid",
+    "other_names": [],
+    "coords": [
+      47.18436,
+      110.39022
+    ],
+    "country": "Mongolia",
+    "key": "Gundgavarlin khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1680": 786,
+      "1720": 971,
+      "1776": 1114,
+      "1820": 1286,
+      "1911": 1428
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1660
+  },
+  "Khoshuu khiid-Mongolia": {
+    "name": "Khoshuu khiid",
+    "other_names": [
+      "Khoshuu khural"
+    ],
+    "coords": [
+      45.09982,
+      104.07959
+    ],
+    "country": "Mongolia",
+    "key": "Khoshuu khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1720": 1034,
+      "1776": 1186,
+      "1820": 1369,
+      "1911": 1521
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1700
+  },
+  "Kherlen golyn zuun khuree-Mongolia": {
+    "name": "Kherlen golyn zuun khuree",
+    "other_names": [],
+    "coords": [
+      48.00831,
+      108.29459
+    ],
+    "country": "Mongolia",
+    "key": "Kherlen golyn zuun khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1720": 963,
+      "1776": 1105,
+      "1820": 1275,
+      "1911": 1416
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1711
+  },
+  "Tariatyn Zuun khuree-Mongolia": {
+    "name": "Tariatyn Zuun khuree",
+    "other_names": [],
+    "coords": [
+      48.12289,
+      99.42341
+    ],
+    "country": "Mongolia",
+    "key": "Tariatyn Zuun khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 1094,
+      "1820": 1263,
+      "1911": 1403
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Zuun So Gunii Khuree-Mongolia": {
+    "name": "Zuun So Gunii Khuree",
+    "other_names": [],
+    "coords": [
+      48.15912,
+      103.50933
+    ],
+    "country": "Mongolia",
+    "key": "Zuun So Gunii Khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 1211,
+      "1820": 1397,
+      "1911": 1552
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1723
+  },
+  "Erdene khambyn khuree-Mongolia": {
+    "name": "Erdene khambyn khuree",
+    "other_names": [],
+    "coords": [
+      48.10451,
+      103.40564
+    ],
+    "country": "Mongolia",
+    "key": "Erdene khambyn khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 1131,
+      "1820": 1305,
+      "1911": 1450
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Amgalanbayasgalan khuree-Mongolia": {
+    "name": "Amgalanbayasgalan khuree",
+    "other_names": [],
+    "coords": [
+      49.55788,
+      105.26222
+    ],
+    "country": "Mongolia",
+    "key": "Amgalanbayasgalan khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 1179,
+      "1820": 1360,
+      "1911": 1511
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Zuulungiin khuree-Mongolia": {
+    "name": "Zuulungiin khuree",
+    "other_names": [
+      "Ivdiin khiid"
+    ],
+    "coords": [
+      47.58956,
+      106.56262
+    ],
+    "country": "Mongolia",
+    "key": "Zuulungiin khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 1103,
+      "1820": 1272,
+      "1911": 1414
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Arvaikheeriin khuree-Mongolia": {
+    "name": "Arvaikheeriin khuree",
+    "other_names": [],
+    "coords": [
+      46.16336,
+      102.46136
+    ],
+    "country": "Mongolia",
+    "key": "Arvaikheeriin khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 1107,
+      "1820": 1277,
+      "1911": 1419
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1730
+  },
+  "Tamsagiin khiid-Mongolia": {
+    "name": "Tamsagiin khiid",
+    "other_names": [],
+    "coords": [
+      47.13376,
+      118.50266
+    ],
+    "country": "Mongolia",
+    "key": "Tamsagiin khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1820": 1328,
+      "1911": 1475
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1794
+  },
+  "Eguzeriin khiid-Mongolia": {
+    "name": "Eguzeriin khiid",
+    "other_names": [],
+    "coords": [
+      46.15507,
+      114.36336
+    ],
+    "country": "Mongolia",
+    "key": "Eguzeriin khiid-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1820": 1334,
+      "1911": 1482
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1780
+  },
+  "Dalai vangiin khuree-Mongolia": {
+    "name": "Dalai vangiin khuree",
+    "other_names": [],
+    "coords": [
+      46.47415,
+      103.30011
+    ],
+    "country": "Mongolia",
+    "key": "Dalai vangiin khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1820": 1388,
+      "1911": 1543
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1806
+  },
+  "Nomun khaany khuree-Mongolia": {
+    "name": "Nomun khaany khuree",
+    "other_names": [],
+    "coords": [
+      49.54862,
+      105.07422
+    ],
+    "country": "Mongolia",
+    "key": "Nomun khaany khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 1560
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1836
+  },
+  "Ilden beiliin khoshuuny khuree-Mongolia": {
+    "name": "Ilden beiliin khoshuuny khuree",
+    "other_names": [],
+    "coords": [
+      46.42421,
+      103.0041
+    ],
+    "country": "Mongolia",
+    "key": "Ilden beiliin khoshuuny khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 1495
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1828
+  },
+  "Galsharyn khiid-Mongolia": {
+    "name": "Galsharyn khiid",
+    "other_names": [],
+    "coords": [
+      46.3701,
+      110.39335
+    ],
+    "country": "Mongolia",
+    "key": "Galsharyn khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 1033,
+      "1820": 1193,
+      "1911": 1325
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Galuutyn khuree-Mongolia": {
+    "name": "Galuutyn khuree",
+    "other_names": [],
+    "coords": [
+      48.34904,
+      96.06504
+    ],
+    "country": "Mongolia",
+    "key": "Galuutyn khuree-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1776": 1031,
+      "1820": 1189,
+      "1911": 1322
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Bugsiin khuree-Mongolia": {
+    "name": "Bugsiin khuree",
+    "other_names": [],
+    "coords": [
+      49.1706,
+      99.55195
+    ],
+    "country": "Mongolia",
+    "key": "Bugsiin khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 1006,
+      "1820": 1161,
+      "1911": 1290
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1736
+  },
+  "Tugs Buyantiin Khuree-Mongolia": {
+    "name": "Tugs Buyantiin Khuree",
+    "other_names": [],
+    "coords": [
+      49.54522,
+      91.24078
+    ],
+    "country": "Mongolia",
+    "key": "Tugs Buyantiin Khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1776": 1002,
+      "1820": 1156,
+      "1911": 1284
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1758
+  },
+  "Shivaa shireetiin khuree-Mongolia": {
+    "name": "Shivaa shireetiin khuree",
+    "other_names": [],
+    "coords": [
+      48.51771,
+      100.20301
+    ],
+    "country": "Mongolia",
+    "key": "Shivaa shireetiin khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 866,
+      "1820": 999,
+      "1911": 1110
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1757
+  },
+  "Baatar vangiin khuree-Mongolia": {
+    "name": "Baatar vangiin khuree",
+    "other_names": [],
+    "coords": [
+      47.06219,
+      95.04713
+    ],
+    "country": "Mongolia",
+    "key": "Baatar vangiin khuree-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1911": 1145
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1881
+  },
+  "Lamyn khuree-Mongolia": {
+    "name": "Lamyn khuree",
+    "other_names": [],
+    "coords": [
+      48.36401,
+      110.36126
+    ],
+    "country": "Mongolia",
+    "key": "Lamyn khuree-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1911": 1069
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1873
+  },
+  "Urd khuree-Mongolia": {
+    "name": "Urd khuree",
+    "other_names": [
+      "Yalguusny deed khiid"
+    ],
+    "coords": [
+      48.03501,
+      114.29355
+    ],
+    "country": "Mongolia",
+    "key": "Urd khuree-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 794,
+      "1820": 916,
+      "1911": 1018
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1730
+  },
+  "Chin sujigt nomun khany khiid-Mongolia": {
+    "name": "Chin sujigt nomun khany khiid",
+    "other_names": [],
+    "coords": [
+      46.49765,
+      100.0356
+    ],
+    "country": "Mongolia",
+    "key": "Chin sujigt nomun khany khiid-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 800,
+      "1820": 923,
+      "1911": 1025
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1755
+  },
+  "Tegshiin khuree-Mongolia": {
+    "name": "Tegshiin khuree",
+    "other_names": [
+      "Khuiten Galuutain khuree"
+    ],
+    "coords": [
+      48.35215,
+      95.26162
+    ],
+    "country": "Mongolia",
+    "key": "Tegshiin khuree-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1776": 812,
+      "1820": 937,
+      "1911": 1041
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Zuun khuree-Mongolia": {
+    "name": "Zuun khuree",
+    "other_names": [],
+    "coords": [
+      49.16539,
+      94.51387
+    ],
+    "country": "Mongolia",
+    "key": "Zuun khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1776": 765,
+      "1820": 883,
+      "1911": 981
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1747
+  },
+  "Noyon khutagtyn khiid-Mongolia": {
+    "name": "Noyon khutagtyn khiid",
+    "other_names": [],
+    "coords": [
+      44.46424,
+      101.49643
+    ],
+    "country": "Mongolia",
+    "key": "Noyon khutagtyn khiid-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1720": 579,
+      "1776": 665,
+      "1820": 766,
+      "1911": 852
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1700
+  },
+  "Zuutyn khiid-Mongolia": {
+    "name": "Zuutyn khiid",
+    "other_names": [],
+    "coords": [
+      46.02641,
+      105.40752
+    ],
+    "country": "Mongolia",
+    "key": "Zuutyn khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 635,
+      "1820": 732,
+      "1911": 813
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Oldokhiin khiid-Mongolia": {
+    "name": "Oldokhiin khiid",
+    "other_names": [],
+    "coords": [
+      44.49071,
+      105.22727
+    ],
+    "country": "Mongolia",
+    "key": "Oldokhiin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 627,
+      "1820": 722,
+      "1911": 803
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Noromchoimpellin khiid-Mongolia": {
+    "name": "Noromchoimpellin khiid",
+    "other_names": [
+      "Choyannamdagchilen"
+    ],
+    "coords": [
+      47.13508,
+      104.31724
+    ],
+    "country": "Mongolia",
+    "key": "Noromchoimpellin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 664,
+      "1820": 766,
+      "1911": 851
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Gembellen khuree-Mongolia": {
+    "name": "Gembellen khuree",
+    "other_names": [],
+    "coords": [
+      46.48287,
+      93.3807
+    ],
+    "country": "Mongolia",
+    "key": "Gembellen khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 884
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1860
+  },
+  "Avarga Guulingiin khiid-Mongolia": {
+    "name": "Avarga Guulingiin khiid",
+    "other_names": [],
+    "coords": [
+      45.46324,
+      111.1119
+    ],
+    "country": "Mongolia",
+    "key": "Avarga Guulingiin khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1680": 429,
+      "1720": 531,
+      "1776": 608,
+      "1820": 702,
+      "1911": 780
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1600
+  },
+  "Taravchambuulin khiid-Mongolia": {
+    "name": "Taravchambuulin khiid",
+    "other_names": [],
+    "coords": [
+      47.47638,
+      101.58443
+    ],
+    "country": "Mongolia",
+    "key": "Taravchambuulin khiid-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 581,
+      "1820": 671,
+      "1911": 745
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Dund burdiin khiid-Mongolia": {
+    "name": "Dund burdiin khiid",
+    "other_names": [],
+    "coords": [
+      48.05343,
+      112.03139
+    ],
+    "country": "Mongolia",
+    "key": "Dund burdiin khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 561,
+      "1820": 647,
+      "1911": 718
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1735
+  },
+  "Khan Unduriin khuree-Mongolia": {
+    "name": "Khan Unduriin khuree",
+    "other_names": [],
+    "coords": [
+      47.29788,
+      100.53247
+    ],
+    "country": "Mongolia",
+    "key": "Khan Unduriin khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1680": 419,
+      "1720": 518,
+      "1776": 595,
+      "1820": 685,
+      "1911": 762
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1679
+  },
+  "Saruul gunii khiid-Mongolia": {
+    "name": "Saruul gunii khiid",
+    "other_names": [],
+    "coords": [
+      48.02168,
+      113.1056
+    ],
+    "country": "Mongolia",
+    "key": "Saruul gunii khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 583,
+      "1820": 672,
+      "1911": 747
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Yaruugiin khuree-Mongolia": {
+    "name": "Yaruugiin khuree",
+    "other_names": [],
+    "coords": [
+      47.42105,
+      96.37123
+    ],
+    "country": "Mongolia",
+    "key": "Yaruugiin khuree-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1776": 594,
+      "1820": 684,
+      "1911": 760
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Ovootyn khiid-Mongolia": {
+    "name": "Ovootyn khiid",
+    "other_names": [],
+    "coords": [
+      42.57771,
+      101.30445
+    ],
+    "country": "Mongolia",
+    "key": "Ovootyn khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 575,
+      "1820": 662,
+      "1911": 736
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1763
+  },
+  "Bodonchiin khuree-Mongolia": {
+    "name": "Bodonchiin khuree",
+    "other_names": [],
+    "coords": [
+      46.27995,
+      92.27506
+    ],
+    "country": "Mongolia",
+    "key": "Bodonchiin khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1820": 603,
+      "1911": 670
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1808
+  },
+  "Khamaryn khiid-Mongolia": {
+    "name": "Khamaryn khiid",
+    "other_names": [],
+    "coords": [
+      44.17369,
+      110.41888
+    ],
+    "country": "Mongolia",
+    "key": "Khamaryn khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1911": 708
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1821
+  },
+  "Dopanlin khiid-Mongolia": {
+    "name": "Dopanlin khiid",
+    "other_names": [],
+    "coords": [
+      46.122,
+      111.48391
+    ],
+    "country": "Mongolia",
+    "key": "Dopanlin khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1911": 721
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1880
+  },
+  "Dashsampillin khiid-Mongolia": {
+    "name": "Dashsampillin khiid",
+    "other_names": [],
+    "coords": [
+      43.38841,
+      107.06449
+    ],
+    "country": "Mongolia",
+    "key": "Dashsampillin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 710
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1845
+  },
+  "Baishintyn khiid-Mongolia": {
+    "name": "Baishintyn khiid",
+    "other_names": [],
+    "coords": [
+      45.37306,
+      112.58217
+    ],
+    "country": "Mongolia",
+    "key": "Baishintyn khiid-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 533,
+      "1820": 615,
+      "1911": 683
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1741
+  },
+  "Dayan deerkhiin khuree-Mongolia": {
+    "name": "Dayan deerkhiin khuree",
+    "other_names": [],
+    "coords": [
+      50.26802,
+      101.53329
+    ],
+    "country": "Mongolia",
+    "key": "Dayan deerkhiin khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 629
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1860
+  },
+  "Biruuzana gegeenii khiid-Mongolia": {
+    "name": "Biruuzana gegeenii khiid",
+    "other_names": [],
+    "coords": [
+      47.16228,
+      99.41767
+    ],
+    "country": "Mongolia",
+    "key": "Biruuzana gegeenii khiid-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1820": 540,
+      "1911": 600
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1820
+  },
+  "Shireetiin khiid-Mongolia": {
+    "name": "Shireetiin khiid",
+    "other_names": [
+      "Budarganyn khiid",
+      "Khuitnii khural"
+    ],
+    "coords": [
+      45.43468,
+      112.21316
+    ],
+    "country": "Mongolia",
+    "key": "Shireetiin khiid-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 537
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1830
+  },
+  "Undur Maidaryn khiid-Mongolia": {
+    "name": "Undur Maidaryn khiid",
+    "other_names": [],
+    "coords": [
+      47.26408,
+      112.47569
+    ],
+    "country": "Mongolia",
+    "key": "Undur Maidaryn khiid-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 567
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1894
+  },
+  "Zergiin khuree-Mongolia": {
+    "name": "Zergiin khuree",
+    "other_names": [],
+    "coords": [
+      47.22109,
+      92.30022
+    ],
+    "country": "Mongolia",
+    "key": "Zergiin khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 606
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1838
+  },
+  "Burgasny Khiid-Mongolia": {
+    "name": "Burgasny Khiid",
+    "other_names": [],
+    "coords": [
+      47.10118,
+      92.44396
+    ],
+    "country": "Mongolia",
+    "key": "Burgasny Khiid-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 548
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1838
+  },
+  "Namnangiin khuree-Mongolia": {
+    "name": "Namnangiin khuree",
+    "other_names": [],
+    "coords": [
+      49.22523,
+      102.17957
+    ],
+    "country": "Mongolia",
+    "key": "Namnangiin khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1820": 486,
+      "1911": 540
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1785
+  },
+  "Unstiin khiid-Mongolia": {
+    "name": "Unstiin khiid",
+    "other_names": [],
+    "coords": [
+      45.4619,
+      105.14045
+    ],
+    "country": "Mongolia",
+    "key": "Unstiin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 340,
+      "1820": 393,
+      "1911": 436
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Bayankhongoryn khuree-Mongolia": {
+    "name": "Bayankhongoryn khuree",
+    "other_names": [],
+    "coords": [
+      46.42139,
+      100.07563
+    ],
+    "country": "Mongolia",
+    "key": "Bayankhongoryn khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 352,
+      "1820": 407,
+      "1911": 452
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Zostyn khuree-Mongolia": {
+    "name": "Zostyn khuree",
+    "other_names": [],
+    "coords": [
+      48.43319,
+      89.31765
+    ],
+    "country": "Mongolia",
+    "key": "Zostyn khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1776": 328,
+      "1820": 379,
+      "1911": 420
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1763
+  },
+  "Biger nomun khaany khuree-Mongolia": {
+    "name": "Biger nomun khaany khuree",
+    "other_names": [],
+    "coords": [
+      45.48362,
+      97.00531
+    ],
+    "country": "Mongolia",
+    "key": "Biger nomun khaany khuree-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1776": 354,
+      "1820": 409,
+      "1911": 454
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1763
+  },
+  "Dashtsepelin khiid-Mongolia": {
+    "name": "Dashtsepelin khiid",
+    "other_names": [
+      "Yundujinbalin"
+    ],
+    "coords": [
+      45.201,
+      104.00193
+    ],
+    "country": "Mongolia",
+    "key": "Dashtsepelin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 330,
+      "1820": 382,
+      "1911": 424
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1746
+  },
+  "Manzushir khiid-Mongolia": {
+    "name": "Manzushir khiid",
+    "other_names": [],
+    "coords": [
+      47.45371,
+      106.5941
+    ],
+    "country": "Mongolia",
+    "key": "Manzushir khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 313,
+      "1820": 362,
+      "1911": 402
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1737
+  },
+  "Bambar erdene lamyn khuree-Mongolia": {
+    "name": "Bambar erdene lamyn khuree",
+    "other_names": [],
+    "coords": [
+      47.11694,
+      107.14406
+    ],
+    "country": "Mongolia",
+    "key": "Bambar erdene lamyn khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 317,
+      "1820": 366,
+      "1911": 407
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Gungiin khuree-Mongolia": {
+    "name": "Gungiin khuree",
+    "other_names": [
+      "Tukhumiin khiid"
+    ],
+    "coords": [
+      46.55621,
+      105.03272
+    ],
+    "country": "Mongolia",
+    "key": "Gungiin khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 338,
+      "1820": 391,
+      "1911": 434
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Shar Tsukhiin khuree-Mongolia": {
+    "name": "Shar Tsukhiin khuree",
+    "other_names": [],
+    "coords": [
+      48.55997,
+      91.15687
+    ],
+    "country": "Mongolia",
+    "key": "Shar Tsukhiin khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1776": 358,
+      "1820": 414,
+      "1911": 459
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khoshuu khiid_Tsheet-Mongolia": {
+    "name": "Khoshuu khiid",
+    "other_names": [],
+    "coords": [
+      43.29022,
+      103.50944
+    ],
+    "country": "Mongolia",
+    "key": "Khoshuu khiid_Tsheet-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 361,
+      "1820": 418,
+      "1911": 463
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Uuld Beisiin Khuree-Mongolia": {
+    "name": "Uuld Beisiin Khuree",
+    "other_names": [],
+    "coords": [
+      48.05885,
+      102.33352
+    ],
+    "country": "Mongolia",
+    "key": "Uuld Beisiin Khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1820": 366,
+      "1911": 406
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1797
+  },
+  "Avzagyn khuree-Mongolia": {
+    "name": "Avzagyn khuree",
+    "other_names": [],
+    "coords": [
+      48.18055,
+      103.24341
+    ],
+    "country": "Mongolia",
+    "key": "Avzagyn khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1820": 384,
+      "1911": 427
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1820
+  },
+  "Duutyn khuree-Mongolia": {
+    "name": "Duutyn khuree",
+    "other_names": [],
+    "coords": [
+      47.30861,
+      96.54568
+    ],
+    "country": "Mongolia",
+    "key": "Duutyn khuree-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1911": 455
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1830
+  },
+  "Buuriin khiid-Mongolia": {
+    "name": "Buuriin khiid",
+    "other_names": [],
+    "coords": [
+      45.59239,
+      113.41414
+    ],
+    "country": "Mongolia",
+    "key": "Buuriin khiid-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 433
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1873
+  },
+  "Gegeenii khuree-Mongolia": {
+    "name": "Gegeenii khuree",
+    "other_names": [],
+    "coords": [
+      49.28746,
+      98.50238
+    ],
+    "country": "Mongolia",
+    "key": "Gegeenii khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 452
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1873
+  },
+  "Guchityn jasyn khiid-Mongolia": {
+    "name": "Guchityn jasyn khiid",
+    "other_names": [],
+    "coords": [
+      46.05813,
+      107.46742
+    ],
+    "country": "Mongolia",
+    "key": "Guchityn jasyn khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 323,
+      "1820": 372,
+      "1911": 413
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Murungiin khuree-Mongolia": {
+    "name": "Murungiin khuree",
+    "other_names": [],
+    "coords": [
+      49.38323,
+      100.08661
+    ],
+    "country": "Mongolia",
+    "key": "Murungiin khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 333,
+      "1820": 385,
+      "1911": 428
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khanuin khuree-Mongolia": {
+    "name": "Khanuin khuree",
+    "other_names": [],
+    "coords": [
+      48.48948,
+      101.56465
+    ],
+    "country": "Mongolia",
+    "key": "Khanuin khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 291,
+      "1820": 335,
+      "1911": 373
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Sangiin dalain khuree-Mongolia": {
+    "name": "Sangiin dalain khuree",
+    "other_names": [],
+    "coords": [
+      45.08279,
+      97.45512
+    ],
+    "country": "Mongolia",
+    "key": "Sangiin dalain khuree-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1776": 266,
+      "1820": 307,
+      "1911": 341
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Dari ekh lamyn khiid-Mongolia": {
+    "name": "Dari ekh lamyn khiid",
+    "other_names": [],
+    "coords": [
+      49.22091,
+      105.40828
+    ],
+    "country": "Mongolia",
+    "key": "Dari ekh lamyn khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1820": 346,
+      "1911": 384
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1800
+  },
+  "Baligiin khuree-Mongolia": {
+    "name": "Baligiin khuree",
+    "other_names": [
+      "Narangiin khuree"
+    ],
+    "coords": [
+      49.22,
+      102.53
+    ],
+    "country": "Mongolia",
+    "key": "Baligiin khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1820": 316,
+      "1911": 352
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1816
+  },
+  "Tugrugiin khuree-Mongolia": {
+    "name": "Tugrugiin khuree",
+    "other_names": [],
+    "coords": [
+      47.24772,
+      92.13357
+    ],
+    "country": "Mongolia",
+    "key": "Tugrugiin khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1820": 296,
+      "1911": 329
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1778
+  },
+  "Tsagaan burgasny khuree-Mongolia": {
+    "name": "Tsagaan burgasny khuree",
+    "other_names": [
+      "Bayngolyn khuree"
+    ],
+    "coords": [
+      49.27372,
+      100.54805
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaan burgasny khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1820": 294,
+      "1911": 327
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1805
+  },
+  "Dayanchiin khiid-Mongolia": {
+    "name": "Dayanchiin khiid",
+    "other_names": [],
+    "coords": [
+      46.22241,
+      112.1214
+    ],
+    "country": "Mongolia",
+    "key": "Dayanchiin khiid-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1720": 190,
+      "1776": 218,
+      "1820": 252,
+      "1911": 280
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1715
+  },
+  "Udgany khuree-Mongolia": {
+    "name": "Udgany khuree",
+    "other_names": [],
+    "coords": [
+      50.0031,
+      100.17109
+    ],
+    "country": "Mongolia",
+    "key": "Udgany khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1720": 186,
+      "1776": 213,
+      "1820": 246,
+      "1911": 274
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1710
+  },
+  "Khorchingiin khiid-Mongolia": {
+    "name": "Khorchingiin khiid",
+    "other_names": [],
+    "coords": [
+      47.51661,
+      102.5078
+    ],
+    "country": "Mongolia",
+    "key": "Khorchingiin khiid-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 228,
+      "1820": 263,
+      "1911": 293
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Burdnii dugana khuree-Mongolia": {
+    "name": "Burdnii dugana khuree",
+    "other_names": [
+      "Burdnii dugana/khuree"
+    ],
+    "coords": [
+      47.91371,
+      101.74798
+    ],
+    "country": "Mongolia",
+    "key": "Burdnii dugana khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 232,
+      "1820": 267,
+      "1911": 297
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Zurkh chandmaniin khiid-Mongolia": {
+    "name": "Zurkh chandmaniin khiid",
+    "other_names": [],
+    "coords": [
+      45.56837,
+      111.1816
+    ],
+    "country": "Mongolia",
+    "key": "Zurkh chandmaniin khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 222,
+      "1820": 256,
+      "1911": 285
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Beisiin khuree-Mongolia": {
+    "name": "Beisiin khuree",
+    "other_names": [],
+    "coords": [
+      47.18825,
+      101.1578
+    ],
+    "country": "Mongolia",
+    "key": "Beisiin khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1820": 241,
+      "1911": 268
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1818
+  },
+  "Guruuchnii khuree-Mongolia": {
+    "name": "Guruuchnii khuree",
+    "other_names": [],
+    "coords": [
+      50.00315,
+      101.1707
+    ],
+    "country": "Mongolia",
+    "key": "Guruuchnii khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1820": 267,
+      "1911": 297
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1777
+  },
+  "Agityn khuree-Mongolia": {
+    "name": "Agityn khuree",
+    "other_names": [],
+    "coords": [
+      47.29894,
+      96.49278
+    ],
+    "country": "Mongolia",
+    "key": "Agityn khuree-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1911": 308
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1850
+  },
+  "Tunkhiin khuree-Mongolia": {
+    "name": "Tunkhiin khuree",
+    "other_names": [],
+    "coords": [
+      48.54987,
+      106.04951
+    ],
+    "country": "Mongolia",
+    "key": "Tunkhiin khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 312
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1894
+  },
+  "Janchivlin khuree-Mongolia": {
+    "name": "Janchivlin khuree",
+    "other_names": [],
+    "coords": [
+      47.35922,
+      107.37021
+    ],
+    "country": "Mongolia",
+    "key": "Janchivlin khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 304
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1830
+  },
+  "Mogoin khuree-Mongolia": {
+    "name": "Mogoin khuree",
+    "other_names": [],
+    "coords": [
+      46.17897,
+      93.21115
+    ],
+    "country": "Mongolia",
+    "key": "Mogoin khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 269
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1860
+  },
+  "Shireet lamyn khiid-Mongolia": {
+    "name": "Shireet lamyn khiid",
+    "other_names": [],
+    "coords": [
+      43.33803,
+      106.01567
+    ],
+    "country": "Mongolia",
+    "key": "Shireet lamyn khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 305
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1840
+  },
+  "Tsee Gunii khuree-Mongolia": {
+    "name": "Tsee Gunii khuree",
+    "other_names": [],
+    "coords": [
+      46.41069,
+      102.45324
+    ],
+    "country": "Mongolia",
+    "key": "Tsee Gunii khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 312
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1846
+  },
+  "Khuvilgaan khiid-Mongolia": {
+    "name": "Khuvilgaan khiid",
+    "other_names": [],
+    "coords": [
+      45.49425,
+      105.55683
+    ],
+    "country": "Mongolia",
+    "key": "Khuvilgaan khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 190,
+      "1820": 220,
+      "1911": 244
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Tenuunii khuree-Mongolia": {
+    "name": "Tenuunii khuree",
+    "other_names": [],
+    "coords": [
+      48.1224,
+      108.2853
+    ],
+    "country": "Mongolia",
+    "key": "Tenuunii khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1820": 215,
+      "1911": 240
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1814
+  },
+  "Moltsogiin khiid-Mongolia": {
+    "name": "Moltsogiin khiid",
+    "other_names": [],
+    "coords": [
+      45.11537,
+      114.0356
+    ],
+    "country": "Mongolia",
+    "key": "Moltsogiin khiid-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1820": 212,
+      "1911": 236
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1808
+  },
+  "Tudev gunii khuree-Mongolia": {
+    "name": "Tudev gunii khuree",
+    "other_names": [],
+    "coords": [
+      47.40779,
+      103.52772
+    ],
+    "country": "Mongolia",
+    "key": "Tudev gunii khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1820": 213,
+      "1911": 237
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1779
+  },
+  "Aryn khambyn khiid-Mongolia": {
+    "name": "Aryn khambyn khiid",
+    "other_names": [],
+    "coords": [
+      46.57341,
+      116.49187
+    ],
+    "country": "Mongolia",
+    "key": "Aryn khambyn khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 159,
+      "1820": 184,
+      "1911": 204
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Nukhtiin khuree-Mongolia": {
+    "name": "Nukhtiin khuree",
+    "other_names": [],
+    "coords": [
+      48.56856,
+      99.32625
+    ],
+    "country": "Mongolia",
+    "key": "Nukhtiin khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 174,
+      "1820": 200,
+      "1911": 223
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khotontyn khuree-Mongolia": {
+    "name": "Khotontyn khuree",
+    "other_names": [],
+    "coords": [
+      47.1164,
+      102.09371
+    ],
+    "country": "Mongolia",
+    "key": "Khotontyn khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 230
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1830
+  },
+  "Khuisiin khuree-Mongolia": {
+    "name": "Khuisiin khuree",
+    "other_names": [],
+    "coords": [
+      49.59991,
+      99.1849
+    ],
+    "country": "Mongolia",
+    "key": "Khuisiin khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 196
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1840
+  },
+  "Mogodyn khuree-Mongolia": {
+    "name": "Mogodyn khuree",
+    "other_names": [],
+    "coords": [
+      48.57308,
+      103.69517
+    ],
+    "country": "Mongolia",
+    "key": "Mogodyn khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 205
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1850
+  },
+  "Khailantain khuree-Mongolia": {
+    "name": "Khailantain khuree",
+    "other_names": [],
+    "coords": [
+      49.17341,
+      102.61597
+    ],
+    "country": "Mongolia",
+    "key": "Khailantain khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 165,
+      "1820": 190,
+      "1911": 211
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Baataryn khiid-Mongolia": {
+    "name": "Baataryn khiid",
+    "other_names": [],
+    "coords": [
+      47.17272,
+      109.25119
+    ],
+    "country": "Mongolia",
+    "key": "Baataryn khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 159,
+      "1820": 183,
+      "1911": 204
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1755
+  },
+  "Tugrugiin khiid-Mongolia": {
+    "name": "Tugrugiin khiid",
+    "other_names": [],
+    "coords": [
+      45.43069,
+      104.21691
+    ],
+    "country": "Mongolia",
+    "key": "Tugrugiin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 183
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1900
+  },
+  "Asaityn khuree-Mongolia": {
+    "name": "Asaityn khuree",
+    "other_names": [],
+    "coords": [
+      48.21082,
+      100.37703
+    ],
+    "country": "Mongolia",
+    "key": "Asaityn khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 141,
+      "1820": 163,
+      "1911": 180
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Tsagaan sumiin golyn khuree-Mongolia": {
+    "name": "Tsagaan sumiin golyn khuree",
+    "other_names": [],
+    "coords": [
+      47.04389,
+      102.04808
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaan sumiin golyn khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 140,
+      "1820": 162,
+      "1911": 179
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Ikh Nomgony khiid-Mongolia": {
+    "name": "Ikh Nomgony khiid",
+    "other_names": [],
+    "coords": [
+      47.17098,
+      103.33912
+    ],
+    "country": "Mongolia",
+    "key": "Ikh Nomgony khiid-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 144,
+      "1820": 166,
+      "1911": 184
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Tashiriin khiid-Mongolia": {
+    "name": "Tashiriin khiid",
+    "other_names": [],
+    "coords": [
+      48.13833,
+      103.03183
+    ],
+    "country": "Mongolia",
+    "key": "Tashiriin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 134,
+      "1820": 154,
+      "1911": 171
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Monchaagiin khuree-Mongolia": {
+    "name": "Monchaagiin khuree",
+    "other_names": [
+      "Kharganatyn khiid"
+    ],
+    "coords": [
+      48.56861,
+      89.0861
+    ],
+    "country": "Mongolia",
+    "key": "Monchaagiin khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1776": 128,
+      "1820": 148,
+      "1911": 164
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khevtuuliin khiid-Mongolia": {
+    "name": "Khevtuuliin khiid",
+    "other_names": [],
+    "coords": [
+      45.25913,
+      105.13665
+    ],
+    "country": "Mongolia",
+    "key": "Khevtuuliin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 133,
+      "1820": 154,
+      "1911": 170
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Ikh bulgiin khiid-Mongolia": {
+    "name": "Ikh bulgiin khiid",
+    "other_names": [],
+    "coords": [
+      45.24319,
+      113.18549
+    ],
+    "country": "Mongolia",
+    "key": "Ikh bulgiin khiid-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1820": 139,
+      "1911": 154
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1820
+  },
+  "Tsogtsolyn khiid-Mongolia": {
+    "name": "Tsogtsolyn khiid",
+    "other_names": [],
+    "coords": [
+      43.05635,
+      107.25839
+    ],
+    "country": "Mongolia",
+    "key": "Tsogtsolyn khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1720": 100,
+      "1776": 114,
+      "1820": 131,
+      "1911": 146
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1718
+  },
+  "Biluutiin khuree-Mongolia": {
+    "name": "Biluutiin khuree",
+    "other_names": [],
+    "coords": [
+      47.0426,
+      98.17702
+    ],
+    "country": "Mongolia",
+    "key": "Biluutiin khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 114,
+      "1820": 131,
+      "1911": 146
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Sain Usny Tsagaan Ovoony khiid-Mongolia": {
+    "name": "Sain Usny Tsagaan Ovoony khiid",
+    "other_names": [],
+    "coords": [
+      45.30022,
+      111.05745
+    ],
+    "country": "Mongolia",
+    "key": "Sain Usny Tsagaan Ovoony khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 105,
+      "1820": 120,
+      "1911": 134
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Luusyn khiid-Mongolia": {
+    "name": "Luusyn khiid",
+    "other_names": [],
+    "coords": [
+      45.14503,
+      105.42077
+    ],
+    "country": "Mongolia",
+    "key": "Luusyn khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 109,
+      "1820": 125,
+      "1911": 139
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khadan usny khiid-Mongolia": {
+    "name": "Khadan usny khiid",
+    "other_names": [],
+    "coords": [
+      46.09371,
+      105.11985
+    ],
+    "country": "Mongolia",
+    "key": "Khadan usny khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 110,
+      "1820": 126,
+      "1911": 141
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Dalai khiid-Mongolia": {
+    "name": "Dalai khiid",
+    "other_names": [],
+    "coords": [
+      44.12633,
+      106.03018
+    ],
+    "country": "Mongolia",
+    "key": "Dalai khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 115,
+      "1820": 133,
+      "1911": 148
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Gandan khiid-Mongolia": {
+    "name": "Gandan khiid",
+    "other_names": [],
+    "coords": [
+      49.41026,
+      95.57679
+    ],
+    "country": "Mongolia",
+    "key": "Gandan khiid-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1776": 107,
+      "1820": 123,
+      "1911": 137
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Argalantyn khuree-Mongolia": {
+    "name": "Argalantyn khuree",
+    "other_names": [],
+    "coords": [
+      48.13427,
+      96.56115
+    ],
+    "country": "Mongolia",
+    "key": "Argalantyn khuree-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1776": 120,
+      "1820": 138,
+      "1911": 154
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Bor uzuuriin khuree-Mongolia": {
+    "name": "Bor uzuuriin khuree",
+    "other_names": [],
+    "coords": [
+      45.48328,
+      92.17328
+    ],
+    "country": "Mongolia",
+    "key": "Bor uzuuriin khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1776": 109,
+      "1820": 125,
+      "1911": 140
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Gilberiin khiid-Mongolia": {
+    "name": "Gilberiin khiid",
+    "other_names": [],
+    "coords": [
+      48.54487,
+      110.57341
+    ],
+    "country": "Mongolia",
+    "key": "Gilberiin khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 115,
+      "1820": 132,
+      "1911": 148
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1748
+  },
+  "Shar khulsny khiid-Mongolia": {
+    "name": "Shar khulsny khiid",
+    "other_names": [],
+    "coords": [
+      44.38885,
+      104.04308
+    ],
+    "country": "Mongolia",
+    "key": "Shar khulsny khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 119,
+      "1820": 137,
+      "1911": 153
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khurkhree golyn khiid-Mongolia": {
+    "name": "Khurkhree golyn khiid",
+    "other_names": [],
+    "coords": [
+      45.38102,
+      97.37668
+    ],
+    "country": "Mongolia",
+    "key": "Khurkhree golyn khiid-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1911": 144
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1840
+  },
+  "Khugshnii khuree-Mongolia": {
+    "name": "Khugshnii khuree",
+    "other_names": [],
+    "coords": [
+      48.16334,
+      114.55029
+    ],
+    "country": "Mongolia",
+    "key": "Khugshnii khuree-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1911": 152
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1876
+  },
+  "Namiryn khuree-Mongolia": {
+    "name": "Namiryn khuree",
+    "other_names": [],
+    "coords": [
+      49.06395,
+      91.43103
+    ],
+    "country": "Mongolia",
+    "key": "Namiryn khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 141
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1830
+  },
+  "Evderkhii khiid-Mongolia": {
+    "name": "Evderkhii khiid",
+    "other_names": [],
+    "coords": [
+      48.32299,
+      91.35228
+    ],
+    "country": "Mongolia",
+    "key": "Evderkhii khiid-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 149
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1840
+  },
+  "Zuun Ganjuuryn khiid-Mongolia": {
+    "name": "Zuun Ganjuuryn khiid",
+    "other_names": [],
+    "coords": [
+      45.50829,
+      107.32789
+    ],
+    "country": "Mongolia",
+    "key": "Zuun Ganjuuryn khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1720": 97,
+      "1776": 111,
+      "1820": 128,
+      "1911": 142
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1705
+  },
+  "Bugdgeenii khuree-Mongolia": {
+    "name": "Bugdgeenii khuree",
+    "other_names": [],
+    "coords": [
+      49.06988,
+      100.03154
+    ],
+    "country": "Mongolia",
+    "key": "Bugdgeenii khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 132
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1830
+  },
+  "Mengetiin khiid-Mongolia": {
+    "name": "Mengetiin khiid",
+    "other_names": [],
+    "coords": [
+      45.25869,
+      105.05979
+    ],
+    "country": "Mongolia",
+    "key": "Mengetiin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 97,
+      "1820": 111,
+      "1911": 124
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Baga nardyn khiid-Mongolia": {
+    "name": "Baga nardyn khiid",
+    "other_names": [],
+    "coords": [
+      45.4028,
+      108.59944
+    ],
+    "country": "Mongolia",
+    "key": "Baga nardyn khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 89,
+      "1820": 103,
+      "1911": 114
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khuungiin khuree-Mongolia": {
+    "name": "Khuungiin khuree",
+    "other_names": [],
+    "coords": [
+      48.61341,
+      99.56389
+    ],
+    "country": "Mongolia",
+    "key": "Khuungiin khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1820": 110,
+      "1911": 123
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1807
+  },
+  "Chavchiryn khiid-Mongolia": {
+    "name": "Chavchiryn khiid",
+    "other_names": [],
+    "coords": [
+      45.3966,
+      104.47266
+    ],
+    "country": "Mongolia",
+    "key": "Chavchiryn khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 89,
+      "1820": 103,
+      "1911": 115
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Rashaantyn khuree-Mongolia": {
+    "name": "Rashaantyn khuree",
+    "other_names": [],
+    "coords": [
+      48.53929,
+      102.30888
+    ],
+    "country": "Mongolia",
+    "key": "Rashaantyn khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 80,
+      "1820": 92,
+      "1911": 102
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Duvkhen khiid-Mongolia": {
+    "name": "Duvkhen khiid",
+    "other_names": [],
+    "coords": [
+      48.45605,
+      101.10064
+    ],
+    "country": "Mongolia",
+    "key": "Duvkhen khiid-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 95
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1900
+  },
+  "Uguumuriin khiid-Mongolia": {
+    "name": "Uguumuriin khiid",
+    "other_names": [],
+    "coords": [
+      45.32396,
+      112.09325
+    ],
+    "country": "Mongolia",
+    "key": "Uguumuriin khiid-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1820": 80,
+      "1911": 90
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1784
+  },
+  "Uul manbemiin khiid-Mongolia": {
+    "name": "Uul manbemiin khiid",
+    "other_names": [],
+    "coords": [
+      45.34804,
+      107.40668
+    ],
+    "country": "Mongolia",
+    "key": "Uul manbemiin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 79,
+      "1820": 92,
+      "1911": 101
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1757
+  },
+  "Aryn khuree-Mongolia": {
+    "name": "Aryn khuree",
+    "other_names": [],
+    "coords": [
+      46.51433,
+      95.43722
+    ],
+    "country": "Mongolia",
+    "key": "Aryn khuree-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1820": 88,
+      "1911": 97
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1819
+  },
+  "Sharyn khiid-Mongolia": {
+    "name": "Sharyn khiid",
+    "other_names": [],
+    "coords": [
+      49.11829,
+      106.36508
+    ],
+    "country": "Mongolia",
+    "key": "Sharyn khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 67,
+      "1820": 76,
+      "1911": 85
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Tunkheliin khiid-Mongolia": {
+    "name": "Tunkheliin khiid",
+    "other_names": [],
+    "coords": [
+      48.31716,
+      106.496
+    ],
+    "country": "Mongolia",
+    "key": "Tunkheliin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 68,
+      "1820": 78,
+      "1911": 87
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Tsagaan aryn khuree-Mongolia": {
+    "name": "Tsagaan aryn khuree",
+    "other_names": [],
+    "coords": [
+      46.49578,
+      93.23992
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaan aryn khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1776": 68,
+      "1820": 78,
+      "1911": 87
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Onongiin khaluun rashaany khiid-Mongolia": {
+    "name": "Onongiin khaluun rashaany khiid",
+    "other_names": [],
+    "coords": [
+      48.5645,
+      108.4945
+    ],
+    "country": "Mongolia",
+    "key": "Onongiin khaluun rashaany khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 72,
+      "1820": 82,
+      "1911": 92
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Aryn khuree_Sain-Mongolia": {
+    "name": "Aryn khuree",
+    "other_names": [],
+    "coords": [
+      48.2276,
+      99.27688
+    ],
+    "country": "Mongolia",
+    "key": "Aryn khuree_Sain-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 92
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1850
+  },
+  "Bayan munkhiin khiid-Mongolia": {
+    "name": "Bayan munkhiin khiid",
+    "other_names": [],
+    "coords": [
+      46.54209,
+      109.45445
+    ],
+    "country": "Mongolia",
+    "key": "Bayan munkhiin khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 63,
+      "1820": 72,
+      "1911": 80
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Ikh Khujirtyn khuree-Mongolia": {
+    "name": "Ikh Khujirtyn khuree",
+    "other_names": [
+      "Bor burgasny khural"
+    ],
+    "coords": [
+      48.51702,
+      100.10953
+    ],
+    "country": "Mongolia",
+    "key": "Ikh Khujirtyn khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 60,
+      "1820": 70,
+      "1911": 78
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Dordogoin khiid-Mongolia": {
+    "name": "Dordogoin khiid",
+    "other_names": [],
+    "coords": [
+      49.36957,
+      96.47244
+    ],
+    "country": "Mongolia",
+    "key": "Dordogoin khiid-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1911": 75
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1890
+  },
+  "Shuvuutain khiid-Mongolia": {
+    "name": "Shuvuutain khiid",
+    "other_names": [],
+    "coords": [
+      45.12376,
+      105.59448
+    ],
+    "country": "Mongolia",
+    "key": "Shuvuutain khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 57,
+      "1820": 66,
+      "1911": 74
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khar noyony khiid-Mongolia": {
+    "name": "Khar noyony khiid",
+    "other_names": [],
+    "coords": [
+      44.17269,
+      106.37712
+    ],
+    "country": "Mongolia",
+    "key": "Khar noyony khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 60,
+      "1820": 70,
+      "1911": 78
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Dalain khuree-Mongolia": {
+    "name": "Dalain khuree",
+    "other_names": [],
+    "coords": [
+      49.36076,
+      98.4927
+    ],
+    "country": "Mongolia",
+    "key": "Dalain khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 55,
+      "1820": 63,
+      "1911": 70
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Belsegiin khiid-Mongolia": {
+    "name": "Belsegiin khiid",
+    "other_names": [],
+    "coords": [
+      49.3022,
+      103.2882
+    ],
+    "country": "Mongolia",
+    "key": "Belsegiin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 71
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1891
+  },
+  "Baishintyn khuree-Mongolia": {
+    "name": "Baishintyn khuree",
+    "other_names": [],
+    "coords": [
+      47.27302,
+      105.02493
+    ],
+    "country": "Mongolia",
+    "key": "Baishintyn khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 71
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1876
+  },
+  "Ulaan Uzuuriin khuree-Mongolia": {
+    "name": "Ulaan Uzuuriin khuree",
+    "other_names": [],
+    "coords": [
+      45.59633,
+      91.5746
+    ],
+    "country": "Mongolia",
+    "key": "Ulaan Uzuuriin khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 75
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1890
+  },
+  "Erkhemseg beisiin khuree-Mongolia": {
+    "name": "Erkhemseg beisiin khuree",
+    "other_names": [],
+    "coords": [
+      47.59209,
+      117.48533
+    ],
+    "country": "Mongolia",
+    "key": "Erkhemseg beisiin khuree-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1911": 69
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1875
+  },
+  "Zambuugiin khiid-Mongolia": {
+    "name": "Zambuugiin khiid",
+    "other_names": [],
+    "coords": [
+      49.37023,
+      102.5652
+    ],
+    "country": "Mongolia",
+    "key": "Zambuugiin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 73
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1879
+  },
+  "Davkharyn khiid-Mongolia": {
+    "name": "Davkharyn khiid",
+    "other_names": [],
+    "coords": [
+      48.29529,
+      104.33284
+    ],
+    "country": "Mongolia",
+    "key": "Davkharyn khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 50,
+      "1820": 57,
+      "1911": 64
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Dambadarjaalin khiid-Mongolia": {
+    "name": "Dambadarjaalin khiid",
+    "other_names": [],
+    "coords": [
+      44.04158,
+      106.24566
+    ],
+    "country": "Mongolia",
+    "key": "Dambadarjaalin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 54,
+      "1820": 62,
+      "1911": 69
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Burdiin khuree-Mongolia": {
+    "name": "Burdiin khuree",
+    "other_names": [],
+    "coords": [
+      48.3936,
+      102.3721
+    ],
+    "country": "Mongolia",
+    "key": "Burdiin khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 65
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1870
+  },
+  "Dashdorjlin khiid-Mongolia": {
+    "name": "Dashdorjlin khiid",
+    "other_names": [],
+    "coords": [
+      46.34051,
+      112.15448
+    ],
+    "country": "Mongolia",
+    "key": "Dashdorjlin khiid-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 57
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1865
+  },
+  "Sajaa dorjiin khiid-Mongolia": {
+    "name": "Sajaa dorjiin khiid",
+    "other_names": [
+      "Tsorjiin khuree"
+    ],
+    "coords": [
+      46.12014,
+      106.02069
+    ],
+    "country": "Mongolia",
+    "key": "Sajaa dorjiin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 44,
+      "1820": 51,
+      "1911": 57
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Delgerekhiin khiid-Mongolia": {
+    "name": "Delgerekhiin khiid",
+    "other_names": [],
+    "coords": [
+      45.515,
+      104.18123
+    ],
+    "country": "Mongolia",
+    "key": "Delgerekhiin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 49,
+      "1820": 56,
+      "1911": 63
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Erdene uulyn khiid-Mongolia": {
+    "name": "Erdene uulyn khiid",
+    "other_names": [],
+    "coords": [
+      48.43665,
+      100.46932
+    ],
+    "country": "Mongolia",
+    "key": "Erdene uulyn khiid-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 61
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1905
+  },
+  "Khooltyn khuree-Mongolia": {
+    "name": "Khooltyn khuree",
+    "other_names": [],
+    "coords": [
+      47.91371,
+      100.34489
+    ],
+    "country": "Mongolia",
+    "key": "Khooltyn khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 58
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1903
+  },
+  "Murungiin khuree_Khvsgl-Mongolia": {
+    "name": "Murungiin khuree",
+    "other_names": [],
+    "coords": [
+      48.37117,
+      99.59309
+    ],
+    "country": "Mongolia",
+    "key": "Murungiin khuree_Khvsgl-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 62
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1874
+  },
+  "Burdnii khiid-Mongolia": {
+    "name": "Burdnii khiid",
+    "other_names": [],
+    "coords": [
+      48.87901,
+      99.42319
+    ],
+    "country": "Mongolia",
+    "key": "Burdnii khiid-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 61
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1870
+  },
+  "Alagiin khuree-Mongolia": {
+    "name": "Alagiin khuree",
+    "other_names": [],
+    "coords": [
+      49.0422,
+      90.25589
+    ],
+    "country": "Mongolia",
+    "key": "Alagiin khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 58
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1911
+  },
+  "Dund Jargalantyn Khuree-Mongolia": {
+    "name": "Dund Jargalantyn Khuree",
+    "other_names": [],
+    "coords": [
+      47.01265,
+      91.03013
+    ],
+    "country": "Mongolia",
+    "key": "Dund Jargalantyn Khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 59
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1890
+  },
+  "Beisiin khuree_Khovd-Mongolia": {
+    "name": "Beisiin khuree",
+    "other_names": [],
+    "coords": [
+      46.05459,
+      91.31122
+    ],
+    "country": "Mongolia",
+    "key": "Beisiin khuree_Khovd-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 57
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1910
+  },
+  "Taijiin khuree-Mongolia": {
+    "name": "Taijiin khuree",
+    "other_names": [],
+    "coords": [
+      46.13694,
+      91.26675
+    ],
+    "country": "Mongolia",
+    "key": "Taijiin khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 54
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1910
+  },
+  "Bayany khiid-Mongolia": {
+    "name": "Bayany khiid",
+    "other_names": [],
+    "coords": [
+      44.45351,
+      106.10182
+    ],
+    "country": "Mongolia",
+    "key": "Bayany khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 42,
+      "1820": 49,
+      "1911": 54
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Barjingiin khiid-Mongolia": {
+    "name": "Barjingiin khiid",
+    "other_names": [],
+    "coords": [
+      48.12104,
+      104.4144
+    ],
+    "country": "Mongolia",
+    "key": "Barjingiin khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 42,
+      "1820": 48,
+      "1911": 53
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Bumbatyn khiid-Mongolia": {
+    "name": "Bumbatyn khiid",
+    "other_names": [],
+    "coords": [
+      48.53324,
+      99.58307
+    ],
+    "country": "Mongolia",
+    "key": "Bumbatyn khiid-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 43,
+      "1820": 49,
+      "1911": 54
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Tsagaan khudgiin khiid-Mongolia": {
+    "name": "Tsagaan khudgiin khiid",
+    "other_names": [],
+    "coords": [
+      45.21291,
+      113.819
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaan khudgiin khiid-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1820": 43,
+      "1911": 48
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1780
+  },
+  "Asartyn khiid-Mongolia": {
+    "name": "Asartyn khiid",
+    "other_names": [],
+    "coords": [
+      48.39243,
+      111.114
+    ],
+    "country": "Mongolia",
+    "key": "Asartyn khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1911": 54
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1884
+  },
+  "Rashaantyn khuree_Khvsgl-Mongolia": {
+    "name": "Rashaantyn khuree",
+    "other_names": [],
+    "coords": [
+      49.07914,
+      101.25693
+    ],
+    "country": "Mongolia",
+    "key": "Rashaantyn khuree_Khvsgl-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1680": 23,
+      "1720": 28,
+      "1776": 32,
+      "1820": 38,
+      "1911": 42
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1678
+  },
+  "Kharganatyn khuree-Mongolia": {
+    "name": "Kharganatyn khuree",
+    "other_names": [],
+    "coords": [
+      46.08598,
+      91.30563
+    ],
+    "country": "Mongolia",
+    "key": "Kharganatyn khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1776": 33,
+      "1820": 39,
+      "1911": 43
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Aman usny khiid-Mongolia": {
+    "name": "Aman usny khiid",
+    "other_names": [],
+    "coords": [
+      46.07373,
+      104.2812
+    ],
+    "country": "Mongolia",
+    "key": "Aman usny khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 32,
+      "1820": 37,
+      "1911": 41
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Bayanzurkhiin khiid-Mongolia": {
+    "name": "Bayanzurkhiin khiid",
+    "other_names": [],
+    "coords": [
+      47.33423,
+      109.05214
+    ],
+    "country": "Mongolia",
+    "key": "Bayanzurkhiin khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1820": 40,
+      "1911": 43
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1807
+  },
+  "Nariiny khuree-Mongolia": {
+    "name": "Nariiny khuree",
+    "other_names": [],
+    "coords": [
+      48.3956,
+      99.51849
+    ],
+    "country": "Mongolia",
+    "key": "Nariiny khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1820": 43,
+      "1911": 47
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1810
+  },
+  "Tsagaan chuluuny khiid-Mongolia": {
+    "name": "Tsagaan chuluuny khiid",
+    "other_names": [],
+    "coords": [
+      45.42033,
+      111.29752
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaan chuluuny khiid-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1911": 44
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1860
+  },
+  "Khar tsokhion khuree-Mongolia": {
+    "name": "Khar tsokhion khuree",
+    "other_names": [],
+    "coords": [
+      47.48533,
+      91.40827
+    ],
+    "country": "Mongolia",
+    "key": "Khar tsokhion khuree-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 45
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1880
+  },
+  "Khankhyn khuree-Mongolia": {
+    "name": "Khankhyn khuree",
+    "other_names": [],
+    "coords": [
+      51.3023,
+      100.4017
+    ],
+    "country": "Mongolia",
+    "key": "Khankhyn khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 45
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1880
+  },
+  "Agaryn khuree-Mongolia": {
+    "name": "Agaryn khuree",
+    "other_names": [],
+    "coords": [
+      49.71094,
+      98.52291
+    ],
+    "country": "Mongolia",
+    "key": "Agaryn khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 47
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1840
+  },
+  "Taviny khiid-Mongolia": {
+    "name": "Taviny khiid",
+    "other_names": [],
+    "coords": [
+      45.42396,
+      107.16321
+    ],
+    "country": "Mongolia",
+    "key": "Taviny khiid-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 27,
+      "1820": 31,
+      "1911": 35
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Ulgiin khiid-Mongolia": {
+    "name": "Ulgiin khiid",
+    "other_names": [],
+    "coords": [
+      47.51711,
+      101.69437
+    ],
+    "country": "Mongolia",
+    "key": "Ulgiin khiid-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 32
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1832
+  },
+  "Jarantain khuree-Mongolia": {
+    "name": "Jarantain khuree",
+    "other_names": [
+      "Jarantain khuree (Deed khuree)"
+    ],
+    "coords": [
+      48.26209,
+      102.01579
+    ],
+    "country": "Mongolia",
+    "key": "Jarantain khuree-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1720": 20,
+      "1776": 23,
+      "1820": 26,
+      "1911": 29
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1688
+  },
+  "Belchiriin khuree-Mongolia": {
+    "name": "Belchiriin khuree",
+    "other_names": [],
+    "coords": [
+      48.38558,
+      97.42361
+    ],
+    "country": "Mongolia",
+    "key": "Belchiriin khuree-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1776": 22,
+      "1820": 25,
+      "1911": 27
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khorigiin khuree-Mongolia": {
+    "name": "Khorigiin khuree",
+    "other_names": [],
+    "coords": [
+      50.4082,
+      99.13549
+    ],
+    "country": "Mongolia",
+    "key": "Khorigiin khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 21,
+      "1820": 24,
+      "1911": 27
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Zagastain khuree-Mongolia": {
+    "name": "Zagastain khuree",
+    "other_names": [],
+    "coords": [
+      48.27119,
+      99.39801
+    ],
+    "country": "Mongolia",
+    "key": "Zagastain khuree-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 28
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1870
+  },
+  "Bumbatyn deed khuree-Mongolia": {
+    "name": "Bumbatyn deed khuree",
+    "other_names": [],
+    "coords": [
+      48.79308,
+      103.46671
+    ],
+    "country": "Mongolia",
+    "key": "Bumbatyn deed khuree-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 28
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1880
+  },
+  "Amarbayasgalant_Tsheet-Mongolia": {
+    "name": "Amarbayasgalant",
+    "other_names": [],
+    "coords": [
+      49.28785,
+      105.0512
+    ],
+    "country": "Mongolia",
+    "key": "Amarbayasgalant_Tsheet-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 8878,
+      "1820": 10244,
+      "1911": 11383
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1727
+  },
+  "Baldanbereeven-Mongolia": {
+    "name": "Baldanbereeven",
+    "other_names": [],
+    "coords": [
+      47.45524,
+      109.35279
+    ],
+    "country": "Mongolia",
+    "key": "Baldanbereeven-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1820": 4311,
+      "1911": 4790
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1794
+  },
+  "Dashgaldan-Mongolia": {
+    "name": "Dashgaldan",
+    "other_names": [],
+    "coords": [
+      46.03425,
+      99.21369
+    ],
+    "country": "Mongolia",
+    "key": "Dashgaldan-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 1641,
+      "1820": 1894,
+      "1911": 2104
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Amar buyant-Mongolia": {
+    "name": "Amar buyant",
+    "other_names": [],
+    "coords": [
+      44.37646,
+      98.42287
+    ],
+    "country": "Mongolia",
+    "key": "Amar buyant-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 1226,
+      "1820": 1415,
+      "1911": 1572
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Erdene zuu-Mongolia": {
+    "name": "Erdene zuu",
+    "other_names": [],
+    "coords": [
+      47.12137,
+      102.5059
+    ],
+    "country": "Mongolia",
+    "key": "Erdene zuu-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1680": 594,
+      "1720": 735,
+      "1776": 843,
+      "1820": 972,
+      "1911": 1081
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1585
+  },
+  "Ovoon sum-Mongolia": {
+    "name": "Ovoon sum",
+    "other_names": [],
+    "coords": [
+      45.28208,
+      114.35209
+    ],
+    "country": "Mongolia",
+    "key": "Ovoon sum-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 941,
+      "1820": 1085,
+      "1911": 1206
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Akhai beisiin dugan-Mongolia": {
+    "name": "Akhai beisiin dugan",
+    "other_names": [],
+    "coords": [
+      46.37302,
+      109.24344
+    ],
+    "country": "Mongolia",
+    "key": "Akhai beisiin dugan-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1911": 844
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1898
+  },
+  "Ganjuuryn khural-Mongolia": {
+    "name": "Ganjuuryn khural",
+    "other_names": [],
+    "coords": [
+      45.42462,
+      105.5921
+    ],
+    "country": "Mongolia",
+    "key": "Ganjuuryn khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 593,
+      "1820": 683,
+      "1911": 760
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khuiten-Mongolia": {
+    "name": "Khuiten",
+    "other_names": [],
+    "coords": [
+      45.51432,
+      101.50829
+    ],
+    "country": "Mongolia",
+    "key": "Khuiten-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 526,
+      "1820": 607,
+      "1911": 674
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1726
+  },
+  "Terguun bayan soum-Mongolia": {
+    "name": "Terguun bayan soum",
+    "other_names": [],
+    "coords": [
+      47.08223,
+      115.37524
+    ],
+    "country": "Mongolia",
+    "key": "Terguun bayan soum-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1911": 656
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1850
+  },
+  "Gandanshadavpeljeelin-Mongolia": {
+    "name": "Gandanshadavpeljeelin",
+    "other_names": [],
+    "coords": [
+      49.33103,
+      93.49356
+    ],
+    "country": "Mongolia",
+    "key": "Gandanshadavpeljeelin-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 688
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1875
+  },
+  "Dashchoimbellin-Mongolia": {
+    "name": "Dashchoimbellin",
+    "other_names": [],
+    "coords": [
+      43.53943,
+      107.4387
+    ],
+    "country": "Mongolia",
+    "key": "Dashchoimbellin-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 473,
+      "1820": 546,
+      "1911": 607
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1732
+  },
+  "Dashgempilin-Mongolia": {
+    "name": "Dashgempilin",
+    "other_names": [],
+    "coords": [
+      50.28398,
+      99.51894
+    ],
+    "country": "Mongolia",
+    "key": "Dashgempilin-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 357,
+      "1820": 412,
+      "1911": 457
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1744
+  },
+  "Khuuchin Tuviin Am-Mongolia": {
+    "name": "Khuuchin Tuviin Am",
+    "other_names": [],
+    "coords": [
+      48.56467,
+      96.48829
+    ],
+    "country": "Mongolia",
+    "key": "Khuuchin Tuviin Am-Mongolia",
+    "region_id": "zasagt_khan_aimag",
+    "region": "zasagt_khan_aimag",
+    "population": {
+      "1776": 308,
+      "1820": 356,
+      "1911": 395
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Dambadarjaalin-Mongolia": {
+    "name": "Dambadarjaalin",
+    "other_names": [],
+    "coords": [
+      46.0042,
+      104.5699
+    ],
+    "country": "Mongolia",
+    "key": "Dambadarjaalin-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1820": 288,
+      "1911": 320
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1810
+  },
+  "Zeerengiin sum-Mongolia": {
+    "name": "Zeerengiin sum",
+    "other_names": [],
+    "coords": [
+      45.49447,
+      103.54723
+    ],
+    "country": "Mongolia",
+    "key": "Zeerengiin sum-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1820": 298,
+      "1911": 331
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1780
+  },
+  "Ugtam tegchinlen-Mongolia": {
+    "name": "Ugtam tegchinlen",
+    "other_names": [],
+    "coords": [
+      49.17083,
+      113.46052
+    ],
+    "country": "Mongolia",
+    "key": "Ugtam tegchinlen-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1911": 342
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1870
+  },
+  "Devsenbulgiin khural-Mongolia": {
+    "name": "Devsenbulgiin khural",
+    "other_names": [],
+    "coords": [
+      47.21617,
+      104.12419
+    ],
+    "country": "Mongolia",
+    "key": "Devsenbulgiin khural-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 337
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1886
+  },
+  "Guchin jas-Mongolia": {
+    "name": "Guchin jas",
+    "other_names": [],
+    "coords": [
+      45.21983,
+      100.00398
+    ],
+    "country": "Mongolia",
+    "key": "Guchin jas-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 178,
+      "1820": 205,
+      "1911": 228
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Doloo zag sum-Mongolia": {
+    "name": "Doloo zag sum",
+    "other_names": [],
+    "coords": [
+      42.57818,
+      106.07596
+    ],
+    "country": "Mongolia",
+    "key": "Doloo zag sum-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 191,
+      "1820": 220,
+      "1911": 245
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Ekhen zagiin khural-Mongolia": {
+    "name": "Ekhen zagiin khural",
+    "other_names": [],
+    "coords": [
+      42.5026,
+      105.818
+    ],
+    "country": "Mongolia",
+    "key": "Ekhen zagiin khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 167,
+      "1820": 193,
+      "1911": 214
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Bii bulagiin sum-Mongolia": {
+    "name": "Bii bulagiin sum",
+    "other_names": [],
+    "coords": [
+      49.239,
+      102.33485
+    ],
+    "country": "Mongolia",
+    "key": "Bii bulagiin sum-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1680": 99,
+      "1720": 122,
+      "1776": 140,
+      "1820": 162,
+      "1911": 180
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1588
+  },
+  "Zuukhein khural-Mongolia": {
+    "name": "Zuukhein khural",
+    "other_names": [],
+    "coords": [
+      48.43451,
+      105.33717
+    ],
+    "country": "Mongolia",
+    "key": "Zuukhein khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 140,
+      "1820": 162,
+      "1911": 179
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Gandanrashdarjaalin-Mongolia": {
+    "name": "Gandanrashdarjaalin",
+    "other_names": [],
+    "coords": [
+      49.64651,
+      93.16107
+    ],
+    "country": "Mongolia",
+    "key": "Gandanrashdarjaalin-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 170
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1890
+  },
+  "Zoogiin khural-Mongolia": {
+    "name": "Zoogiin khural",
+    "other_names": [],
+    "coords": [
+      48.52101,
+      99.67469
+    ],
+    "country": "Mongolia",
+    "key": "Zoogiin khural-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 130
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1867
+  },
+  "Nariin chingeliin khural-Mongolia": {
+    "name": "Nariin chingeliin khural",
+    "other_names": [],
+    "coords": [
+      48.50677,
+      104.17075
+    ],
+    "country": "Mongolia",
+    "key": "Nariin chingeliin khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 146
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1870
+  },
+  "Dalai jas-Mongolia": {
+    "name": "Dalai jas",
+    "other_names": [],
+    "coords": [
+      45.06658,
+      108.06083
+    ],
+    "country": "Mongolia",
+    "key": "Dalai jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 99,
+      "1820": 115,
+      "1911": 128
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khorin jas-Mongolia": {
+    "name": "Khorin jas",
+    "other_names": [],
+    "coords": [
+      46.14798,
+      105.37052
+    ],
+    "country": "Mongolia",
+    "key": "Khorin jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 89,
+      "1820": 103,
+      "1911": 114
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Tavin jas-Mongolia": {
+    "name": "Tavin jas",
+    "other_names": [],
+    "coords": [
+      46.23617,
+      105.44468
+    ],
+    "country": "Mongolia",
+    "key": "Tavin jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 90,
+      "1820": 104,
+      "1911": 115
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Shine shavi-Mongolia": {
+    "name": "Shine shavi",
+    "other_names": [],
+    "coords": [
+      46.16199,
+      105.52359
+    ],
+    "country": "Mongolia",
+    "key": "Shine shavi-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 85,
+      "1820": 98,
+      "1911": 109
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Uizenkhai-Mongolia": {
+    "name": "Uizenkhai",
+    "other_names": [],
+    "coords": [
+      45.42428,
+      107.06224
+    ],
+    "country": "Mongolia",
+    "key": "Uizenkhai-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 94,
+      "1820": 109,
+      "1911": 121
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Tavany jas-Mongolia": {
+    "name": "Tavany jas",
+    "other_names": [],
+    "coords": [
+      45.323,
+      107.18734
+    ],
+    "country": "Mongolia",
+    "key": "Tavany jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 95,
+      "1820": 110,
+      "1911": 121
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Tegshiin jas-Mongolia": {
+    "name": "Tegshiin jas",
+    "other_names": [],
+    "coords": [
+      46.10845,
+      106.58254
+    ],
+    "country": "Mongolia",
+    "key": "Tegshiin jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 88,
+      "1820": 102,
+      "1911": 113
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khutuliin jas-Mongolia": {
+    "name": "Khutuliin jas",
+    "other_names": [],
+    "coords": [
+      44.40672,
+      107.01588
+    ],
+    "country": "Mongolia",
+    "key": "Khutuliin jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 84,
+      "1820": 97,
+      "1911": 107
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Dashgundedlen-Mongolia": {
+    "name": "Dashgundedlen",
+    "other_names": [],
+    "coords": [
+      46.4621,
+      113.5253
+    ],
+    "country": "Mongolia",
+    "key": "Dashgundedlen-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 97,
+      "1820": 112,
+      "1911": 124
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1763
+  },
+  "Dalain eejiin jas-Mongolia": {
+    "name": "Dalain eejiin jas",
+    "other_names": [],
+    "coords": [
+      45.32159,
+      106.07334
+    ],
+    "country": "Mongolia",
+    "key": "Dalain eejiin jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 91,
+      "1820": 105,
+      "1911": 117
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Seruun dugan-Mongolia": {
+    "name": "Seruun dugan",
+    "other_names": [],
+    "coords": [
+      49.02338,
+      110.41527
+    ],
+    "country": "Mongolia",
+    "key": "Seruun dugan-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 97,
+      "1820": 112,
+      "1911": 124
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Yesun zuiliin sum-Mongolia": {
+    "name": "Yesun zuiliin sum",
+    "other_names": [],
+    "coords": [
+      46.24028,
+      103.47729
+    ],
+    "country": "Mongolia",
+    "key": "Yesun zuiliin sum-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 84,
+      "1820": 97,
+      "1911": 107
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Zuun khural-Mongolia": {
+    "name": "Zuun khural",
+    "other_names": [],
+    "coords": [
+      46.13247,
+      103.03468
+    ],
+    "country": "Mongolia",
+    "key": "Zuun khural-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 90,
+      "1820": 104,
+      "1911": 115
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1776
+  },
+  "Uvgun datsan-Mongolia": {
+    "name": "Uvgun datsan",
+    "other_names": [],
+    "coords": [
+      48.37989,
+      91.53854
+    ],
+    "country": "Mongolia",
+    "key": "Uvgun datsan-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1820": 110,
+      "1911": 122
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1800
+  },
+  "Baruun ganjuur-Mongolia": {
+    "name": "Baruun ganjuur",
+    "other_names": [],
+    "coords": [
+      45.42382,
+      107.27296
+    ],
+    "country": "Mongolia",
+    "key": "Baruun ganjuur-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 118
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1871
+  },
+  "Lamyn mod-Mongolia": {
+    "name": "Lamyn mod",
+    "other_names": [],
+    "coords": [
+      48.0662,
+      91.55535
+    ],
+    "country": "Mongolia",
+    "key": "Lamyn mod-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 116
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1900
+  },
+  "Golyn datsan-Mongolia": {
+    "name": "Golyn datsan",
+    "other_names": [],
+    "coords": [
+      48.29976,
+      91.39521
+    ],
+    "country": "Mongolia",
+    "key": "Golyn datsan-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 121
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1860
+  },
+  "Uuldiin shar sum-Mongolia": {
+    "name": "Uuldiin shar sum",
+    "other_names": [],
+    "coords": [
+      48.01549,
+      91.36847
+    ],
+    "country": "Mongolia",
+    "key": "Uuldiin shar sum-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 111
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1850
+  },
+  "Khatgal kharuulyn dugan-Mongolia": {
+    "name": "Khatgal kharuulyn dugan",
+    "other_names": [],
+    "coords": [
+      49.11671,
+      100.08452
+    ],
+    "country": "Mongolia",
+    "key": "Khatgal kharuulyn dugan-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 102
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1889
+  },
+  "Urtuu khural-Mongolia": {
+    "name": "Urtuu khural",
+    "other_names": [],
+    "coords": [
+      47.00716,
+      98.09485
+    ],
+    "country": "Mongolia",
+    "key": "Urtuu khural-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 68,
+      "1820": 79,
+      "1911": 88
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1724
+  },
+  "Erengiin khural-Mongolia": {
+    "name": "Erengiin khural",
+    "other_names": [],
+    "coords": [
+      50.10411,
+      102.43372
+    ],
+    "country": "Mongolia",
+    "key": "Erengiin khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 99
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1850
+  },
+  "Dechinshadavpeljeelin-Mongolia": {
+    "name": "Dechinshadavpeljeelin",
+    "other_names": [],
+    "coords": [
+      49.17928,
+      95.14987
+    ],
+    "country": "Mongolia",
+    "key": "Dechinshadavpeljeelin-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1820": 77,
+      "1911": 85
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1818
+  },
+  "Darigatyn jas-Mongolia": {
+    "name": "Darigatyn jas",
+    "other_names": [],
+    "coords": [
+      46.30725,
+      107.07355
+    ],
+    "country": "Mongolia",
+    "key": "Darigatyn jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 69,
+      "1820": 79,
+      "1911": 88
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Baraatyn jas-Mongolia": {
+    "name": "Baraatyn jas",
+    "other_names": [],
+    "coords": [
+      46.41425,
+      106.2809
+    ],
+    "country": "Mongolia",
+    "key": "Baraatyn jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 66,
+      "1820": 77,
+      "1911": 85
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Zoogiin jas-Mongolia": {
+    "name": "Zoogiin jas",
+    "other_names": [],
+    "coords": [
+      45.47501,
+      106.15779
+    ],
+    "country": "Mongolia",
+    "key": "Zoogiin jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 60,
+      "1820": 71,
+      "1911": 78
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khartstain sum-Mongolia": {
+    "name": "Khartstain sum",
+    "other_names": [],
+    "coords": [
+      46.34183,
+      104.01005
+    ],
+    "country": "Mongolia",
+    "key": "Khartstain sum-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 52,
+      "1820": 60,
+      "1911": 67
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Avrakhyn jas-Mongolia": {
+    "name": "Avrakhyn jas",
+    "other_names": [],
+    "coords": [
+      45.13588,
+      108.01758
+    ],
+    "country": "Mongolia",
+    "key": "Avrakhyn jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 48,
+      "1820": 56,
+      "1911": 62
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Ijirgiin jas-Mongolia": {
+    "name": "Ijirgiin jas",
+    "other_names": [],
+    "coords": [
+      47.03475,
+      106.14111
+    ],
+    "country": "Mongolia",
+    "key": "Ijirgiin jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 49,
+      "1820": 56,
+      "1911": 62
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khyadgiin khural-Mongolia": {
+    "name": "Khyadgiin khural",
+    "other_names": [],
+    "coords": [
+      49.59117,
+      100.27556
+    ],
+    "country": "Mongolia",
+    "key": "Khyadgiin khural-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 47,
+      "1820": 55,
+      "1911": 60
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Iveeltiin khural-Mongolia": {
+    "name": "Iveeltiin khural",
+    "other_names": [],
+    "coords": [
+      48.52602,
+      104.06971
+    ],
+    "country": "Mongolia",
+    "key": "Iveeltiin khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 64
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1870
+  },
+  "Bulgiin khuitan-Mongolia": {
+    "name": "Bulgiin khuitan",
+    "other_names": [],
+    "coords": [
+      46.32584,
+      102.30707
+    ],
+    "country": "Mongolia",
+    "key": "Bulgiin khuitan-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 60
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1860
+  },
+  "Dugant jas-Mongolia": {
+    "name": "Dugant jas",
+    "other_names": [],
+    "coords": [
+      45.4774,
+      105.31915
+    ],
+    "country": "Mongolia",
+    "key": "Dugant jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 41,
+      "1820": 47,
+      "1911": 53
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Ulaan sum-Mongolia": {
+    "name": "Ulaan sum",
+    "other_names": [],
+    "coords": [
+      46.25159,
+      91.45082
+    ],
+    "country": "Mongolia",
+    "key": "Ulaan sum-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1776": 47,
+      "1820": 54,
+      "1911": 61
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khadatyn urtuu sum-Mongolia": {
+    "name": "Khadatyn urtuu sum",
+    "other_names": [],
+    "coords": [
+      46.0086,
+      102.3927
+    ],
+    "country": "Mongolia",
+    "key": "Khadatyn urtuu sum-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 46,
+      "1820": 54,
+      "1911": 60
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1764
+  },
+  "Naidan datsan-Mongolia": {
+    "name": "Naidan datsan",
+    "other_names": [],
+    "coords": [
+      48.52421,
+      91.46904
+    ],
+    "country": "Mongolia",
+    "key": "Naidan datsan-Mongolia",
+    "region_id": "khovd_frontier_district",
+    "region": "khovd_frontier_district",
+    "population": {
+      "1911": 62
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1905
+  },
+  "Khalkhyn sum-Mongolia": {
+    "name": "Khalkhyn sum",
+    "other_names": [],
+    "coords": [
+      47.3753,
+      118.373
+    ],
+    "country": "Mongolia",
+    "key": "Khalkhyn sum-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1720": 40,
+      "1776": 47,
+      "1820": 53,
+      "1911": 60
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1692
+  },
+  "Avai eejiin jas-Mongolia": {
+    "name": "Avai eejiin jas",
+    "other_names": [],
+    "coords": [
+      46.21428,
+      106.20612
+    ],
+    "country": "Mongolia",
+    "key": "Avai eejiin jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 40,
+      "1820": 46,
+      "1911": 51
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khorin khural-Mongolia": {
+    "name": "Khorin khural",
+    "other_names": [],
+    "coords": [
+      45.29497,
+      106.20355
+    ],
+    "country": "Mongolia",
+    "key": "Khorin khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1820": 47,
+      "1911": 52
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1820
+  },
+  "Beliin jas-Mongolia": {
+    "name": "Beliin jas",
+    "other_names": [],
+    "coords": [
+      46.22473,
+      106.42272
+    ],
+    "country": "Mongolia",
+    "key": "Beliin jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 51
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1910
+  },
+  "Maaniin khural-Mongolia": {
+    "name": "Maaniin khural",
+    "other_names": [],
+    "coords": [
+      43.46558,
+      104.12593
+    ],
+    "country": "Mongolia",
+    "key": "Maaniin khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 53
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1893
+  },
+  "Talyn khural-Mongolia": {
+    "name": "Talyn khural",
+    "other_names": [],
+    "coords": [
+      44.47519,
+      106.50549
+    ],
+    "country": "Mongolia",
+    "key": "Talyn khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 39,
+      "1820": 44,
+      "1911": 49
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Guyengiin jas-Mongolia": {
+    "name": "Guyengiin jas",
+    "other_names": [],
+    "coords": [
+      46.40522,
+      105.58518
+    ],
+    "country": "Mongolia",
+    "key": "Guyengiin jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 36,
+      "1820": 41,
+      "1911": 46
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Naimny khural-Mongolia": {
+    "name": "Naimny khural",
+    "other_names": [],
+    "coords": [
+      48.21443,
+      104.35229
+    ],
+    "country": "Mongolia",
+    "key": "Naimny khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 37,
+      "1820": 42,
+      "1911": 47
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Tolityn sum-Mongolia": {
+    "name": "Tolityn sum",
+    "other_names": [],
+    "coords": [
+      47.14249,
+      104.14375
+    ],
+    "country": "Mongolia",
+    "key": "Tolityn sum-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 36,
+      "1820": 41,
+      "1911": 46
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Gyalaadyn khural-Mongolia": {
+    "name": "Gyalaadyn khural",
+    "other_names": [],
+    "coords": [
+      50.13677,
+      99.21351
+    ],
+    "country": "Mongolia",
+    "key": "Gyalaadyn khural-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 38,
+      "1820": 43,
+      "1911": 48
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Nalikhyn khural-Mongolia": {
+    "name": "Nalikhyn khural",
+    "other_names": [],
+    "coords": [
+      43.12251,
+      105.34832
+    ],
+    "country": "Mongolia",
+    "key": "Nalikhyn khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 35,
+      "1820": 40,
+      "1911": 45
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Suvargana khural-Mongolia": {
+    "name": "Suvargana khural",
+    "other_names": [],
+    "coords": [
+      43.59239,
+      103.16574
+    ],
+    "country": "Mongolia",
+    "key": "Suvargana khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 34,
+      "1820": 39,
+      "1911": 44
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Bayan Jargallantyn dugan-Mongolia": {
+    "name": "Bayan Jargallantyn dugan",
+    "other_names": [],
+    "coords": [
+      48.19066,
+      100.19501
+    ],
+    "country": "Mongolia",
+    "key": "Bayan Jargallantyn dugan-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 44
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1882
+  },
+  "Bulag biluunii khural-Mongolia": {
+    "name": "Bulag biluunii khural",
+    "other_names": [],
+    "coords": [
+      44.26494,
+      105.52026
+    ],
+    "country": "Mongolia",
+    "key": "Bulag biluunii khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 33,
+      "1820": 38,
+      "1911": 42
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khalzan Gelengiin jas-Mongolia": {
+    "name": "Khalzan Gelengiin jas",
+    "other_names": [],
+    "coords": [
+      46.49338,
+      105.5894
+    ],
+    "country": "Mongolia",
+    "key": "Khalzan Gelengiin jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 32,
+      "1820": 38,
+      "1911": 42
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Gendlengiin jas-Mongolia": {
+    "name": "Gendlengiin jas",
+    "other_names": [],
+    "coords": [
+      47.27288,
+      105.49128
+    ],
+    "country": "Mongolia",
+    "key": "Gendlengiin jas-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1720": 22,
+      "1776": 26,
+      "1820": 30,
+      "1911": 33
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1686
+  },
+  "Khyaraany dugan-Mongolia": {
+    "name": "Khyaraany dugan",
+    "other_names": [],
+    "coords": [
+      50.19,
+      106.2939
+    ],
+    "country": "Mongolia",
+    "key": "Khyaraany dugan-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 28,
+      "1820": 32,
+      "1911": 35
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Ar Bulgiin khural-Mongolia": {
+    "name": "Ar Bulgiin khural",
+    "other_names": [],
+    "coords": [
+      48.26804,
+      105.37589
+    ],
+    "country": "Mongolia",
+    "key": "Ar Bulgiin khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 25,
+      "1820": 29,
+      "1911": 32
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Noyodyn khural-Mongolia": {
+    "name": "Noyodyn khural",
+    "other_names": [],
+    "coords": [
+      47.17416,
+      105.19587
+    ],
+    "country": "Mongolia",
+    "key": "Noyodyn khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 27,
+      "1820": 31,
+      "1911": 34
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Duganyn khavtgai-Mongolia": {
+    "name": "Duganyn khavtgai",
+    "other_names": [],
+    "coords": [
+      48.59121,
+      110.32538
+    ],
+    "country": "Mongolia",
+    "key": "Duganyn khavtgai-Mongolia",
+    "region_id": "setsen_khan_aimag",
+    "region": "setsen_khan_aimag",
+    "population": {
+      "1776": 28,
+      "1820": 33,
+      "1911": 36
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Zagzuugiin khural-Mongolia": {
+    "name": "Zagzuugiin khural",
+    "other_names": [],
+    "coords": [
+      49.39371,
+      100.00424
+    ],
+    "country": "Mongolia",
+    "key": "Zagzuugiin khural-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 27,
+      "1820": 31,
+      "1911": 34
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Jasyn denjiin dugan-Mongolia": {
+    "name": "Jasyn denjiin dugan",
+    "other_names": [],
+    "coords": [
+      49.79471,
+      100.14897
+    ],
+    "country": "Mongolia",
+    "key": "Jasyn denjiin dugan-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 29,
+      "1820": 33,
+      "1911": 37
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Uvgudiin khuin khural-Mongolia": {
+    "name": "Uvgudiin khuin khural",
+    "other_names": [],
+    "coords": [
+      49.34081,
+      97.41501
+    ],
+    "country": "Mongolia",
+    "key": "Uvgudiin khuin khural-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1776": 26,
+      "1820": 30,
+      "1911": 33
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Tsookhoryn khural-Mongolia": {
+    "name": "Tsookhoryn khural",
+    "other_names": [],
+    "coords": [
+      47.30107,
+      102.50893
+    ],
+    "country": "Mongolia",
+    "key": "Tsookhoryn khural-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 34
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1850
+  },
+  "Doloony khural-Mongolia": {
+    "name": "Doloony khural",
+    "other_names": [],
+    "coords": [
+      47.27061,
+      103.13872
+    ],
+    "country": "Mongolia",
+    "key": "Doloony khural-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 33
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1860
+  },
+  "Bayangolyn khural-Mongolia": {
+    "name": "Bayangolyn khural",
+    "other_names": [],
+    "coords": [
+      49.30239,
+      103.40121
+    ],
+    "country": "Mongolia",
+    "key": "Bayangolyn khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 33
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1870
+  },
+  "Tsagaan nuuryn khural-Mongolia": {
+    "name": "Tsagaan nuuryn khural",
+    "other_names": [],
+    "coords": [
+      47.39037,
+      105.05739
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaan nuuryn khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 33
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1880
+  },
+  "Tsagaan khadat-Mongolia": {
+    "name": "Tsagaan khadat",
+    "other_names": [],
+    "coords": [
+      44.57614,
+      106.22003
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaan khadat-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 23,
+      "1820": 26,
+      "1911": 29
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Dugana khural-Mongolia": {
+    "name": "Dugana khural",
+    "other_names": [],
+    "coords": [
+      43.59065,
+      102.25091
+    ],
+    "country": "Mongolia",
+    "key": "Dugana khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 22,
+      "1820": 25,
+      "1911": 27
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Khunjliin dugan-Mongolia": {
+    "name": "Khunjliin dugan",
+    "other_names": [],
+    "coords": [
+      48.35069,
+      99.20933
+    ],
+    "country": "Mongolia",
+    "key": "Khunjliin dugan-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 28
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1893
+  },
+  "Khavtsgaityn khural-Mongolia": {
+    "name": "Khavtsgaityn khural",
+    "other_names": [],
+    "coords": [
+      49.0006,
+      99.20817
+    ],
+    "country": "Mongolia",
+    "key": "Khavtsgaityn khural-Mongolia",
+    "region_id": "khovsgol_and_dariganga",
+    "region": "khovsgol_and_dariganga",
+    "population": {
+      "1911": 30
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1890
+  },
+  "Kharlagiin khural-Mongolia": {
+    "name": "Kharlagiin khural",
+    "other_names": [],
+    "coords": [
+      49.31341,
+      103.50118
+    ],
+    "country": "Mongolia",
+    "key": "Kharlagiin khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 20,
+      "1820": 22,
+      "1911": 24
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Kholtost nugyn khural-Mongolia": {
+    "name": "Kholtost nugyn khural",
+    "other_names": [],
+    "coords": [
+      49.37376,
+      104.33168
+    ],
+    "country": "Mongolia",
+    "key": "Kholtost nugyn khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 20,
+      "1820": 21,
+      "1911": 24
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Ovoot tolhoin dugan-Mongolia": {
+    "name": "Ovoot tolhoin dugan",
+    "other_names": [],
+    "coords": [
+      49.03823,
+      104.22696
+    ],
+    "country": "Mongolia",
+    "key": "Ovoot tolhoin dugan-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1720": 20,
+      "1776": 20,
+      "1820": 21,
+      "1911": 23
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1710
+  },
+  "Buuruljuutiin khural-Mongolia": {
+    "name": "Buuruljuutiin khural",
+    "other_names": [],
+    "coords": [
+      48.13634,
+      100.07341
+    ],
+    "country": "Mongolia",
+    "key": "Buuruljuutiin khural-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 20,
+      "1820": 20,
+      "1911": 22
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Bukhyn khural-Mongolia": {
+    "name": "Bukhyn khural",
+    "other_names": [],
+    "coords": [
+      49.06424,
+      104.00532
+    ],
+    "country": "Mongolia",
+    "key": "Bukhyn khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 20,
+      "1820": 21,
+      "1911": 23
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Tsookhoryn khural_Tsheet-Mongolia": {
+    "name": "Tsookhoryn khural",
+    "other_names": [],
+    "coords": [
+      49.2334,
+      102.4217
+    ],
+    "country": "Mongolia",
+    "key": "Tsookhoryn khural_Tsheet-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 20,
+      "1820": 20,
+      "1911": 22
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Tengeleg-Mongolia": {
+    "name": "Tengeleg",
+    "other_names": [],
+    "coords": [
+      46.16839,
+      104.49231
+    ],
+    "country": "Mongolia",
+    "key": "Tengeleg-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1776": 22,
+      "1820": 23,
+      "1911": 25
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Bayandelgeriin khural-Mongolia": {
+    "name": "Bayandelgeriin khural",
+    "other_names": [],
+    "coords": [
+      47.43733,
+      108.06743
+    ],
+    "country": "Mongolia",
+    "key": "Bayandelgeriin khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 21,
+      "1820": 22,
+      "1911": 25
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Goyot-Mongolia": {
+    "name": "Goyot",
+    "other_names": [],
+    "coords": [
+      43.35983,
+      101.11191
+    ],
+    "country": "Mongolia",
+    "key": "Goyot-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1776": 20,
+      "1820": 21,
+      "1911": 22
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1750
+  },
+  "Ikh Jargalantyn dugan-Mongolia": {
+    "name": "Ikh Jargalantyn dugan",
+    "other_names": [],
+    "coords": [
+      48.12792,
+      100.1714
+    ],
+    "country": "Mongolia",
+    "key": "Ikh Jargalantyn dugan-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 22
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1880
+  },
+  "Mirkhain khural-Mongolia": {
+    "name": "Mirkhain khural",
+    "other_names": [],
+    "coords": [
+      47.34342,
+      102.50687
+    ],
+    "country": "Mongolia",
+    "key": "Mirkhain khural-Mongolia",
+    "region_id": "sain_noyon_khan_aimag",
+    "region": "sain_noyon_khan_aimag",
+    "population": {
+      "1911": 24
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1880
+  },
+  "Bulnain khural-Mongolia": {
+    "name": "Bulnain khural",
+    "other_names": [],
+    "coords": [
+      47.74609,
+      107.59418
+    ],
+    "country": "Mongolia",
+    "key": "Bulnain khural-Mongolia",
+    "region_id": "tusheet_khan_aimag",
+    "region": "tusheet_khan_aimag",
+    "population": {
+      "1911": 22
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1860
+  }
+}

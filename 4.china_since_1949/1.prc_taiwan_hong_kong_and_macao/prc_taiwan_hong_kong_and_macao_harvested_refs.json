@@ -1,0 +1,415 @@
+{
+  "stem": "prc_taiwan_hong_kong_and_macao",
+  "valid_pdfs": [
+    "hou_yangfang_2001_zhongguo_renkou_shi_vol6.pdf",
+    "song_2009_does_famine_have_a_long_term_effec.pdf",
+    "song_2008_mortality_consequences_of_the_1959.pdf",
+    "kim_2015_the_long_term_health_effects_of_fe.pdf",
+    "almond_2007_long_term_effects_of_the_1959_1961.pdf",
+    "kim_2013_the_lasting_impact_of_parental_ear.pdf",
+    "meng_2010_the_institutional_causes_of_china_.pdf",
+    "song_2013_prenatal_malnutrition_and_subseque.pdf",
+    "meng_2009_the_long_term_consequences_of_fami.pdf",
+    "jung_2019_causes_consequences_and_impact_of_.pdf",
+    "meng_2006_the_long_run_health_and_economic_c.pdf",
+    "li_2020_echo_effects_of_early_life_health_.pdf",
+    "zhong_2022_urban_expansion_and_the_urban_rura.pdf",
+    "peng_2024_more_urbanization_more_polarizatio.pdf",
+    "zhang_2017_multiplex_urban_networks_in_the_ya.pdf",
+    "chen_2011_rural_labor_absorption_efficiency_.pdf",
+    "peters_2024_the_role_of_high_skilled_return_mi.pdf",
+    "ou_2013_urbanisation_and_rural_urban_migra.pdf"
+  ],
+  "bib_entries": [
+    {
+      "key": "Song2009Does",
+      "authors": "Shige Song",
+      "title": "DOES FAMINE HAVE A LONG-TERM EFFECT ON COHORT MORTALITY? EVIDENCE FROM THE 1959–1961 GREAT LEAP FORWARD FAMINE IN CHINA",
+      "journal": "Journal of Biosocial Science",
+      "year": "2009",
+      "doi": "10.1017/s0021932009003332",
+      "url": "https://escholarship.org/uc/item/7bm7q20g",
+      "has_pdf": true
+    },
+    {
+      "key": "Song2008Mortality",
+      "authors": "Shige Song",
+      "title": "Mortality Consequences of the 1959-1961 Great Leap Forward Famine",
+      "journal": "eScholarship (California Digital Library)",
+      "year": "2008",
+      "doi": "",
+      "url": "https://escholarship.org/uc/item/92p3c5pf",
+      "has_pdf": true
+    },
+    {
+      "key": "Kim2015Long",
+      "authors": "Seonghoon Kim and Belton M. Fleisher and Jessica Ya Sun",
+      "title": "The Long-Term Health Effects of Fetal Malnutrition: Evidence from the 1959-1961 China Great Leap Forward Famine",
+      "journal": "Health Economics",
+      "year": "2015",
+      "doi": "10.2139/ssrn.2655041",
+      "url": "https://doi.org/10.2139/ssrn.2655041",
+      "has_pdf": true
+    },
+    {
+      "key": "Almond2007Long",
+      "authors": "Douglas Vincent Almond and Lena Edlund and Hongbin Li and Junsen Zhang",
+      "title": "Long-Term Effects Of The 1959-1961 China Famine: Mainland China and Hong Kong",
+      "journal": "National Bureau of Economic Research",
+      "year": "2007",
+      "doi": "10.3386/w13384",
+      "url": "https://doi.org/10.3386/w13384",
+      "has_pdf": true
+    },
+    {
+      "key": "Xu2009Prenatal",
+      "authors": "Ming-Qing Xu and Wen-Sheng Sun and Ben-Xiu Liu and Guo-Yin Feng and Lan Yu and Lawrence Hsin Yang",
+      "title": "Prenatal Malnutrition and Adult Schizophrenia: Further Evidence From the 1959-1961 Chinese Famine",
+      "journal": "Schizophrenia Bulletin",
+      "year": "2009",
+      "doi": "10.1093/schbul/sbn168",
+      "url": "https://doi.org/10.1093/schbul/sbn168",
+      "has_pdf": false
+    },
+    {
+      "key": "Grda2013Great",
+      "authors": "Cormac Ó'Gráda",
+      "title": "Great Leap, Great Famine",
+      "journal": "SSRN Electronic Journal",
+      "year": "2013",
+      "doi": "10.2139/ssrn.2240590",
+      "url": "https://doi.org/10.2139/ssrn.2240590",
+      "has_pdf": false
+    },
+    {
+      "key": "Kim2013Lasting",
+      "authors": "Seonghoon Kim and Quheng Deng and Belton M. Fleisher and Shi Li",
+      "title": "The Lasting Impact of Parental Early Life Malnutrition on Their Offspring: Evidence from the China Great Leap Forward Famine",
+      "journal": "World Development",
+      "year": "2013",
+      "doi": "10.1016/j.worlddev.2013.08.007",
+      "url": "https://doi.org/10.2139/ssrn.1682715",
+      "has_pdf": true
+    },
+    {
+      "key": "Meng2010Institutional",
+      "authors": "Xin Meng and Nancy Qian and Pierre Yared",
+      "title": "The Institutional Causes of China's Great Famine, 1959-61",
+      "journal": "National Bureau of Economic Research",
+      "year": "2010",
+      "doi": "10.3386/w16361",
+      "url": "https://doi.org/10.3386/w16361",
+      "has_pdf": true
+    },
+    {
+      "key": "Grda2011Great",
+      "authors": "CormacÓ Gráda",
+      "title": "Great Leap into Famine: A Review Essay*",
+      "journal": "Population and Development Review",
+      "year": "2011",
+      "doi": "10.1111/j.1728-4457.2011.00398.x",
+      "url": "https://doi.org/10.1111/j.1728-4457.2011.00398.x",
+      "has_pdf": false
+    },
+    {
+      "key": "Zhang2025Intergenerational",
+      "authors": "Han Zhang and Wing‐Chung Ho",
+      "title": "The intergenerational legacy of early-life malnutrition during the great leap forward famine in China",
+      "journal": "BMC Public Health",
+      "year": "2025",
+      "doi": "10.1186/s12889-025-22571-0",
+      "url": "https://doi.org/10.1186/s12889-025-22571-0",
+      "has_pdf": false
+    },
+    {
+      "key": "Xu2017Early",
+      "authors": "Hongwei Xu and Zhenmei Zhang and Lydia Li and Jinyu Liu",
+      "title": "Early life exposure to China’s 1959–61 famine and midlife cognition",
+      "journal": "International Journal of Epidemiology",
+      "year": "2017",
+      "doi": "10.1093/ije/dyx222",
+      "url": "https://doi.org/10.1093/ije/dyx222",
+      "has_pdf": false
+    },
+    {
+      "key": "Cheng2021Great",
+      "authors": "Yilin Cheng and Elizabeth M. Schmidt",
+      "title": "The Great Leap Backward: A Feminist Analysis of Chinese Famine Politics from 1958-1961",
+      "journal": "Journal of Student Research",
+      "year": "2021",
+      "doi": "10.47611/jsrhs.v10i1.1273",
+      "url": "https://doi.org/10.47611/jsrhs.v10i1.1273",
+      "has_pdf": false
+    },
+    {
+      "key": "Li2021Differential",
+      "authors": "Shuxia Li and Weijing Wang and Dongfeng Zhang and Weilong Li and Afsaneh Mohammadnejad and Jesper Lund",
+      "title": "Differential Regulation of the DNA Methylome in Adults Born During the Great Chinese Famine in 1959-1961",
+      "journal": "Genomics",
+      "year": "2021",
+      "doi": "10.1016/j.ygeno.2021.09.018",
+      "url": "https://doi.org/10.1016/j.ygeno.2021.09.018",
+      "has_pdf": false
+    },
+    {
+      "key": "Hu2021Great",
+      "authors": "Xinyan Hu and Xiangpo Chen and Yao Siqi and Gaiqing Zhang",
+      "title": "The Great Chinese Famine (1959–1961) and farm households’ adoption of technology: evidence from China*",
+      "journal": "Australian Journal of Agricultural and Resource Economics",
+      "year": "2021",
+      "doi": "10.1111/1467-8489.12444",
+      "url": "https://doi.org/10.1111/1467-8489.12444",
+      "has_pdf": false
+    },
+    {
+      "key": "Li2017Exposure",
+      "authors": "Chihua Li and Lambert H. Lumey",
+      "title": "Exposure to the Chinese famine of 1959–61 in early life and long-term health conditions: a systematic review and meta-analysis",
+      "journal": "International Journal of Epidemiology",
+      "year": "2017",
+      "doi": "10.1093/ije/dyx013",
+      "url": "https://doi.org/10.1093/ije/dyx013",
+      "has_pdf": false
+    },
+    {
+      "key": "Song2013Prenatal",
+      "authors": "Shige Song",
+      "title": "Prenatal malnutrition and subsequent foetal loss risk: Evidence from the 1959-1961 Chinese famine",
+      "journal": "Demographic Research",
+      "year": "2013",
+      "doi": "10.4054/demres.2013.29.26",
+      "url": "https://doi.org/10.4054/demres.2013.29.26",
+      "has_pdf": true
+    },
+    {
+      "key": "Meng2009Long",
+      "authors": "Xin Meng and Nancy Qian",
+      "title": "The Long Term Consequences of Famine on Survivors: Evidence from a Unique Natural Experiment using China's Great Famine",
+      "journal": "National Bureau of Economic Research",
+      "year": "2009",
+      "doi": "10.3386/w14917",
+      "url": "https://doi.org/10.3386/w14917",
+      "has_pdf": true
+    },
+    {
+      "key": "Zhang2022Long",
+      "authors": "Han Zhang and Wing‐Chung Ho",
+      "title": "The Long-Term Effect of Famine Exposure on Cognitive Performance: Evidence from the 1959–1961 Chinese Famine",
+      "journal": "International Journal of Environmental Research and Public Health",
+      "year": "2022",
+      "doi": "10.3390/ijerph192416882",
+      "url": "https://doi.org/10.3390/ijerph192416882",
+      "has_pdf": false
+    },
+    {
+      "key": "Jung2019Causes",
+      "authors": "Hsiung-Shen Jung and Jui-Lung Chen",
+      "title": "Causes, Consequences and Impact of the Great Leap Forward in China",
+      "journal": "Asian Culture and History",
+      "year": "2019",
+      "doi": "10.5539/ach.v11n2p58",
+      "url": "https://doi.org/10.5539/ach.v11n2p58",
+      "has_pdf": true
+    },
+    {
+      "key": "Name2007Stunting",
+      "authors": "No Name and Xin Meng and Rhema Vaithianathan",
+      "title": "Stunting and Selection Effects of Famine: A Case Study of the Great Chinese Famine",
+      "journal": "SSRN Electronic Journal",
+      "year": "2007",
+      "doi": "10.2139/ssrn.958702",
+      "url": "https://hit-u.repo.nii.ac.jp/record/2054596/files/No2-dP_up_Pdf_000.pdf",
+      "has_pdf": false
+    },
+    {
+      "key": "Cao2022Clans",
+      "authors": "Jiarui Cao and Yiqing Xu and Chuanchuan Zhang",
+      "title": "Clans and calamity: How social capital saved lives during China's Great Famine",
+      "journal": "Journal of Development Economics",
+      "year": "2022",
+      "doi": "10.1016/j.jdeveco.2022.102865",
+      "url": "https://doi.org/10.1016/j.jdeveco.2022.102865",
+      "has_pdf": false
+    },
+    {
+      "key": "Meng2006Long",
+      "authors": "Xin Meng and Nancy Qian",
+      "title": "The Long Run Health and Economic Consequences of Famine on Survivors: Evidence from China's Great Famine",
+      "journal": "SSRN Electronic Journal",
+      "year": "2006",
+      "doi": "10.2139/ssrn.950915",
+      "url": "https://docs.iza.org/dp2471.pdf",
+      "has_pdf": true
+    },
+    {
+      "key": "Li2020Echo",
+      "authors": "Jinhu Li and Nidhiya Menon",
+      "title": "Echo Effects of Early-Life Health Shocks: The Intergenerational Consequences of Prenatal Malnutrition During the Great Leap Forward Famine in China",
+      "journal": "The Journal of Development Studies",
+      "year": "2020",
+      "doi": "10.2139/ssrn.3584934",
+      "url": "https://doi.org/10.2139/ssrn.3584934",
+      "has_pdf": true
+    },
+    {
+      "key": "He2018Prenatal",
+      "authors": "Ping He and Li Liu and J. M. Ian Salas and Chao Guo and Yunfei Cheng and Gong Chen",
+      "title": "Prenatal malnutrition and adult cognitive impairment: a natural experiment from the 1959–1961 Chinese famine",
+      "journal": "British Journal Of Nutrition",
+      "year": "2018",
+      "doi": "10.1017/s0007114518000958",
+      "url": "https://doi.org/10.1017/s0007114518000958",
+      "has_pdf": false
+    },
+    {
+      "key": "Zhao2026Still",
+      "authors": "Hongsheng Zhao",
+      "title": "“Still never a local without a local hukou ”: hukou stickiness and rural–urban migrants’ lived experiences of reform in China’s Pearl River Delta",
+      "journal": "Eurasian Geography and Economics",
+      "year": "2026",
+      "doi": "10.1080/15387216.2026.2655116",
+      "url": "https://doi.org/10.1080/15387216.2026.2655116",
+      "has_pdf": false
+    },
+    {
+      "key": "Meng2019Rural",
+      "authors": "Xin Meng",
+      "title": "Rural–Urban Migration, Urban Poverty and Inequality, and Urbanization in the People’s Republic of China",
+      "journal": "Springer eBooks",
+      "year": "2019",
+      "doi": "10.1007/978-981-13-1537-4_4",
+      "url": "https://doi.org/10.1007/978-981-13-1537-4_4",
+      "has_pdf": false
+    },
+    {
+      "key": "Petushkova2025Urbanization",
+      "authors": "V. V. Petushkova",
+      "title": "Urbanization of the PRC: From Megacities to Supercities",
+      "journal": "Outlines of global transformations politics economics law",
+      "year": "2025",
+      "doi": "10.31249/kgt/2024.03.05",
+      "url": "https://doi.org/10.31249/kgt/2024.03.05",
+      "has_pdf": false
+    },
+    {
+      "key": "Zhou2025Rural",
+      "authors": "Daming Zhou",
+      "title": "Rural Urbanization: Theoretical Reflections and Practices in the Pearl River Delta",
+      "journal": "International Journal of Business Anthropology",
+      "year": "2025",
+      "doi": "10.33423/ijba.v15i1.7738",
+      "url": "https://doi.org/10.33423/ijba.v15i1.7738",
+      "has_pdf": false
+    },
+    {
+      "key": "Li2017Urban",
+      "authors": "Jie Li and Nikolas Rose",
+      "title": "Urban social exclusion and mental health of China's rural-urban migrants – A review and call for research",
+      "journal": "Health \\& Place",
+      "year": "2017",
+      "doi": "10.1016/j.healthplace.2017.08.009",
+      "url": "https://doi.org/10.1016/j.healthplace.2017.08.009",
+      "has_pdf": false
+    },
+    {
+      "key": "Zhong2022Urban",
+      "authors": "Sujuan Zhong and Mingshu Wang and Yi Zhu and Zhigang Chen and Xianjin Huang",
+      "title": "Urban expansion and the urban–rural income gap: Empirical evidence from China",
+      "journal": "Cities",
+      "year": "2022",
+      "doi": "10.1016/j.cities.2022.103831",
+      "url": "https://doi.org/10.1016/j.cities.2022.103831",
+      "has_pdf": true
+    },
+    {
+      "key": "Zhang2024Regional",
+      "authors": "Jiaqing Zhang and Ziyan Chen and Biqiao Hu and Daolin Zhu",
+      "title": "Do Regional Integration Policies Promote Integrated Urban–Rural Development? Evidence from the Yangtze River Delta Region, China",
+      "journal": "Land",
+      "year": "2024",
+      "doi": "10.3390/land13091501",
+      "url": "https://doi.org/10.3390/land13091501",
+      "has_pdf": false
+    },
+    {
+      "key": "Shen2017Urbanization",
+      "authors": "Huizhong Shen and Shu Tao and Yilin Chen and Philippe Ciais and Burak Güneralp and Muye Ru",
+      "title": "Urbanization-induced population migration has reduced ambient PM 2.5 concentrations in China",
+      "journal": "Science Advances",
+      "year": "2017",
+      "doi": "10.1126/sciadv.1700300",
+      "url": "https://doi.org/10.1126/sciadv.1700300",
+      "has_pdf": false
+    },
+    {
+      "key": "Peng2024More",
+      "authors": "Jian Peng and Yi’na Hu and Michelle Stuhlmacher and Matei Georgescu and Man Wang and Billie Turner",
+      "title": "More urbanization, more polarization: evidence from two decades of urban expansion in China",
+      "journal": "npj Urban Sustainability",
+      "year": "2024",
+      "doi": "10.1038/s42949-024-00170-z",
+      "url": "https://doi.org/10.1038/s42949-024-00170-z",
+      "has_pdf": true
+    },
+    {
+      "key": "Chen2019Polycentricity",
+      "authors": "Wen Chen and Komali Yenneti and Yehua Dennis Wei and Feng Yuan and Jiawei Wu and Jinlong Gao",
+      "title": "Polycentricity in the Yangtze River Delta Urban Agglomeration (YRDUA): More Cohesion or More Disparities?",
+      "journal": "Sustainability",
+      "year": "2019",
+      "doi": "10.3390/su11113106",
+      "url": "https://doi.org/10.3390/su11113106",
+      "has_pdf": false
+    },
+    {
+      "key": "Liu2022Research",
+      "authors": "Nina Liu and Shuqi Wang and Fei Su and Jun Ye",
+      "title": "Research on Coupling Coordination of China’s New-Type Urbanization and Urban Resilience—Taking Yangtze River Economic Belt as an Example",
+      "journal": "Sustainability",
+      "year": "2022",
+      "doi": "10.3390/su15010456",
+      "url": "https://doi.org/10.3390/su15010456",
+      "has_pdf": false
+    },
+    {
+      "key": "Zhang2017Multiplex",
+      "authors": "Weiyang Zhang",
+      "title": "Multiplex urban networks in the Yangtze River Delta : spatial patterns and their explanatory factors",
+      "journal": "Ghent University Academic Bibliography (Ghent University)",
+      "year": "2017",
+      "doi": "",
+      "url": "http://hdl.handle.net/1854/LU-8540861",
+      "has_pdf": true
+    },
+    {
+      "key": "Chen2011Rural",
+      "authors": "Liwen Chen and Xiangquan Zeng and Yang Yumei",
+      "title": "Rural Labor Absorption Efficiency in Urban Areas Under Different Urbanization Patterns and Industrial Structures: The Case of China",
+      "journal": "SSRN Electronic Journal",
+      "year": "2011",
+      "doi": "10.2139/ssrn.1976520",
+      "url": "https://doi.org/10.2139/ssrn.1976520",
+      "has_pdf": true
+    },
+    {
+      "key": "Peters2024Role",
+      "authors": "Marie Peters and Pamela Hartmann Kilian and Frauke Kraas",
+      "title": "The Role of High-Skilled Return Migrants in China’s Urban Development. Policies and Resettlement Factors in the Cities of Guangzhou and Dongguan, Pearl River Delta / China",
+      "journal": "Mitteilungen der Österreichischen Geographischen Gesellschaft",
+      "year": "2024",
+      "doi": "10.1553/moegg165-089",
+      "url": "http://epub.oeaw.ac.at/?arp=9678-5inhalt/M165_137-165_Peters_et-al.pdf",
+      "has_pdf": true
+    },
+    {
+      "key": "Ou2013Urbanisation",
+      "authors": "Jinghua Ou",
+      "title": "Urbanisation and rural-urban migration : evidence from Chongqing in the period 2001 to 2011",
+      "journal": "Nottingham ePrints (University of Nottingham)",
+      "year": "2013",
+      "doi": "",
+      "url": "https://eprints.nottingham.ac.uk/14330/1/595306.pdf",
+      "has_pdf": true
+    }
+  ]
+}

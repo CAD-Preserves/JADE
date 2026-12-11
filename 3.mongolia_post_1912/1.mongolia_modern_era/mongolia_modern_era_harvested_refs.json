@@ -1,0 +1,555 @@
+{
+  "stem": "mongolia_modern_era",
+  "valid_pdfs": [
+    "bai_2025_pastoral_life_in_rural_mongolia_.pdf",
+    "d_rflinger_2024_fertility_decline_changes_in_age.pdf",
+    "delventhal_2021_demographic_transitions_across_t.pdf",
+    "enkh_amgalan_2026_perspective_chapter_the_impact_o.pdf",
+    "hou_yangfang_2001_zhongguo_renkou_shi_vol6.pdf",
+    "imoli_2025_perceiving_the_climate_crisis_pa.pdf",
+    "kwon_2026_governing_dzud_community_capacit.pdf",
+    "myagmarsuren_2021_climate_change_impact_on_social_.pdf",
+    "sharapov_2026_quiet_catastrophes_navigating_cl.pdf",
+    "shugatai_2021_population_settlement_changes_du.pdf",
+    "skirbekk_2008_fertility_trends_by_social_statu.pdf",
+    "sobotka_2021_post_transitional_fertility_chil.pdf",
+    "spoorenberg_2008_what_can_we_learn_from_indirect_.pdf",
+    "spoorenberg_2015_reconstructing_historical_fertil.pdf",
+    "subedi_2016_where_is_nepal_in_the_demographi.pdf",
+    "wang_2008_china_s_regional_disparity_in_de.pdf",
+    "wilson_2016_democracy_and_the_demographic_tr.pdf",
+    "xue_2014_the_research_on_the_relationship.pdf"
+  ],
+  "bib_entries": [
+    {
+      "key": "Bai2023Human",
+      "authors": "Jie Bai and Stéphane Milhaud and Lou D’Angelo",
+      "title": "Human Settlements in Mongolia: Strengthening Strategic Cities and Towns for Sustainable Territorial Development",
+      "journal": "Scholarly Publication",
+      "year": "2023",
+      "doi": "10.22617/wps230588-2",
+      "url": "http://dx.doi.org/10.22617/wps230588-2",
+      "has_pdf": false
+    },
+    {
+      "key": "Bank2020Mongolia",
+      "authors": "World Bank",
+      "title": "Mongolia InfraSAP",
+      "journal": "World Bank, Ulaanbaatar eBooks",
+      "year": "2020",
+      "doi": "10.1596/34779",
+      "url": "https://hdl.handle.net/10986/34779",
+      "has_pdf": false
+    },
+    {
+      "key": "R2026Facilitators",
+      "authors": "Miller R and Dickinson-Craig E and Harbach S and Vickers C and Amgalan E and Baker M",
+      "title": "Facilitators and barriers to compliance with a raw coal ban amongst pregnant women and mothers of young children in Ulaanbaatar, Mongolia: A mixed-methods study",
+      "journal": "PloS one",
+      "year": "2026",
+      "doi": "10.1371/journal.pone.0323149",
+      "url": "https://doi.org/10.1371/journal.pone.0323149",
+      "has_pdf": false
+    },
+    {
+      "key": "A2026Cutting",
+      "authors": "Bold A and Cui S and Yin J and Huang W and Tsog T and Munkhbaatar D",
+      "title": "Cutting Carbon with Knife and Bin: The Role of Diet and Food Recycling in the Food System of Ulaanbaatar, Mongolia",
+      "journal": "Foods (Basel, Switzerland)",
+      "year": "2026",
+      "doi": "10.3390/foods15111834",
+      "url": "https://doi.org/10.3390/foods15111834",
+      "has_pdf": false
+    },
+    {
+      "key": "A2026Genealogical",
+      "authors": "Tsend-Ayush A and Tumurbaatar S and Baatar B and Ganbaatar E and Davaasuren O and Dagvajantsan B",
+      "title": "Genealogical Identification and Short Tandem Repeat-Based Verification of Suspected Consanguinity in Mongolian Families",
+      "journal": "The application of clinical genetics",
+      "year": "2026",
+      "doi": "10.2147/tacg.s577541",
+      "url": "https://doi.org/10.2147/tacg.s577541",
+      "has_pdf": false
+    },
+    {
+      "key": "O2026Associations",
+      "authors": "Tsogtbayar O and Bayartsogt B and Ge Y and Khuyagaa SO and Gray GC and Boldbaatar D",
+      "title": "Associations between air pollution and pediatric pneumonia incidence in Ulaanbaatar, Mongolia: age and sex susceptibility",
+      "journal": "Journal of thoracic disease",
+      "year": "2026",
+      "doi": "10.21037/jtd-2026-1940",
+      "url": "https://doi.org/10.21037/jtd-2026-1940",
+      "has_pdf": false
+    },
+    {
+      "key": "K2026Newborn",
+      "authors": "Batchuluun K and Batjargal K and Tsevgee A and Enkhtur A and Stipan N and Unurbat E",
+      "title": "Newborn screening and biobanking for preventable genetic disorders in Mongolia: A developing country perspective",
+      "journal": "Regenerative therapy",
+      "year": "2026",
+      "doi": "10.1016/j.reth.2026.101163",
+      "url": "https://doi.org/10.1016/j.reth.2026.101163",
+      "has_pdf": false
+    },
+    {
+      "key": "T2026Distinctive",
+      "authors": "Nyambal T and Lkhamsuren K and Hübner A and Khuygaa SO and Bromage S and Stahl R",
+      "title": "Distinctive Patterns of Gut \\&lt;i\\&gt;Bifidobacterium\\&lt;/i\\&gt; Diversity in Mongolian Adults: Regional Variation and Dairy Intake Associations",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18172816",
+      "url": "https://doi.org/10.3390/nu18172816",
+      "has_pdf": false
+    },
+    {
+      "key": "N2026Prevalence",
+      "authors": "Och N and Puntsag U and Kang S and Choi JY",
+      "title": "Prevalence and Risk Factors of Latent Tuberculosis Infection among People Living with HIV in Mongolia",
+      "journal": "Infection \\& chemotherapy",
+      "year": "2026",
+      "doi": "10.3947/ic.2025.0136",
+      "url": "https://doi.org/10.3947/ic.2025.0136",
+      "has_pdf": false
+    },
+    {
+      "key": "O2026Silent",
+      "authors": "Batbold O and Nachin B and Lkhagvasuren T and Erdenebileg SO and Pu C",
+      "title": "Silent Worries: A Cross-Sectional Study of School-Going Adolescents' Unaddressed Health Concerns and Communication With Trusted Adults in Mongolia",
+      "journal": "Health science reports",
+      "year": "2026",
+      "doi": "10.1002/hsr2.73025",
+      "url": "https://doi.org/10.1002/hsr2.73025",
+      "has_pdf": false
+    },
+    {
+      "key": "E2026Stratified",
+      "authors": "Narmandakh E and Tumur E and Sharkhuu G and Igarashi Y and Ganbaatar G and Dambaa N",
+      "title": "Age-stratified prevalence of latent tuberculosis infection in Ulaanbaatar, Mongolia: a facility-based cross-sectional study",
+      "journal": "IJID regions",
+      "year": "2026",
+      "doi": "10.1016/j.ijregi.2026.100944",
+      "url": "https://doi.org/10.1016/j.ijregi.2026.100944",
+      "has_pdf": false
+    },
+    {
+      "key": "B2026Efficiency",
+      "authors": "Batsukh B and Batbaatar G and Batchimed A and Byamba T and Baljirsuren G and Sukhbaatar B",
+      "title": "Efficiency and productivity of Mongolian subnational public hospital systems, 2014-2023: annual DEA, global Malmquist and double-bootstrap analysis",
+      "journal": "Cost effectiveness and resource allocation : C/E",
+      "year": "2026",
+      "doi": "10.1186/s12962-026-00808-y",
+      "url": "https://doi.org/10.1186/s12962-026-00808-y",
+      "has_pdf": false
+    },
+    {
+      "key": "A2026Comparison",
+      "authors": "Tilyeubai A and Tsend J and Uugandavaa N and Vaanchindorj B and Luvsantseren P and Luvsan-Ish A",
+      "title": "Comparison of classification models for adolescent's emotional and behavioral problems",
+      "journal": "JAMIA open",
+      "year": "2026",
+      "doi": "10.1093/jamiaopen/ooag144",
+      "url": "https://doi.org/10.1093/jamiaopen/ooag144",
+      "has_pdf": false
+    },
+    {
+      "key": "O2026High",
+      "authors": "Byambasukh O and Bayarmunkh A and Tsendjav TE and Purevsukh T and Dashjamts T and Bayartsogt B",
+      "title": "High prevalence of thyroid nodules and their association with cardiometabolic risk in Mongolia",
+      "journal": "Frontiers in cardiovascular medicine",
+      "year": "2026",
+      "doi": "10.3389/fcvm.2026.1762003",
+      "url": "https://doi.org/10.3389/fcvm.2026.1762003",
+      "has_pdf": false
+    },
+    {
+      "key": "NE2026Pregnancy",
+      "authors": "Minjuurdorj NE and Jamsranjav E and Zorigtbaatar O and Lkhagvasuren N and Byambasukh O and Khasag A",
+      "title": "Pre-Pregnancy BMI and Gestational Weight Gain Have Independent Associations with Birth Weight: A Prospective Cohort Study in Mongolia",
+      "journal": "Journal of clinical medicine",
+      "year": "2026",
+      "doi": "10.3390/jcm15103638",
+      "url": "https://doi.org/10.3390/jcm15103638",
+      "has_pdf": false
+    },
+    {
+      "key": "A2026High",
+      "authors": "Batdelger A and Byambasukh O and Nyamaa B and Gidaagaya S",
+      "title": "High-Resolution Esophageal Manometry in Mongolia: The First National Experience and Diagnostic Spectrum of Esophageal Motility Disorders",
+      "journal": "Journal of clinical medicine",
+      "year": "2026",
+      "doi": "",
+      "url": "https://europepmc.org/article/PMC/PMC13666527",
+      "has_pdf": false
+    },
+    {
+      "key": "SH2026Clade",
+      "authors": "An SH and Myagmarsuren T and Heo GB and Jeong H and Kang YM and Dondog U",
+      "title": "Clade 2.3.4.4b H5N1 highly pathogenic avian influenza detected in wild bird feces, Eastern Mongolia, 2024",
+      "journal": "Journal of veterinary science",
+      "year": "2026",
+      "doi": "10.4142/jvs.25274",
+      "url": "https://doi.org/10.4142/jvs.25274",
+      "has_pdf": false
+    },
+    {
+      "key": "K2026Immediate",
+      "authors": "Osaka K and Onishi K and Soriano K and Tanioka T and Miyagawa M and Akaike M",
+      "title": "Immediate Changes in Perceived Person-Centered Care and Technological Competency Following a One-Day Collective Training Program Among Mongolian Nurse Managers and Nurses Nominated for Managerial Roles: A Pilot Pre-Post Study",
+      "journal": "Nursing reports (Pavia, Italy)",
+      "year": "2026",
+      "doi": "10.3390/nursrep16090320",
+      "url": "https://doi.org/10.3390/nursrep16090320",
+      "has_pdf": false
+    },
+    {
+      "key": "Z2026Documented",
+      "authors": "Chinzorig Z and Kahlaee HR and Ponkhoon K and Sosor S and Munkhtogtokh K and Bayarsaikhan O",
+      "title": "Documented perioperative adverse events in paediatric anaesthesia in Mongolia: a first national baseline report",
+      "journal": "Frontiers in pediatrics",
+      "year": "2026",
+      "doi": "10.3389/fped.2026.1830735",
+      "url": "https://doi.org/10.3389/fped.2026.1830735",
+      "has_pdf": false
+    },
+    {
+      "key": "J2026Unique",
+      "authors": "Erdenechuluun J and Gombojav B and Batsaikhan T and Lu Y and Danshiitsoodol N and Makhbal Z",
+      "title": "A Unique SLC26A4 Mutation Spectrum in a Mongolian Enlarged Vestibular Aqueduct Cohort via Whole-Exome Sequencing: A Preliminary Study",
+      "journal": "International journal of molecular sciences",
+      "year": "2026",
+      "doi": "",
+      "url": "https://europepmc.org/article/PMC/PMC13300661",
+      "has_pdf": false
+    },
+    {
+      "key": "S2024Role",
+      "authors": "Peter S and Niess S and Batjav B and Dejid N and Drees L and Jäschke Y",
+      "title": "The role of traditional ecological knowledge, given the transformation of pastoralism in Central and Eastern Mongolia",
+      "journal": "Ambio",
+      "year": "2024",
+      "doi": "10.1007/s13280-024-02057-w",
+      "url": "https://doi.org/10.1007/s13280-024-02057-w",
+      "has_pdf": false
+    },
+    {
+      "key": "RG2025Health",
+      "authors": "Cumming RG and Dorj G and Yiengprugsawan VS and Dracakis JG and Lkhagvaa U and Naidoo N",
+      "title": "Health and Wellbeing of Older People in Mongolia: A Population-Based Survey",
+      "journal": "Asia-Pacific journal of public health",
+      "year": "2025",
+      "doi": "10.1177/10105395251315885",
+      "url": "https://doi.org/10.1177/10105395251315885",
+      "has_pdf": false
+    },
+    {
+      "key": "WT2025Strength",
+      "authors": "Chen WT and Mangal O and Munkhbaatar K and Vankhuu E and Arbing RH and Yoshino Y",
+      "title": "The strength and weakness of Mongolian healthcare: from nomadic Gobi to Ulaanbaatar",
+      "journal": "Journal of global health",
+      "year": "2025",
+      "doi": "10.7189/jogh.15.03015",
+      "url": "https://doi.org/10.7189/jogh.15.03015",
+      "has_pdf": false
+    },
+    {
+      "key": "XY2026Aerial",
+      "authors": "Pu XY and Zhang YY and Gu HB and Zhong R and Wan GJ and Chen FJ",
+      "title": "Aerial Trajectories and Meteorological Drivers of Transboundary \\&lt;i\\&gt;Loxostege sticticalis\\&lt;/i\\&gt; Migration Across Northern China and Mongolia, 2022",
+      "journal": "Insects",
+      "year": "2026",
+      "doi": "10.3390/insects17020218",
+      "url": "https://doi.org/10.3390/insects17020218",
+      "has_pdf": false
+    },
+    {
+      "key": "S2026Spatial",
+      "authors": "Mu S and Zhen J and Xi C",
+      "title": "Spatial and temporal pattern evolution and driving characteristics of rural settlements in Xilingol League from 1915 to 1980",
+      "journal": "PloS one",
+      "year": "2026",
+      "doi": "10.1371/journal.pone.0336034",
+      "url": "https://doi.org/10.1371/journal.pone.0336034",
+      "has_pdf": false
+    },
+    {
+      "key": "S2024Longitudinal",
+      "authors": "Bromage S and Tazhibayev S and Zhou X and Liu C and Tserenkhuu E and Dolmatova O",
+      "title": "Longitudinal analysis of lifestyle risk factors, nutrition status and drivers of food choice among urban migrants in Ulaanbaatar, Mongolia, and Almaty, Kazakhstan: a formative study",
+      "journal": "Public health nutrition",
+      "year": "2024",
+      "doi": "10.1017/s136898002400243x",
+      "url": "https://doi.org/10.1017/s136898002400243x",
+      "has_pdf": false
+    },
+    {
+      "key": "B2026Molecular",
+      "authors": "Bold B and Andrus PS and Bayasgalan C and Nergui D and Badmaa B and Cao Y",
+      "title": "Molecular evidence of Echinococcus canadensis (G6/G7) predominance in Mongolian livestock and its implications for control",
+      "journal": "PLoS neglected tropical diseases",
+      "year": "2026",
+      "doi": "10.1371/journal.pntd.0014433",
+      "url": "https://doi.org/10.1371/journal.pntd.0014433",
+      "has_pdf": false
+    },
+    {
+      "key": "T2025Trends",
+      "authors": "Sambuu T and Rath EM and Hu F and Badarch TU and Yumiya Y and Kubo T",
+      "title": "Trends and patterns of injuries among children under five in Mongolia: A retrospective analysis of national injury surveillance data between 2018 and 2022",
+      "journal": "Tropical medicine \\& international health : TM \\& IH",
+      "year": "2025",
+      "doi": "10.1111/tmi.14117",
+      "url": "https://doi.org/10.1111/tmi.14117",
+      "has_pdf": false
+    },
+    {
+      "key": "DD2026Pastoralism",
+      "authors": "Briske DD and Cromsigt PGM and Davies J and Fernández-Giménez ME and Luizza MW and Manzano P",
+      "title": "Pastoralism Can Mitigate Biodiversity Loss on Global Rangelands",
+      "journal": "Bioscience",
+      "year": "2026",
+      "doi": "10.1093/biosci/biaf158",
+      "url": "https://doi.org/10.1093/biosci/biaf158",
+      "has_pdf": false
+    },
+    {
+      "key": "J2026Food",
+      "authors": "Koome J and Imathiu S and Mwove J and Maichomo M and Alemu MH and Belay D",
+      "title": "Food safety-oriented climate adaptation strategies in pastoral dairy systems of developing countries: A scoping review",
+      "journal": "One health (Amsterdam, Netherlands)",
+      "year": "2026",
+      "doi": "10.1016/j.onehlt.2026.101540",
+      "url": "https://doi.org/10.1016/j.onehlt.2026.101540",
+      "has_pdf": false
+    },
+    {
+      "key": "C2022Effectiveness",
+      "authors": "Gros C and Easton-Calabria E and Bailey M and Dagys K and de Perez EC and Sharavnyambuu M",
+      "title": "The effectiveness of forecast-based humanitarian assistance in anticipation of extreme winters: a case study of vulnerable herders in Mongolia",
+      "journal": "Disasters",
+      "year": "2022",
+      "doi": "10.1111/disa.12467",
+      "url": "https://doi.org/10.1111/disa.12467",
+      "has_pdf": false
+    },
+    {
+      "key": "P2025Effects",
+      "authors": "Li P and Xie Y and Li X and Xia Y",
+      "title": "The effects of ethnic sentiment and social differentiation on pastoralists' willingness to turn out of pasture",
+      "journal": "Scientific reports",
+      "year": "2025",
+      "doi": "10.1038/s41598-025-91059-z",
+      "url": "https://doi.org/10.1038/s41598-025-91059-z",
+      "has_pdf": false
+    },
+    {
+      "key": "ED2020Theoretical",
+      "authors": "Sanzheev ED and Mikheeva AS and Osodoev PV and Batomunkuev VS and Tulokhonov AK",
+      "title": "Theoretical Approaches and Practical Assessment of Socio-Economic Effects of Desertification in Mongolia",
+      "journal": "International journal of environmental research and public health",
+      "year": "2020",
+      "doi": "10.3390/ijerph17114068",
+      "url": "https://doi.org/10.3390/ijerph17114068",
+      "has_pdf": false
+    },
+    {
+      "key": "K2026Ancient",
+      "authors": "Brunson K and Witt KE and Monge S and Williams S and Singleton R and Peede D",
+      "title": "Ancient Mongolian aurochs and cattle genomes reveal population shifts associated with the expansion of herding",
+      "journal": "iScience",
+      "year": "2026",
+      "doi": "10.1016/j.isci.2026.117409",
+      "url": "https://doi.org/10.1016/j.isci.2026.117409",
+      "has_pdf": false
+    },
+    {
+      "key": "T2025Grazing",
+      "authors": "Nakayama T",
+      "title": "Grazing impacts on Mongolian grasslands assessed by an eco-hydrology model",
+      "journal": "Environmental science and pollution research international",
+      "year": "2025",
+      "doi": "10.1007/s11356-025-36083-2",
+      "url": "https://doi.org/10.1007/s11356-025-36083-2",
+      "has_pdf": false
+    },
+    {
+      "key": "Spoorenberg2015Reconstructing",
+      "authors": "Thomas Spoorenberg",
+      "title": "Reconstructing historical fertility change in Mongolia: Impressive fertility rise before continued fertility decline",
+      "journal": "Demographic Research",
+      "year": "2015",
+      "doi": "10.4054/demres.2015.33.29",
+      "url": "https://doi.org/10.4054/demres.2015.33.29",
+      "has_pdf": true
+    },
+    {
+      "key": "Wilson2016Democracy",
+      "authors": "Ben Wilson and Tim Dyson",
+      "title": "Democracy and the demographic transition",
+      "journal": "Democratization",
+      "year": "2016",
+      "doi": "10.1080/13510347.2016.1194396",
+      "url": "http://eprints.lse.ac.uk/66620/",
+      "has_pdf": true
+    },
+    {
+      "key": "Delventhal2021Demographic",
+      "authors": "Matthew J. Delventhal and Jesús Fernández‐Villaverde and Nezih Guner",
+      "title": "Demographic Transitions Across Time and Space",
+      "journal": "National Bureau of Economic Research",
+      "year": "2021",
+      "doi": "10.3386/w29480",
+      "url": "https://doi.org/10.3386/w29480",
+      "has_pdf": true
+    },
+    {
+      "key": "Delventhal2021Demographic_2",
+      "authors": "Matthew J. Delventhal and Jesús Fernández‐Villaverde and Nezih Guner",
+      "title": "Demographic Transitions Across Time and Space",
+      "journal": "SSRN Electronic Journal",
+      "year": "2021",
+      "doi": "10.2139/ssrn.3963708",
+      "url": "http://hdl.handle.net/10419/265796",
+      "has_pdf": true
+    },
+    {
+      "key": "Xue2014Research",
+      "authors": "Jiliang Xue",
+      "title": "The Research on the Relationship between Mongolia's Fertility Rate and Income based the Easterling Model",
+      "journal": "Advances in intelligent systems research/Advances in Intelligent Systems Research",
+      "year": "2014",
+      "doi": "10.2991/gefhr-14.2014.16",
+      "url": "https://doi.org/10.2991/gefhr-14.2014.16",
+      "has_pdf": true
+    },
+    {
+      "key": "Skirbekk2008Fertility",
+      "authors": "Vegard Skirbekk",
+      "title": "Fertility trends by social status",
+      "journal": "Demographic Research",
+      "year": "2008",
+      "doi": "10.4054/demres.2008.18.5",
+      "url": "https://doi.org/10.4054/demres.2008.18.5",
+      "has_pdf": true
+    },
+    {
+      "key": "Wang2008China",
+      "authors": "Jiamin Wang",
+      "title": "China’s Regional Disparity in Demographic Transition: A Spatial Analysis",
+      "journal": "Review of Regional Studies",
+      "year": "2008",
+      "doi": "10.52324/001c.8268",
+      "url": "https://doi.org/10.52324/001c.8268",
+      "has_pdf": true
+    },
+    {
+      "key": "Spoorenberg2008What",
+      "authors": "Thomas Spoorenberg",
+      "title": "What can we learn from indirect estimations on mortality in Mongolia, 1969-1989?",
+      "journal": "Demographic Research",
+      "year": "2008",
+      "doi": "10.4054/demres.2008.18.10",
+      "url": "https://doi.org/10.4054/demres.2008.18.10",
+      "has_pdf": true
+    },
+    {
+      "key": "Subedi2016Where",
+      "authors": "Yagya Prasad Subedi and Padam Prasad Simkhada and Edwin van Teijlingen",
+      "title": "Where Is Nepal in the Demographic Transition within the Wider Context of the Nutrition Transition?",
+      "journal": "Open Journal of Social Sciences",
+      "year": "2016",
+      "doi": "10.4236/jss.2016.45019",
+      "url": "https://doi.org/10.4236/jss.2016.45019",
+      "has_pdf": true
+    },
+    {
+      "key": "Drflinger2024Fertility",
+      "authors": "Markus Dörflinger and Elke Loichinger",
+      "title": "Fertility decline, changes in age structure, and the potential for demographic dividends: A global analysis",
+      "journal": "Demographic Research",
+      "year": "2024",
+      "doi": "10.4054/demres.2024.50.9",
+      "url": "https://doi.org/10.4054/demres.2024.50.9",
+      "has_pdf": true
+    },
+    {
+      "key": "Sobotka2021Post",
+      "authors": "Tomáš Sobotka",
+      "title": "Post-Transitional Fertility: Childbearing Postponement and the Shift to Low and Unstable Fertility Levels",
+      "journal": "Scholarly Publication",
+      "year": "2021",
+      "doi": "10.1553/0x003cd016",
+      "url": "https://doi.org/10.1553/0x003cd016",
+      "has_pdf": true
+    },
+    {
+      "key": "Kwon2026Governing",
+      "authors": "In Ae Kwon",
+      "title": "Governing Dzud: Community Capacity and Migration Outcomes in Mongolia",
+      "journal": "The Journal of Mongolia International University Research and Innovation",
+      "year": "2026",
+      "doi": "10.66712/jmri.v1i1.15",
+      "url": "https://doi.org/10.66712/jmri.v1i1.15",
+      "has_pdf": true
+    },
+    {
+      "key": "Myagmarsuren2021Climate",
+      "authors": "Altanbagana Myagmarsuren and Saruul Galtbayar",
+      "title": "Climate Change Impact on Social and Economic Sectors in Mongolia",
+      "journal": "Advances in engineering research/Advances in Engineering Research",
+      "year": "2021",
+      "doi": "10.2991/aer.k.211029.008",
+      "url": "https://doi.org/10.2991/aer.k.211029.008",
+      "has_pdf": true
+    },
+    {
+      "key": "Bai2025Pastoral",
+      "authors": "Aruhan Bai and Javzandulam Batsaikhan",
+      "title": "PASTORAL LIFE IN RURAL MONGOLIA: HERDERS’ EXPERIENCES, CHALLENGES, AND FUTURE ADAPTATIONS",
+      "journal": "European Journal of Education Studies",
+      "year": "2025",
+      "doi": "10.46827/ejes.v12i12.6370",
+      "url": "https://doi.org/10.46827/ejes.v12i12.6370",
+      "has_pdf": true
+    },
+    {
+      "key": "EnkhAmgalan2026Perspective",
+      "authors": "Sandag Enkh-Amgalan and Serchmaa Shiirevdorj",
+      "title": "Perspective Chapter: The Impact of Climate Changes and Opportunities for Adaptation on Pastoral Livestock Husbandry – A Study of Mongolian Pastoralism",
+      "journal": "Environmental sciences",
+      "year": "2026",
+      "doi": "10.5772/intechopen.1011145",
+      "url": "https://doi.org/10.5772/intechopen.1011145",
+      "has_pdf": true
+    },
+    {
+      "key": "Shugatai2021Population",
+      "authors": "Amangul Shugatai and Otgonkhuu Tsedevish and Sandag Enkh-Amgalan",
+      "title": "Population Settlement Changes Due to Migration Impacts in Mongolia",
+      "journal": "Advances in engineering research/Advances in Engineering Research",
+      "year": "2021",
+      "doi": "10.2991/aer.k.211029.009",
+      "url": "https://doi.org/10.2991/aer.k.211029.009",
+      "has_pdf": true
+    },
+    {
+      "key": "Sharapov2026Quiet",
+      "authors": "Kiril Sharapov and Kyle Schwartz and Nandintsetseg Battulga",
+      "title": "Quiet catastrophes: Navigating climate-induced displacement and marginality in urban Mongolia",
+      "journal": "Migration Studies",
+      "year": "2026",
+      "doi": "10.1093/migration/mnag023",
+      "url": "https://doi.org/10.1093/migration/mnag023",
+      "has_pdf": true
+    },
+    {
+      "key": "Imoli2025Perceiving",
+      "authors": "Nicola Imoli",
+      "title": "Perceiving the climate crisis: pastoral futures and ecosystem compensation in post-socialist Mongolia",
+      "journal": "Pastoralism Research Policy and Practice",
+      "year": "2025",
+      "doi": "10.3389/past.2025.15020",
+      "url": "https://doi.org/10.3389/past.2025.15020",
+      "has_pdf": true
+    }
+  ]
+}

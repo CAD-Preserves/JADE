@@ -1,0 +1,415 @@
+{
+  "stem": "sui_tang_and_five_dynasties",
+  "valid_pdfs": [
+    "cao_2026_multifactorial_drivers_of_spatia.pdf",
+    "chen_2021_discussion_on_urban_epidemic_pre.pdf",
+    "chen_2022_research_on_the_experience_of_ur.pdf",
+    "chen_2025_long_term_impacts_of_historical_.pdf",
+    "cn_grand_canal_population.pdf",
+    "debin_ma_richard_von_glahn_the_cambridge_economic_.pdf",
+    "dong_guodong_2002_zhongguo_renkou_shi_vol2.pdf",
+    "fl_ckiger_2019_transport_infrastructure_growth_.pdf",
+    "gao_2025_beyond_the_tomb_han_dynasty_aest.pdf",
+    "kempf_2025_hydroclimatic_instability_accele.pdf",
+    "li_2014_grain_trade_and_market_integrati.pdf",
+    "liang_2025_hierarchical_network_structure_o.pdf",
+    "sustainability_1684277_supplementary.pdf",
+    "wang_2025_the_influence_and_differences_of.pdf",
+    "wang_2026_new_concept_in_ecological_govern.pdf",
+    "wu_2022_creating_chinese_urbanism_urban_.pdf",
+    "zhang_2025_official_animal_release_ponds_in.pdf",
+    "zou_2026_urban_planning_genes_of_fu_prefe.pdf"
+  ],
+  "bib_entries": [
+    {
+      "key": "Beaujard2019Worlds",
+      "authors": "Philippe Beaujard",
+      "title": "The Worlds of the Indian Ocean: A Global History",
+      "journal": "Cambridge University Press eBooks",
+      "year": "2019",
+      "doi": "10.1017/9781108341219",
+      "url": "https://doi.org/10.1017/9781108341219",
+      "has_pdf": false
+    },
+    {
+      "key": "Chen2021Discussion",
+      "authors": "Yile Chen",
+      "title": "Discussion on Urban Epidemic Prevention and Control in Chang 'an City in Tang Dynasty",
+      "journal": "ISOCARP World Planning Congress",
+      "year": "2021",
+      "doi": "10.47472/uuhk2rxx",
+      "url": "https://doi.org/10.47472/uuhk2rxx",
+      "has_pdf": true
+    },
+    {
+      "key": "WANG2025Influence",
+      "authors": "Jiudan WANG",
+      "title": "The Influence and Differences of Urban Layout in Tang and Song Dynasties on the Development of Merchants",
+      "journal": "Cross-cultural communication",
+      "year": "2025",
+      "doi": "10.3968/13778",
+      "url": "http://www.cscanada.net/index.php/ccc/article/view/13778",
+      "has_pdf": true
+    },
+    {
+      "key": "Kempf2025Hydroclimatic",
+      "authors": "Michael Kempf and Margaux L. C. Depaermentier and Robert Nicholas Spengler and Michael David Frachetti and Fahu Chen and Jürg Luterbacher",
+      "title": "Hydroclimatic instability accelerated the socio-political decline of the Tang Dynasty in northern China",
+      "journal": "Communications Earth \\& Environment",
+      "year": "2025",
+      "doi": "10.1038/s43247-025-03038-x",
+      "url": "https://doi.org/10.1038/s43247-025-03038-x",
+      "has_pdf": true
+    },
+    {
+      "key": "Chen2025Reform",
+      "authors": "Kai Chen and Yang Jiao and Gang Li",
+      "title": "The reform of tax policies and the differentiation of Chinese peasants during the Tang and Song dynasties",
+      "journal": "Labor History",
+      "year": "2025",
+      "doi": "10.1080/0023656x.2025.2490019",
+      "url": "https://doi.org/10.1080/0023656x.2025.2490019",
+      "has_pdf": false
+    },
+    {
+      "key": "Yi2023Creative",
+      "authors": "Xinfa Yi and Peiling Hong and Pengfei Chen and Xinyang Bai and Sijia Li and Senqing Qi",
+      "title": "Creative Achievement of Eminent Scientists in Tang and Song Dynasties of China: A Historiometric Study",
+      "journal": "The Journal of Creative Behavior",
+      "year": "2023",
+      "doi": "10.1002/jocb.607",
+      "url": "http://dx.doi.org/10.1002/jocb.607",
+      "has_pdf": false
+    },
+    {
+      "key": "Chen2023Boat",
+      "authors": "Wende Chen",
+      "title": "On boat: A magnificent panorama of River Basin in Tang Dynasty",
+      "journal": "Heliyon",
+      "year": "2023",
+      "doi": "10.1016/j.heliyon.2022.e12771",
+      "url": "https://doi.org/10.1016/j.heliyon.2022.e12771",
+      "has_pdf": false
+    },
+    {
+      "key": "Yin2021Comparative",
+      "authors": "Liran Yin and Tao Wang and Kemi Adeyeye",
+      "title": "A Comparative Study of Urban Spatial Characteristics of the Capitals of Tang and Song Dynasties Based on Space Syntax",
+      "journal": "Urban Science",
+      "year": "2021",
+      "doi": "10.3390/urbansci5020034",
+      "url": "https://doi.org/10.3390/urbansci5020034",
+      "has_pdf": false
+    },
+    {
+      "key": "Liu2025More",
+      "authors": "Yan Liu",
+      "title": "More Than Childbirth: Unveiling the Risks of Marriage on Women's Mortality in Tang Dynasty China",
+      "journal": "American Journal of Human Biology",
+      "year": "2025",
+      "doi": "10.1002/ajhb.70168",
+      "url": "https://doi.org/10.1002/ajhb.70168",
+      "has_pdf": false
+    },
+    {
+      "key": "Chen2022Research",
+      "authors": "Yile Chen and Junzhang Chen and Liang Zheng",
+      "title": "Research on the Experience of Urban Epidemic Prevention and Governance in Chang'an City in Tang Dynasty Based on the Analysis of Historical Data",
+      "journal": "Journal of Medical and Health Studies",
+      "year": "2022",
+      "doi": "10.32996/jmhs.2022.3.1.8",
+      "url": "https://doi.org/10.32996/jmhs.2022.3.1.8",
+      "has_pdf": true
+    },
+    {
+      "key": "Zhang2021Research",
+      "authors": "Tiantian Zhang and Zefeng Lian",
+      "title": "Research on the Distribution and Scale Evolution of Suzhou Gardens under the Urbanization Process from the Tang to the Qing Dynasty",
+      "journal": "Land",
+      "year": "2021",
+      "doi": "10.3390/land10030281",
+      "url": "https://doi.org/10.3390/land10030281",
+      "has_pdf": false
+    },
+    {
+      "key": "Kyoko2022Dressing",
+      "authors": "Nomoto, Kyoko",
+      "title": "Dressing as horsemen: the universalisation of steppe dress in the first half of Tang dynasty China (618-755)",
+      "journal": "Oxford University Research Archive (ORA) (University of Oxford)",
+      "year": "2022",
+      "doi": "10.5287/ora-prvjxgdyj",
+      "url": "https://ora.ox.ac.uk/objects/uuid:8a8bcd9b-dd02-4495-9eb7-156baab843d4/files/d08612p16m",
+      "has_pdf": false
+    },
+    {
+      "key": "Zhang2017Urban",
+      "authors": "Ding Zhang",
+      "title": "Urban Elite Houses in the Song Dynasty",
+      "journal": "Scholarly Publication",
+      "year": "2017",
+      "doi": "10.18130/v3sn0138m",
+      "url": "https://doi.org/10.18130/v3sn0138m",
+      "has_pdf": false
+    },
+    {
+      "key": "Zou2026Urban",
+      "authors": "Han Zou and Aoqiang Li and Jian Rao and Cheng Wen and Chengyuan Li",
+      "title": "Urban planning genes of Fu prefecture in Ming Dynasty China based on HGIS",
+      "journal": "npj Heritage Science",
+      "year": "2026",
+      "doi": "10.1038/s40494-026-02332-x",
+      "url": "https://doi.org/10.1038/s40494-026-02332-x",
+      "has_pdf": true
+    },
+    {
+      "key": "KamalChaoui2009Urban",
+      "authors": "Lamia Kamal-Chaoui and Edward Leeman and Zhang Rufei",
+      "title": "Urban Trends and Policy in China",
+      "journal": "OECD regional development working papers",
+      "year": "2009",
+      "doi": "10.1787/225205036417",
+      "url": "https://doi.org/10.1787/225205036417",
+      "has_pdf": false
+    },
+    {
+      "key": "Zhang2025Official",
+      "authors": "Haoran Zhang and Lu Guo",
+      "title": "Official animal-release ponds in the Song Dynasty: multifaceted development of ancient Chinese urban green spaces",
+      "journal": "Humanities and Social Sciences Communications",
+      "year": "2025",
+      "doi": "10.1057/s41599-025-05722-x",
+      "url": "https://doi.org/10.1057/s41599-025-05722-x",
+      "has_pdf": true
+    },
+    {
+      "key": "Li2023Research",
+      "authors": "Weiwen Li and Gao Chi",
+      "title": "Research on Changsha Gardens in Ming Dynasty, China",
+      "journal": "Land",
+      "year": "2023",
+      "doi": "10.3390/land12030707",
+      "url": "https://doi.org/10.3390/land12030707",
+      "has_pdf": false
+    },
+    {
+      "key": "MollMurata2025Military",
+      "authors": "Christine Moll-Murata and Ulrich Theobald",
+      "title": "Military employment in Qing dynasty China",
+      "journal": "Routledge eBooks",
+      "year": "2025",
+      "doi": "10.4324/9781003695455_ch11",
+      "url": "https://doi.org/10.4324/9781003695455_ch11",
+      "has_pdf": false
+    },
+    {
+      "key": "Song2017State",
+      "authors": "Chen Song",
+      "title": "THE STATE, THE GENTRY, AND LOCAL INSTITUTIONS: THE SONG DYNASTY AND LONG-TERM TRENDS FROM TANG TO QING",
+      "journal": "Journal of Chinese History",
+      "year": "2017",
+      "doi": "10.1017/jch.2016.30",
+      "url": "https://doi.org/10.1017/jch.2016.30",
+      "has_pdf": false
+    },
+    {
+      "key": "Bai2024Mapping",
+      "authors": "Xuefeng Bai and Xinyu Jiao and Takeru Sakai and Hao Xu",
+      "title": "Mapping the past with historical geographic information systems: layered characteristics of the historic urban landscape of Nanjing, China, since the Ming Dynasty (1368–2024)",
+      "journal": "Heritage Science",
+      "year": "2024",
+      "doi": "10.1186/s40494-024-01400-4",
+      "url": "https://doi.org/10.1186/s40494-024-01400-4",
+      "has_pdf": false
+    },
+    {
+      "key": "Li2014Grain",
+      "authors": "Jianan Li",
+      "title": "Grain trade and market integration in China’s Qing dynasty",
+      "journal": "Nottingham ePrints (University of Nottingham)",
+      "year": "2014",
+      "doi": "",
+      "url": "https://repository.nottingham.ac.uk/handle/123456789/33689",
+      "has_pdf": true
+    },
+    {
+      "key": "Wu2022Creating",
+      "authors": "Fulong Wu",
+      "title": "Creating Chinese Urbanism: Urban revolution and governance changes",
+      "journal": "UCL Press eBooks",
+      "year": "2022",
+      "doi": "10.14324/111.9781800083332",
+      "url": "https://doi.org/10.14324/111.9781800083332",
+      "has_pdf": true
+    },
+    {
+      "key": "GAO2025Beyond",
+      "authors": "Sen GAO and Jazmin Binti Mohamad JAAFAR and Surip Siti Suhaily and Fang GAO and Hamidi Abdul Hadi and Issarezal Ismail",
+      "title": "BEYOND THE TOMB: HAN DYNASTY AESTHETICS IN PUBLIC ART, WOODBLOCK NEW YEAR PAINTINGS, AND URBAN SPACES IN CONTEMPORARY CHINA",
+      "journal": "GeoJournal of Tourism and Geosites",
+      "year": "2025",
+      "doi": "10.30892/gtg.61321-1531",
+      "url": "https://doi.org/10.30892/gtg.61321-1531",
+      "has_pdf": true
+    },
+    {
+      "key": "Lv2024Ancient",
+      "authors": "Minglei Lv and Hao Ma and Rui Wang and Hui Li and Xiangyu Zhang and Wenbo Zhang",
+      "title": "Ancient genomes from the Tang Dynasty capital reveal the genetic legacy of trans-Eurasian communication at the eastern end of Silk Road",
+      "journal": "BMC Biology",
+      "year": "2024",
+      "doi": "10.1186/s12915-024-02068-9",
+      "url": "https://doi.org/10.1186/s12915-024-02068-9",
+      "has_pdf": false
+    },
+    {
+      "key": "Wei2023Metagenomic",
+      "authors": "Xing Lai Wei and Binjie Qi and Rulong Chen and Wenjun Ding and Fang Zhang",
+      "title": "Metagenomic analysis reveals taxonomic and functional diversity of microbial communities on the deteriorated wall paintings of Qinling Tomb in the Southern Tang Dynasty, China",
+      "journal": "BMC Microbiology",
+      "year": "2023",
+      "doi": "10.1186/s12866-023-02887-w",
+      "url": "https://doi.org/10.1186/s12866-023-02887-w",
+      "has_pdf": false
+    },
+    {
+      "key": "Huang2021Rise",
+      "authors": "Wenji Huang and Mingwang Xi and Shibao Lu and Farhad Taghizadeh Hesary",
+      "title": "Rise and Fall of the Grand Canal in the Ancient Kaifeng City of China: Role of the Grand Canal and Water Supply in Urban and Regional Development",
+      "journal": "Water",
+      "year": "2021",
+      "doi": "10.3390/w13141932",
+      "url": "https://doi.org/10.3390/w13141932",
+      "has_pdf": false
+    },
+    {
+      "key": "Huang2024Coupling",
+      "authors": "Yuehao Huang and Qianming Xue",
+      "title": "Coupling and Coordination Relationship between Traditional Mosques and Urbanization: A Case Study of the Grand Canal in Shandong Province, China",
+      "journal": "Buildings",
+      "year": "2024",
+      "doi": "10.3390/buildings14041134",
+      "url": "https://doi.org/10.3390/buildings14041134",
+      "has_pdf": false
+    },
+    {
+      "key": "Lee2022Population",
+      "authors": "Harry Fung Lee and Xin Jia and Baoxiang Ji",
+      "title": "Population, Wars, and the Grand Canal in Chinese History",
+      "journal": "Sustainability",
+      "year": "2022",
+      "doi": "10.3390/su14127006",
+      "url": "https://doi.org/10.3390/su14127006",
+      "has_pdf": false
+    },
+    {
+      "key": "Liu2025Heritage",
+      "authors": "Yuxin Liu and Xiaoya Ma",
+      "title": "Heritage Corridor Construction in the Sui–Tang Grand Canal’s Henan Section Based on the Minimum Cumulative Resistance (MCR) Model",
+      "journal": "Land",
+      "year": "2025",
+      "doi": "10.3390/land14112128",
+      "url": "https://doi.org/10.3390/land14112128",
+      "has_pdf": false
+    },
+    {
+      "key": "Zhang2024Spatial",
+      "authors": "Shuying Zhang and Xin Zhang and Jiaming Liu",
+      "title": "Spatial distribution and pedigree age of intangible cultural heritage along the Grand Canal of China",
+      "journal": "Heritage Science",
+      "year": "2024",
+      "doi": "10.1186/s40494-024-01357-4",
+      "url": "https://doi.org/10.1186/s40494-024-01357-4",
+      "has_pdf": false
+    },
+    {
+      "key": "Shi2024Analysis",
+      "authors": "Ge Shi and Ziying Feng and Jingran Zhang and Jinghai Xu and Yu Chen and Jiahang Liu",
+      "title": "An Analysis of the Spatiotemporal Distribution and Influencing Factors of National Intangible Cultural Heritage Along the Grand Canal of China",
+      "journal": "Sustainability",
+      "year": "2024",
+      "doi": "10.3390/su16209138",
+      "url": "https://doi.org/10.3390/su16209138",
+      "has_pdf": false
+    },
+    {
+      "key": "Huang2023Spatio",
+      "authors": "Yan Huang and Shengdan Yang",
+      "title": "Spatio-temporal evolution and distribution of cultural heritage sites along the Suzhou canal of China",
+      "journal": "Heritage Science",
+      "year": "2023",
+      "doi": "10.1186/s40494-023-01034-y",
+      "url": "https://doi.org/10.1186/s40494-023-01034-y",
+      "has_pdf": false
+    },
+    {
+      "key": "Li2023Cultural",
+      "authors": "Lin Li",
+      "title": "Cultural communication and diversity along the Grand Canal of China: a case study of folk songs in intangible cultural heritage",
+      "journal": "Heritage Science",
+      "year": "2023",
+      "doi": "10.1186/s40494-023-00911-w",
+      "url": "https://doi.org/10.1186/s40494-023-00911-w",
+      "has_pdf": false
+    },
+    {
+      "key": "Flckiger2019Transport",
+      "authors": "M Flückiger and Markus Ludwig",
+      "title": "Transport infrastructure, growth and persistence: The rise and demise of the Sui Canal",
+      "journal": "Canadian Journal of Economics/Revue canadienne d économique",
+      "year": "2019",
+      "doi": "10.1111/caje.12378",
+      "url": "https://pure.qub.ac.uk/en/publications/3e353f40-5ff8-4869-b8dd-f1fab95cef17",
+      "has_pdf": true
+    },
+    {
+      "key": "Zhao2023Situ",
+      "authors": "Yan Li Zhao and Guangmeng Bian and Tianyi Sun and Jianwei Yan",
+      "title": "The In-Situ Spatial-Temporal Evolution of the Settlement Space along the Grand Canal Tianjin Section from the Perspective of Cultural Heritage",
+      "journal": "Land",
+      "year": "2023",
+      "doi": "10.3390/land12051023",
+      "url": "https://doi.org/10.3390/land12051023",
+      "has_pdf": false
+    },
+    {
+      "key": "Liang2025Hierarchical",
+      "authors": "Shuqi Liang and Jing Jiang and Zhaoli Wu",
+      "title": "“Hierarchical network” structure of the urban agglomeration of the Huaihai economic zone in China based on Baidu migration data",
+      "journal": "Applied Network Science",
+      "year": "2025",
+      "doi": "10.1007/s41109-025-00738-3",
+      "url": "https://doi.org/10.1007/s41109-025-00738-3",
+      "has_pdf": true
+    },
+    {
+      "key": "Cao2026Multifactorial",
+      "authors": "Doudou Cao and Enrico R. Crema and Emma Pomeroy",
+      "title": "Multifactorial drivers of spatial variation in human body form across modern China",
+      "journal": "Scientific Reports",
+      "year": "2026",
+      "doi": "10.1038/s41598-026-57537-8",
+      "url": "https://doi.org/10.1038/s41598-026-57537-8",
+      "has_pdf": true
+    },
+    {
+      "key": "Wang2026Concept",
+      "authors": "L F Wang and X Y Liu and Laiyu Jin and Yihan Lin and Qian Jiang",
+      "title": "New concept in ecological governance of rivers and lakes in China: opportunities and challenges",
+      "journal": "Frontiers in Ecology and Evolution",
+      "year": "2026",
+      "doi": "10.3389/fevo.2026.1790341",
+      "url": "https://doi.org/10.3389/fevo.2026.1790341",
+      "has_pdf": true
+    },
+    {
+      "key": "Chen2025Long",
+      "authors": "Xiaodong Chen and Ding Li and Pengyu Zhu",
+      "title": "Long-term impacts of historical education policy on wages in China: insights on over-education",
+      "journal": "Humanities and Social Sciences Communications",
+      "year": "2025",
+      "doi": "10.1057/s41599-025-05084-4",
+      "url": "https://doi.org/10.1057/s41599-025-05084-4",
+      "has_pdf": true
+    }
+  ]
+}

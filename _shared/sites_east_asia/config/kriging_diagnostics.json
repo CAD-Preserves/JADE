@@ -1,0 +1,654 @@
+{
+  "active_domestic_catchments": 3489,
+  "adm2_coverage_ratio": 0.922,
+  "domestic_catchments": 3784,
+  "domestic_site_count_unique_sum": 88764.47199999983,
+  "generated_at_gmt0": "2026-12-07T23:28:26.667Z",
+  "kriged_raster_stats": {
+    "palaeolithic_early_neolithic": {
+      "active_cells": 82297,
+      "filename": "01_palaeolithic_early_neolithic_h1.png",
+      "max_value": 0.154806,
+      "mean_value": 0.018211,
+      "p50_value": 0.012217,
+      "p90_value": 0.041317,
+      "p99_value": 0.082409,
+      "valid_mask_cells": 173493
+    },
+    "middle_neolithic_yangshao": {
+      "active_cells": 86723,
+      "filename": "02_middle_neolithic_yangshao_h2.png",
+      "max_value": 8.219935,
+      "mean_value": 0.073369,
+      "p50_value": 0.037093,
+      "p90_value": 0.167925,
+      "p99_value": 0.565154,
+      "valid_mask_cells": 173493
+    },
+    "late_neolithic_longshan": {
+      "active_cells": 93521,
+      "filename": "03_late_neolithic_longshan_h3.png",
+      "max_value": 15.817182,
+      "mean_value": 0.10316,
+      "p50_value": 0.036537,
+      "p90_value": 0.24741,
+      "p99_value": 1.073864,
+      "valid_mask_cells": 173493
+    },
+    "bronze_age_shang_zhou": {
+      "active_cells": 95430,
+      "filename": "04_bronze_age_shang_zhou_h4.png",
+      "max_value": 30.016281,
+      "mean_value": 0.159411,
+      "p50_value": 0.051655,
+      "p90_value": 0.360117,
+      "p99_value": 1.743549,
+      "valid_mask_cells": 173493
+    },
+    "spring_autumn_warring_states": {
+      "active_cells": 101263,
+      "filename": "05_spring_autumn_warring_states_h5.png",
+      "max_value": 8.192952,
+      "mean_value": 0.085785,
+      "p50_value": 0.017085,
+      "p90_value": 0.201709,
+      "p99_value": 1.142285,
+      "valid_mask_cells": 173493
+    },
+    "qin_han_xiongnu": {
+      "active_cells": 102873,
+      "filename": "06_qin_han_xiongnu_h6.png",
+      "max_value": 3.827549,
+      "mean_value": 0.031953,
+      "p50_value": 0.007225,
+      "p90_value": 0.083118,
+      "p99_value": 0.37577,
+      "valid_mask_cells": 173493
+    },
+    "wei_jin_northern_southern": {
+      "active_cells": 102853,
+      "filename": "07_wei_jin_northern_southern_h7.png",
+      "max_value": 12.070137,
+      "mean_value": 0.046282,
+      "p50_value": 0.009968,
+      "p90_value": 0.119576,
+      "p99_value": 0.523864,
+      "valid_mask_cells": 173493
+    },
+    "sui_tang_five_dynasties": {
+      "active_cells": 104125,
+      "filename": "08_sui_tang_five_dynasties_h8.png",
+      "max_value": 16.100105,
+      "mean_value": 0.050661,
+      "p50_value": 0.011628,
+      "p90_value": 0.135763,
+      "p99_value": 0.523645,
+      "valid_mask_cells": 173493
+    },
+    "liao_song_jin_yuan": {
+      "active_cells": 106960,
+      "filename": "09_liao_song_jin_yuan_h9.png",
+      "max_value": 16.835987,
+      "mean_value": 0.052698,
+      "p50_value": 0.014211,
+      "p90_value": 0.139175,
+      "p99_value": 0.513812,
+      "valid_mask_cells": 173493
+    },
+    "ming_qing_imperial": {
+      "active_cells": 112582,
+      "filename": "10_ming_qing_imperial_h10.png",
+      "max_value": 9.41012,
+      "mean_value": 0.111569,
+      "p50_value": 0.033605,
+      "p90_value": 0.309499,
+      "p99_value": 0.9781,
+      "valid_mask_cells": 173493
+    }
+  },
+  "median_voronoi_radius_km": 22.83,
+  "p90_voronoi_radius_km": 44.9,
+  "raw_tau1_dimensionless": 1.5286,
+  "residual_kriging_wls_betas": {
+    "palaeolithic_early_neolithic": {
+      "beta_0_hab": 0.1824,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0835,
+      "beta_4_coastal": 0.1069
+    },
+    "middle_neolithic_yangshao": {
+      "beta_0_hab": 0.0356,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0423,
+      "beta_4_coastal": 0.0989
+    },
+    "late_neolithic_longshan": {
+      "beta_0_hab": 0.0203,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0336,
+      "beta_4_coastal": 0.0976
+    },
+    "bronze_age_shang_zhou": {
+      "beta_0_hab": 0.0114,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.021,
+      "beta_4_coastal": 0.0975
+    },
+    "spring_autumn_warring_states": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.0287
+    },
+    "qin_han_xiongnu": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.019
+    },
+    "wei_jin_northern_southern": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.0535
+    },
+    "sui_tang_five_dynasties": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.0422
+    },
+    "liao_song_jin_yuan": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.0179
+    },
+    "ming_qing_imperial": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.0254
+    }
+  },
+  "tau1_dimensionless": 1.3464,
+  "tau2_dimensionless": 2.8947,
+  "urban_mask_applied": true,
+  "urban_mask_buffer_radius": 3,
+  "valid_cells": 173493,
+  "variogram_models": {
+    "palaeolithic_early_neolithic": {
+      "c0_nugget": 0.000009,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 36.86,
+      "empirical_gammas": [
+        0.000027,
+        0.000027,
+        0.000099,
+        0.000101,
+        0.00012,
+        0.000132,
+        0.000153,
+        0.000172,
+        0.000192
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.359,
+        1.7893,
+        2.55,
+        3.6036,
+        4.8819,
+        6.7672,
+        9.3718,
+        12.7144
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6141,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.1824,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0835,
+        "beta_4_coastal": 0.1069
+      },
+      "residual_r2": 0.9994,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "middle_neolithic_yangshao": {
+      "c0_nugget": 0.000041,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 36.92,
+      "empirical_gammas": [
+        0.000125,
+        0.000125,
+        0.000219,
+        0.000248,
+        0.000294,
+        0.000343,
+        0.000417,
+        0.000501,
+        0.000637
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.359,
+        1.7893,
+        2.55,
+        3.6036,
+        4.8819,
+        6.7672,
+        9.3718,
+        12.7144
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6168,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0356,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0423,
+        "beta_4_coastal": 0.0989
+      },
+      "residual_r2": 0.9996,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "late_neolithic_longshan": {
+      "c0_nugget": 0.000065,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 36.47,
+      "empirical_gammas": [
+        0.000229,
+        0.000229,
+        0.000336,
+        0.000386,
+        0.000468,
+        0.000558,
+        0.000649,
+        0.000747,
+        0.00094
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.359,
+        1.7893,
+        2.55,
+        3.6036,
+        4.8819,
+        6.7672,
+        9.3718,
+        12.7144
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.597,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0203,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0336,
+        "beta_4_coastal": 0.0976
+      },
+      "residual_r2": 0.9997,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "bronze_age_shang_zhou": {
+      "c0_nugget": 0.000094,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 41.04,
+      "empirical_gammas": [
+        0.000402,
+        0.000402,
+        0.000546,
+        0.000698,
+        0.000859,
+        0.001047,
+        0.001273,
+        0.0015,
+        0.001748
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.359,
+        1.7893,
+        2.55,
+        3.6036,
+        4.8819,
+        6.7672,
+        9.3718,
+        12.7144
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.7972,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0114,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.021,
+        "beta_4_coastal": 0.0975
+      },
+      "residual_r2": 0.9996,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "spring_autumn_warring_states": {
+      "c0_nugget": 0.000062,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 39.47,
+      "empirical_gammas": [
+        0.000196,
+        0.000196,
+        0.00037,
+        0.000443,
+        0.000557,
+        0.000653,
+        0.000795,
+        0.000943,
+        0.00111
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.359,
+        1.7893,
+        2.55,
+        3.6036,
+        4.8819,
+        6.7672,
+        9.3718,
+        12.7144
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.7287,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.0287
+      },
+      "residual_r2": 0.9996,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "qin_han_xiongnu": {
+      "c0_nugget": 0.000019,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 34.34,
+      "empirical_gammas": [
+        0.000085,
+        0.000085,
+        0.000194,
+        0.000183,
+        0.000222,
+        0.000225,
+        0.000258,
+        0.000274,
+        0.000304
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.359,
+        1.7893,
+        2.55,
+        3.6036,
+        4.8819,
+        6.7672,
+        9.3718,
+        12.7144
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5037,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.019
+      },
+      "residual_r2": 0.9993,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "wei_jin_northern_southern": {
+      "c0_nugget": 0.000032,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 32.83,
+      "empirical_gammas": [
+        0.000145,
+        0.000145,
+        0.000269,
+        0.000246,
+        0.000301,
+        0.000316,
+        0.000356,
+        0.000389,
+        0.000448
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.359,
+        1.7893,
+        2.55,
+        3.6036,
+        4.8819,
+        6.7672,
+        9.3718,
+        12.7144
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.4377,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.0535
+      },
+      "residual_r2": 0.9995,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "sui_tang_five_dynasties": {
+      "c0_nugget": 0.00003,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 33.27,
+      "empirical_gammas": [
+        0.000134,
+        0.000134,
+        0.000273,
+        0.000256,
+        0.000296,
+        0.000313,
+        0.000352,
+        0.000383,
+        0.000434
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.359,
+        1.7893,
+        2.55,
+        3.6036,
+        4.8819,
+        6.7672,
+        9.3718,
+        12.7144
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.4569,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.0422
+      },
+      "residual_r2": 0.9995,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "liao_song_jin_yuan": {
+      "c0_nugget": 0.000025,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 33.19,
+      "empirical_gammas": [
+        0.000133,
+        0.000133,
+        0.00027,
+        0.000249,
+        0.000291,
+        0.000314,
+        0.000342,
+        0.00037,
+        0.000405
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.359,
+        1.7893,
+        2.55,
+        3.6036,
+        4.8819,
+        6.7672,
+        9.3718,
+        12.7144
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.4535,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.0179
+      },
+      "residual_r2": 0.9993,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "ming_qing_imperial": {
+      "c0_nugget": 0.000035,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 29.99,
+      "empirical_gammas": [
+        0.000204,
+        0.000204,
+        0.000331,
+        0.000316,
+        0.000358,
+        0.000375,
+        0.000412,
+        0.000445,
+        0.000477
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.359,
+        1.7893,
+        2.55,
+        3.6036,
+        4.8819,
+        6.7672,
+        9.3718,
+        12.7144
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.3135,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.0254
+      },
+      "residual_r2": 0.9993,
+      "tau1_dimensionless": 1.3135,
+      "tau2_dimensionless": 2.8241
+    }
+  },
+  "wls_covariates_active": true,
+  "jurisdiction_arch_coverage": {
+    "china": {
+      "crowd_share": 0.022,
+      "primary_sites": 86364,
+      "regional_sites": 86364,
+      "regional_sources": [
+        "hosner_2016_pangaea",
+        "cn_national_key_relics",
+        "chgis_v6_time_series",
+        "arch_atlas_excavations",
+        "kham_tibet_monasteries"
+      ]
+    },
+    "hong_kong_macao": {
+      "crowd_share": 0,
+      "primary_sites": 23,
+      "regional_sites": 23,
+      "regional_sources": [
+        "cn_national_key_relics",
+        "chgis_v6_time_series",
+        "arch_atlas_excavations"
+      ]
+    },
+    "mongolia": {
+      "crowd_share": 0.022,
+      "primary_sites": 935,
+      "regional_sites": 935,
+      "regional_sources": [
+        "mongolia_steppe_archaeology",
+        "polaris_ia_ras_frontier",
+        "hosner_2016_pangaea"
+      ]
+    },
+    "taiwan": {
+      "crowd_share": 0,
+      "primary_sites": 1239,
+      "regional_sites": 1239,
+      "regional_sources": [
+        "taiwan_boch_heritage"
+      ]
+    }
+  }
+}

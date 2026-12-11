@@ -1,0 +1,405 @@
+{
+  "stem": "ming_dynasty",
+  "valid_pdfs": [
+    "cao_shuji_2000_zhongguo_renkou_shi_vol4.pdf",
+    "shuji_cao_the_population_history_of_china_1368_195.pdf",
+    "cn_grand_canal_population.pdf",
+    "debin_ma_richard_von_glahn_the_cambridge_economic_.pdf",
+    "sun_2025_impact_of_the_centennial_changes_i.pdf",
+    "bu_2025_climate_change_and_migration_acros.pdf",
+    "wang_2026_the_tin_centuries_technology_and_s.pdf",
+    "zhao_2017_relationship_between_ancient_bridg.pdf",
+    "li_2014_grain_trade_and_market_integration.pdf",
+    "ni_2020_china_s_road_in_the_great_divergen.pdf",
+    "tian_2025_enhancement_of_state_response_capa.pdf",
+    "lee_2009_temperature_aridity_thresholds_and.pdf",
+    "strange_2021_crisis.pdf",
+    "lee_2014_climate_induced_agricultural_shrin.pdf",
+    "gao_2026_using_network_modeling_to_explore_.pdf",
+    "xu_2025_a_a_case_study_on_the_integration_.pdf",
+    "geng_2026_spatio_temporal_distribution_and_i.pdf",
+    "quan_2024_the_city_moves_with_water_water_de.pdf"
+  ],
+  "bib_entries": [
+    {
+      "key": "Parker2019Introduction",
+      "authors": "Geoffrey Parker",
+      "title": "Introduction: The Little Ice Age and the General Crisis",
+      "journal": "Yale University Press eBooks",
+      "year": "2019",
+      "doi": "10.12987/9780300226355-004",
+      "url": "https://doi.org/10.12987/9780300226355-004",
+      "has_pdf": false
+    },
+    {
+      "key": "Vries2013Crisis",
+      "authors": "Jan de Vries",
+      "title": "The Crisis of the Seventeenth Century: The Little Ice Age and the Mystery of the “Great Divergence”",
+      "journal": "The Journal of Interdisciplinary History",
+      "year": "2013",
+      "doi": "10.1162/jinh_a_00576",
+      "url": "https://doi.org/10.1162/jinh_a_00576",
+      "has_pdf": false
+    },
+    {
+      "key": "Sun2025Impact",
+      "authors": "Weiyi Sun and Bin Wang and Jian Liu and David Anthony Bello and Ulf Büntgen and Elena Xoplaki",
+      "title": "Impact of the centennial changes in ENSO on the rise of the Chinese Qing empire",
+      "journal": "npj Climate and Atmospheric Science",
+      "year": "2025",
+      "doi": "10.1038/s41612-025-00950-z",
+      "url": "https://doi.org/10.1038/s41612-025-00950-z",
+      "has_pdf": true
+    },
+    {
+      "key": "Cho2014Little",
+      "authors": "Ji-Hyung Cho",
+      "title": "The Little Ice Age and the Coming of the Anthropocene",
+      "journal": "The Asian review of World Histories",
+      "year": "2014",
+      "doi": "10.12773/arwh.2014.2.1.001",
+      "url": "https://doi.org/10.12773/arwh.2014.2.1.001",
+      "has_pdf": false
+    },
+    {
+      "key": "Bu2025Climate",
+      "authors": "Xiaoran Bu and Yuran Su and Lingyu Fan and Qing Pei and Pi-Ling Pai and Dongmei Jiang",
+      "title": "Climate change and migration across the Great Wall of China during the Little Ice Age",
+      "journal": "Geografie",
+      "year": "2025",
+      "doi": "10.37040/geografie.2025.009",
+      "url": "https://doi.org/10.37040/geografie.2025.009",
+      "has_pdf": true
+    },
+    {
+      "key": "Gao2025Emergence",
+      "authors": "Jianbo Gao and Xin Hua Hou and Yang Cheng and Yu Ye and Yuxiao Wang and Jingsong Kong",
+      "title": "Emergence From the Complex Interactions of Epidemics, Droughts, and Floods: Insights From Ming and Qing Dynasties of China During 1470–1911",
+      "journal": "GeoHealth",
+      "year": "2025",
+      "doi": "10.1029/2024gh001224",
+      "url": "https://doi.org/10.1029/2024gh001224",
+      "has_pdf": false
+    },
+    {
+      "key": "Wang2026Centuries",
+      "authors": "Yijun Wang",
+      "title": "The Tin Centuries: Technology and Statecraft in Qing China",
+      "journal": "University of Washington Press eBooks",
+      "year": "2026",
+      "doi": "10.1515/9780295755199",
+      "url": "https://uw.manifoldapp.org/projects/tin-centuries",
+      "has_pdf": true
+    },
+    {
+      "key": "Zhao2017Relationship",
+      "authors": "Yang Zhao and Xin Jia and Harry Fung Lee and Zhao Hongqiang and Shuliang Cai and Xianjin Huang",
+      "title": "Relationship between ancient bridges and population dynamics in the lower Yangtze River Basin, China",
+      "journal": "PLoS ONE",
+      "year": "2017",
+      "doi": "10.1371/journal.pone.0182560",
+      "url": "https://doi.org/10.1371/journal.pone.0182560",
+      "has_pdf": true
+    },
+    {
+      "key": "Li2014Grain",
+      "authors": "Jianan Li",
+      "title": "Grain trade and market integration in China’s Qing dynasty",
+      "journal": "Nottingham ePrints (University of Nottingham)",
+      "year": "2014",
+      "doi": "",
+      "url": "https://repository.nottingham.ac.uk/handle/123456789/33689",
+      "has_pdf": true
+    },
+    {
+      "key": "Lee2012Tale",
+      "authors": "Harry Fung Lee and David D. Zhang",
+      "title": "A tale of two population crises in recent Chinese history",
+      "journal": "Climatic Change",
+      "year": "2012",
+      "doi": "10.1007/s10584-012-0490-9",
+      "url": "https://doi.org/10.1007/s10584-012-0490-9",
+      "has_pdf": false
+    },
+    {
+      "key": "Schlesinger2012Qing",
+      "authors": "Jonathan Schlesinger",
+      "title": "The Qing Invention of Nature: Environment and Identity in Northeast China and Mongolia, 1750-1850",
+      "journal": "Digital Access to Scholarship at Harvard (DASH) (Harvard University)",
+      "year": "2012",
+      "doi": "",
+      "url": "http://nrs.harvard.edu/urn-3:HUL.InstRepos:9773744",
+      "has_pdf": false
+    },
+    {
+      "key": "Ni2020China",
+      "authors": "Yuping Ni",
+      "title": "China’s Road in the Great Divergence: Qing’s Model of Economic Development in the 1644-1911 Era",
+      "journal": "University of Groningen research database (University of Groningen / Centre for Information Technology)",
+      "year": "2020",
+      "doi": "10.33612/diss.135977937",
+      "url": "https://doi.org/10.33612/diss.135977937",
+      "has_pdf": true
+    },
+    {
+      "key": "Tian2025Enhancement",
+      "authors": "Fangyu Tian and Yun Su and Xudong Chen and Tao Le",
+      "title": "Enhancement of state response capability and famine mitigation: a comparative analysis of two drought events in northern China during the Ming dynasty",
+      "journal": "Natural hazards and earth system sciences",
+      "year": "2025",
+      "doi": "10.5194/nhess-25-591-2025",
+      "url": "https://doi.org/10.5194/nhess-25-591-2025",
+      "has_pdf": true
+    },
+    {
+      "key": "Lee2009Temperature",
+      "authors": "Harry Fung Lee and DD Zhang and Lincoln Fok",
+      "title": "Temperature, aridity thresholds, and population growth dynamics in China over the last millennium",
+      "journal": "Climate Research",
+      "year": "2009",
+      "doi": "10.3354/cr00816",
+      "url": "https://doi.org/10.3354/cr00816",
+      "has_pdf": true
+    },
+    {
+      "key": "Zhang2021Spatiotemporal",
+      "authors": "Shengda Zhang and David Dian Zhang and Qing Pei",
+      "title": "Spatiotemporal shifts of population and war under climate change in imperial China",
+      "journal": "Climatic Change",
+      "year": "2021",
+      "doi": "10.1007/s10584-021-03042-y",
+      "url": "https://doi.org/10.1007/s10584-021-03042-y",
+      "has_pdf": false
+    },
+    {
+      "key": "Strange2021Crisis",
+      "authors": "Sharon Strange and Jane Golley and Linda Jaivin",
+      "title": "Crisis",
+      "journal": "ANU Press eBooks",
+      "year": "2021",
+      "doi": "10.22459/csy.2021",
+      "url": "https://doi.org/10.22459/csy.2021",
+      "has_pdf": true
+    },
+    {
+      "key": "Zhao2026Policing",
+      "authors": "Mengxi Zhao",
+      "title": "Policing Survival: The Epistemic Status of Famine Botany in Late Imperial China",
+      "journal": "Notes and Records the Royal Society Journal of the History of Science",
+      "year": "2026",
+      "doi": "10.1098/rsnr.2026.0041",
+      "url": "https://doi.org/10.1098/rsnr.2026.0041",
+      "has_pdf": false
+    },
+    {
+      "key": "Lee2014Climate",
+      "authors": "Harry Fung Lee",
+      "title": "Climate-induced agricultural shrinkage and overpopulation in late imperial China",
+      "journal": "Climate Research",
+      "year": "2014",
+      "doi": "10.3354/cr01215",
+      "url": "https://doi.org/10.3354/cr01215",
+      "has_pdf": true
+    },
+    {
+      "key": "Miao2016China",
+      "authors": "Lijuan Miao and Feng Zhu and Zhanli Sun and John Christopher Moore and Xuefeng Cui",
+      "title": "China’s Land-Use Changes during the Past 300 Years: A Historical Perspective",
+      "journal": "International Journal of Environmental Research and Public Health",
+      "year": "2016",
+      "doi": "10.3390/ijerph13090847",
+      "url": "https://doi.org/10.3390/ijerph13090847",
+      "has_pdf": false
+    },
+    {
+      "key": "Fan2014Climate",
+      "authors": "Ka‐wai Fan",
+      "title": "Climate change and Chinese history: a review of trends, topics, and methods",
+      "journal": "Wiley Interdisciplinary Reviews Climate Change",
+      "year": "2014",
+      "doi": "10.1002/wcc.331",
+      "url": "https://doi.org/10.1002/wcc.331",
+      "has_pdf": false
+    },
+    {
+      "key": "Zurndorfer1988Guide",
+      "authors": "Harriet T. Zurndorfer",
+      "title": "A Guide to the “New” Chinese History: Recent Publications Concerning Chinese Social and Economic Development before 1800",
+      "journal": "International Review of Social History",
+      "year": "1988",
+      "doi": "10.1017/s0020859000008725",
+      "url": "https://doi.org/10.1017/s0020859000008725",
+      "has_pdf": false
+    },
+    {
+      "key": "Pei2016Temperature",
+      "authors": "Qing Pei and David D Zhang and Guodong Li and Philippe Forêt and Harry Fung Lee",
+      "title": "Temperature and precipitation effects on agrarian economy in late imperial China",
+      "journal": "Environmental Research Letters",
+      "year": "2016",
+      "doi": "10.1088/1748-9326/11/6/064008",
+      "url": "https://doi.org/10.1088/1748-9326/11/6/064008",
+      "has_pdf": false
+    },
+    {
+      "key": "Chen2025Environmental",
+      "authors": "Yuan Julian Chen",
+      "title": "The Environmental History of China",
+      "journal": "Wiley eBooks",
+      "year": "2025",
+      "doi": "10.1002/9781119988229.ch14",
+      "url": "https://doi.org/10.1002/9781119988229.ch14",
+      "has_pdf": false
+    },
+    {
+      "key": "Han2026Chinese",
+      "authors": "Enze Han",
+      "title": "Chinese Global Migration",
+      "journal": "Cambridge University Press eBooks",
+      "year": "2026",
+      "doi": "10.1017/9781009703758",
+      "url": "https://doi.org/10.1017/9781009703758",
+      "has_pdf": false
+    },
+    {
+      "key": "Robinson2025Military",
+      "authors": "David Moore Robinson",
+      "title": "Military labor in China, c. 1500",
+      "journal": "Routledge eBooks",
+      "year": "2025",
+      "doi": "10.4324/9781003695455_ch01",
+      "url": "https://doi.org/10.4324/9781003695455_ch01",
+      "has_pdf": false
+    },
+    {
+      "key": "Huang2021Rise",
+      "authors": "Wenji Huang and Mingwang Xi and Shibao Lu and Farhad Taghizadeh Hesary",
+      "title": "Rise and Fall of the Grand Canal in the Ancient Kaifeng City of China: Role of the Grand Canal and Water Supply in Urban and Regional Development",
+      "journal": "Water",
+      "year": "2021",
+      "doi": "10.3390/w13141932",
+      "url": "https://doi.org/10.3390/w13141932",
+      "has_pdf": false
+    },
+    {
+      "key": "Lee2022Population",
+      "authors": "Harry Fung Lee and Xin Jia and Baoxiang Ji",
+      "title": "Population, Wars, and the Grand Canal in Chinese History",
+      "journal": "Sustainability",
+      "year": "2022",
+      "doi": "10.3390/su14127006",
+      "url": "https://doi.org/10.3390/su14127006",
+      "has_pdf": false
+    },
+    {
+      "key": "Gao2026Using",
+      "authors": "Siqi Gao and Jiaqi Liu and Xiwei Xu",
+      "title": "Using network modeling to explore the historical evolution of urban systems in the Jiangnan Canal area",
+      "journal": "npj Heritage Science",
+      "year": "2026",
+      "doi": "10.1038/s40494-026-03037-x",
+      "url": "https://doi.org/10.1038/s40494-026-03037-x",
+      "has_pdf": true
+    },
+    {
+      "key": "Liu2025Analysis",
+      "authors": "Runmo Liu and Dan Meng and Ming Wang and Huili Gong and Xiaojuan Li",
+      "title": "Analysis of Spatiotemporal Dynamics and Driving Mechanisms of Cultural Heritage Distribution Along the Jiangnan Canal, China",
+      "journal": "Sustainability",
+      "year": "2025",
+      "doi": "10.3390/su17115026",
+      "url": "https://doi.org/10.3390/su17115026",
+      "has_pdf": false
+    },
+    {
+      "key": "Clifford2017Selector",
+      "authors": "Timothy Robert Clifford",
+      "title": "In The Eye Of The Selector: Ancient-Style Prose Anthologies In Ming Dynasty (1368-1644) China",
+      "journal": "ScholarlyCommons (University of Pennsylvania)",
+      "year": "2017",
+      "doi": "",
+      "url": "https://repository.upenn.edu/edissertations/2234",
+      "has_pdf": false
+    },
+    {
+      "key": "Fan2019Discussion",
+      "authors": "Kuo-Kuang Fan and Ting-Ting Feng",
+      "title": "Discussion on Sustainable Development Strategies of the Traditional Handicraft Industry Based on Su-Style Furniture in the Ming Dynasty",
+      "journal": "Sustainability",
+      "year": "2019",
+      "doi": "10.3390/su11072008",
+      "url": "http://dx.doi.org/10.3390/su11072008",
+      "has_pdf": false
+    },
+    {
+      "key": "Liu2022Spatial",
+      "authors": "Xinqu Liu and Yaowu Li and Yongfa Wu and Chaoran Li",
+      "title": "The Spatial Pedigree in Traditional Villages under the Perspective of Urban Regeneration—Taking 728 Villages in Jiangnan Region, China as Cases",
+      "journal": "Land",
+      "year": "2022",
+      "doi": "10.3390/land11091561",
+      "url": "https://doi.org/10.3390/land11091561",
+      "has_pdf": false
+    },
+    {
+      "key": "Lee2006Status",
+      "authors": "Wunsze Sylvia Lee",
+      "title": "Status of the Materials Used in Suzhou Gardens in the Late Ming Dynasty",
+      "journal": "ScholarSpace (University of Hawaii at Manoa)",
+      "year": "2006",
+      "doi": "",
+      "url": "http://hdl.handle.net/10125/33084",
+      "has_pdf": false
+    },
+    {
+      "key": "Ye2019Grand",
+      "authors": "Shirley Ye",
+      "title": "The Grand Canal in Republican China",
+      "journal": "Journal of the Economic and Social History of the Orient",
+      "year": "2019",
+      "doi": "10.1163/15685209-12341492",
+      "url": "https://doi.org/10.1163/15685209-12341492",
+      "has_pdf": false
+    },
+    {
+      "key": "Wang2025Grand",
+      "authors": "Q. Edward Wang",
+      "title": "The grand canal in China’s past and present: A reexamination—Editor’s introduction",
+      "journal": "Chinese Studies in History",
+      "year": "2025",
+      "doi": "10.1080/00094633.2025.2501478",
+      "url": "https://doi.org/10.1080/00094633.2025.2501478",
+      "has_pdf": false
+    },
+    {
+      "key": "XU2025Case",
+      "authors": "CHENGFEI XU",
+      "title": "A A Case Study on the Integration of Jiangnan Culture into the Choreography of Jiangnan Dance Works--Taking the Dance Drama \"Century Of The Fan\" as an Example",
+      "journal": "International Theory and Practice in Humanities and Social Sciences",
+      "year": "2025",
+      "doi": "10.70693/itphss.v2i7.748",
+      "url": "https://doi.org/10.70693/itphss.v2i7.748",
+      "has_pdf": true
+    },
+    {
+      "key": "Geng2026Spatio",
+      "authors": "Huiping Geng and Leshan Cai and Manguo Geng",
+      "title": "Spatio-temporal distribution and influencing factors of tangible cultural heritage along the Grand Canal of China",
+      "journal": "Scientific Reports",
+      "year": "2026",
+      "doi": "10.1038/s41598-026-73112-7",
+      "url": "https://doi.org/10.1038/s41598-026-73112-7",
+      "has_pdf": true
+    },
+    {
+      "key": "Quan2024City",
+      "authors": "Xiaoyu Quan",
+      "title": "The City Moves with Water, Water Depends on Urban Construction: The Changes of Yangzhou Canal and the Rise and Fall of Cities",
+      "journal": "Journal of Humanities Arts and Social Science",
+      "year": "2024",
+      "doi": "10.26855/jhass.2024.08.007",
+      "url": "https://doi.org/10.26855/jhass.2024.08.007",
+      "has_pdf": true
+    }
+  ]
+}

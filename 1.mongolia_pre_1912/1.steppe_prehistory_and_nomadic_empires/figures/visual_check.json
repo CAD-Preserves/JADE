@@ -1,0 +1,38 @@
+{
+  "approved": true,
+  "inspected_at_gmt0": "2026-11-20T18:51:55Z",
+  "inspector": "read_file_optical_qa",
+  "polaris_visual_parity": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "figures": [
+    {
+      "file": "fig1_steppe_prehistory_and_nomadic_empires_spatial.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Albers Equal-Area map of six Mongolian steppe hydro-basins (10000BC-1206AD) with matched pastel legend swatches and eight clean leader-line callouts including Khar Balgas (48k), Kherlen Bars (11k) and Baibalyk (9k)."
+    },
+    {
+      "file": "fig2_steppe_prehistory_and_nomadic_empires_trajectory.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Holocene-to-1206AD steppe basin curves peaking in Orkhon-Selenge (210k) and Khangai (147k) alongside aggregate 700k total with +/-8% band clear of the upper-left legend."
+    },
+    {
+      "file": "fig3_steppe_prehistory_and_nomadic_empires_shares.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified stacked regional share bands across six steppe ecological zones and horizontal Peak vs Terminal bars confirming exact alignment between 1206AD terminal totals and epoch maxima."
+    },
+    {
+      "file": "fig4_steppe_prehistory_and_nomadic_empires_settlements.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified log-log rank-size scatter (n=437 steppe settlements, monuments and radiocarbon loci) using human semantic ticks alongside top-15 walled-city and cemetery complex bars led by Khar Balgas (48k), Chin Tolgoi (14k) and Kherlen Bars (12k)."
+    }
+  ],
+  "checked_at": "2026-11-20T18:51:55Z"
+}

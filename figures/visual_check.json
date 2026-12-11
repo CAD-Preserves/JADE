@@ -1,0 +1,38 @@
+{
+  "approved": true,
+  "inspected_at_gmt0": "2026-11-20T18:51:55Z",
+  "inspector": "read_file_optical_qa",
+  "polaris_visual_parity": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "figures": [
+    {
+      "file": "fig1_jade_macro_zones.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified four-panel Albers Equal-Area domain mosaic (Pre-Qin basins, Song-Yuan provinces, Qing 25 zones, modern 34 PRC plus 22 Mongolia units) with crisp vector coastlines, inline graticules and zero legend or label occlusion."
+    },
+    {
+      "file": "fig2_jade_long_run_trajectory.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified two-panel log-scale trajectories (2000BC-2026AD) contrasting China dynastic cycles through 1,44B against Mongolia steppe-to-3,6M growth; semantic human y-ticks and clear non-overlapping legends."
+    },
+    {
+      "file": "fig3_jade_kriging_diagnostics.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified four-panel kriging mosaic showing 1.274 domestic plus 535 frontier catchments, Qin-Han Horizon 6 magma intensity, 1820AD viridis density with crisp callouts and 10-horizon Matern nu=3/2 semivariogram fit inside panel bounds."
+    },
+    {
+      "file": "fig4_jade_urban_hierarchy.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified five-regime rank-size curves (Sui-Tang n=9.885, Song-Yuan n=20.775, Qing n=49.910, Modern China/HK/TW n=44.223, Modern Mongolia n=256) with unobstructed lower-left legend and clean horizontal top-15 agglomeration bars led by Chongqing (23,6M), Shanghai (22,83M), Beijing (20,08M) and Shenzhen (18,61M)."
+    }
+  ],
+  "checked_at": "2026-11-20T18:51:55Z"
+}

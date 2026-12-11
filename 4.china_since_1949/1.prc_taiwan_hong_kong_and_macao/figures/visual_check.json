@@ -1,0 +1,38 @@
+{
+  "approved": true,
+  "inspected_at_gmt0": "2026-11-20T18:51:55Z",
+  "inspector": "read_file_optical_qa",
+  "polaris_visual_parity": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "figures": [
+    {
+      "file": "fig1_prc_taiwan_hong_kong_and_macao_spatial.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Equal-Area map of 34 contemporary provincial units (PRC, Taiwan, Hong Kong and Macao, 1949AD-2026AD) with matched muted legend swatches and eight clean megacity callouts led by Chongqing (23,6M) and Shanghai (22,83M)."
+    },
+    {
+      "file": "fig2_prc_taiwan_hong_kong_and_macao_trajectory.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified 1949AD-2026AD provincial trajectories capturing Guangdong's surge to 127,8M, Shandong (101,5M) and Henan (99,4M), and aggregate plateau near 1,44B with clean uncertainty interval."
+    },
+    {
+      "file": "fig3_prc_taiwan_hong_kong_and_macao_shares.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified provincial share evolution documenting Guangdong and Zhejiang post-1990 expansion paired with Peak vs 2026AD Terminal bars across China's ten most populous provinces."
+    },
+    {
+      "file": "fig4_prc_taiwan_hong_kong_and_macao_settlements.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified log-log rank-size distribution (n=44.223 PRC, Taiwan, HK and Macao settlements) and top-15 bars led by Chongqing (23,6M), Shanghai (22,83M), Beijing (20,08M), Shenzhen (18,61M), Chengdu (17,48M) and Guangzhou (17,06M) with zero label overlap."
+    }
+  ],
+  "checked_at": "2026-11-20T18:51:55Z"
+}

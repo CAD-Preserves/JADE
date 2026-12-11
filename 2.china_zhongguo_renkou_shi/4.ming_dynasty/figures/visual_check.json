@@ -1,0 +1,38 @@
+{
+  "approved": true,
+  "inspected_at_gmt0": "2026-11-20T18:51:55Z",
+  "inspector": "read_file_optical_qa",
+  "polaris_visual_parity": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "figures": [
+    {
+      "file": "fig1_ming_dynasty_spatial.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Albers Equal-Area map of twenty Ming provinces and borderlands displaying the full 36.464-site cloud (prefectures, counties, 375 Weisuo garrisons, 1.000 courier stations, market towns, MOHURD villages and TBRC monasteries) with clear callouts for Beijing (1,05M), Nanjing (720k) and Suzhou (680k)."
+    },
+    {
+      "file": "fig2_ming_dynasty_trajectory.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Ming demographic growth from 69M in 1368AD to 194M in 1630AD followed by late-Ming Little Ice Age and dynastic-war decline to 147M in 1644AD, led by Nanzhili (33,5M)."
+    },
+    {
+      "file": "fig3_ming_dynasty_shares.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Ming provincial share stability across 1368-1644AD paired with Peak vs 1644AD Terminal bars highlighting Nanzhili (33,5M), Zhejiang (20,4M), Huguang (16,8M) and Shandong (15,8M)."
+    },
+    {
+      "file": "fig4_ming_dynasty_settlements.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified log-log rank-size distribution (n=36.464 Ming settlements) and top-15 bars led by Beijing (1,05M), Nanjing (720k), Suzhou (680k) and Hangzhou (560k) with zero text overlap."
+    }
+  ],
+  "checked_at": "2026-11-20T18:51:55Z"
+}

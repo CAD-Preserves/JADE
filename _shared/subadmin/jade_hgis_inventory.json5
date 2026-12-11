@@ -1,0 +1,106 @@
+{
+  // Operation Viscount Project JADE — Protocol 8.0 Sub-Administrative HGIS Inventory
+  // Covers China (Proper, Manchuria, Inner Mongolia, Xinjiang, Tibet, Hainan), Mongolia, Taiwan, Hong Kong & Macao
+  // Across all 219 canonical HYDE windows (-10000..1700 100y, 1710..1950 10y, 1951..2026 1y).
+  project: "JADE",
+  version: "8.0_harbinger_vlm",
+  bbox_wgs84: [73.5, 18.2, 134.8, 53.6],
+  earliest_attested_year: -200,
+  skipped_years_range: [-10000, -300],
+  exclusion_notes: [
+    "Skip -10000..-300: Pre-imperial Neolithic, Chalcolithic, Shang, Western Zhou, and Spring & Autumn / Warring States horizons prior to unified Qin 36-commandery imperial administration (-221 / -200 BC).",
+    "Pre-1945 imperial and Republican borders preserve contemporaneous dynastic/treaty frontiers (Qin 210 BC commanderies, Western/Eastern Han jun/guo, Western Jin 19 zhou, Sixteen Kingdoms 395, Northern Wei & Liu Song 464, Sui 610 + Eastern/Western Turkic 600, Tang 741 + Tibetan Four Horns, Song + 101 Liao 1080 prefectures, Jin/S. Song 1200, Yuan 1290 + Xuanzhengyuan, Ming CHGIS 1400/1500/1600 + Mongolia 1636, Qing 1689/1700/1820/1911 + pre-1725 3-aimag Khalkha vs post-1725 4-aimag Khalkha + Tibet U-Tsang/Kham/Amdo, ROC 1936 + Manchukuo 1940, Japanese Taiwan 1895-1945, British Hong Kong, Portuguese Macao) rather than modern Admin-0/Admin-1 borders.",
+    "Unenumerated historical units retain population: null rather than synthetic identical placeholders."
+  ],
+  z_index_hierarchy: [
+    {
+      z: 1,
+      id: "traced_steppe_tibet_border_pool",
+      role: "HISTORICAL_STEPPE_XINJIANG_MANCHURIA_AND_TIBET_TRIAD",
+      path: "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/plate_manifest.json5",
+      years: [-200, 1940]
+    },
+    {
+      z: 2,
+      id: "harbinger_v32_raster_traced_plates",
+      role: "TIER3_LAST_RESORT_LOSSLESS_TRACED_PLATES_QIN210BC_TURKIC600_QING1689",
+      files: [
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/traced_qin_210bc_cmd.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/traced_turkic_ew_600.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/traced_qing_1689.geojson"
+      ],
+      years: [-200, 1750]
+    },
+    {
+      z: 3,
+      id: "wikimedia_scholarly_svg_vectors",
+      role: "TIER2_LOSSLESS_SVG_VECTOR_PLATES_HAN_JIN_16K_NWEI_SUI_TIBET_MONGOLIA_ROC",
+      files: [
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/traced_han_195bc_svg.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/traced_jianan_219ce_svg.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/traced_jin_280ce_svg.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/traced_sixteen_kingdoms_395ce_svg.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/traced_nwei_liusong_464ce_svg.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/traced_sui_610ce_svg.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/traced_tibet_four_horns_svg.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/traced_mongolia_1636_svg.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/traced_qing_mongolia_1911_svg.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/traced_roc_1936_colored_svg.geojson"
+      ],
+      years: [-100, 1940]
+    },
+    {
+      z: 4,
+      id: "chgis_v6_time_series_and_snapshots",
+      role: "TIER1_IMPERIAL_PREFECTURES_HAN_TO_QING_LOSSLESS",
+      citation: "CHGIS Version 6 (2016), Harvard University & Fudan University.",
+      files: [
+        "histmap/1.data_raw/population_regional/JADE/_shared/gis/chgis_v6_pref_pgn_v6_time_pref_pgn_utf_wgs84.zip",
+        "histmap/1.data_raw/population_regional/JADE/_shared/gis/chgis_v6_1820_utf8_v6_1820_pref_pgn_utf.zip",
+        "histmap/1.data_raw/population_regional/JADE/_shared/gis/chgis_v6_1911_utf8_v6_1911_pref_pgn_utf.zip"
+      ],
+      years: [-100, 1949]
+    },
+    {
+      z: 5,
+      id: "hartwell_china_historical_gis",
+      role: "TIER1_TANG_SONG_LIAO_JIN_YUAN_MING_TIBET_PREFECTURES_LOSSLESS",
+      citation: "Hartwell, R. & Berman, M. L. (2010). China Historical GIS v5 Hartwell Dataset (741, 1080 incl. Liao, 1200, 1290 incl. Xuanzhengyuan, 1391 incl. Wusizang/Duogan).",
+      path: "histmap/1.data_raw/population_regional/JADE/_shared/gis/v5_Hartwell_2010.zip",
+      years: [700, 1600]
+    },
+    {
+      z: 6,
+      id: "ohm_east_asia_admin",
+      role: "TIER1_OHM_MING_NURGAN_LIAODONG_MANCHUKUO_HK_MACAO",
+      path: "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/ohm_cache/ohm_jade_polygons.geojson",
+      years: [1400, 2026],
+      license: "CC0 1.0"
+    },
+    {
+      z: 7,
+      id: "primary_historical_censuses",
+      role: "ZGRKS_CAO_SHUJI_ROC_NBS_MONGOLIA_NSO_TAIWAN_HK_MACAO",
+      files: [
+        "histmap/1.data_raw/population_regional/JADE/_shared/censuses/cache/zgrks_extracted",
+        "histmap/1.data_raw/population_regional/JADE/_shared/censuses/cache/shuji_cao_complete_parsed.json",
+        "histmap/1.data_raw/population_regional/JADE/_shared/censuses/cache/leiii_census_city_2010-2020_v1.csv",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/raw_sources/mn_nso_aimag_1935_2025.json"
+      ],
+      years: [2, 2026]
+    },
+    {
+      z: 8,
+      id: "geoboundaries_and_leiii_modern",
+      role: "TIER1_PRC_PREFECTURES_TAIWAN_COUNTIES_MONGOLIA_AIMAGS",
+      files: [
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/raw_sources/gb_CHN_ADM1.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/raw_sources/gb_TWN_ADM1.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/raw_sources/gb_TWN_ADM2.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/raw_sources/gb_MNG_ADM1.geojson",
+        "histmap/1.data_raw/population_regional/JADE/_shared/censuses/cache/leiii_census_city_2010-2020_v1.csv"
+      ],
+      years: [1931, 2026]
+    }
+  ]
+}

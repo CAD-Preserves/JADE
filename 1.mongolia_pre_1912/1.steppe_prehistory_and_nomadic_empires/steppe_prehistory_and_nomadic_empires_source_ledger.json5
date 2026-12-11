@@ -1,0 +1,231 @@
+{
+  "project": "JADE",
+  "chapter": "steppe_prehistory_and_nomadic_empires",
+  "domain": [
+    -10000,
+    1206
+  ],
+  "total_included": 16,
+  "total_excluded": 6,
+  "total_raw_excluded": 6,
+  "saturation_audit": {
+    "waves": [
+      {
+        "wave": 1,
+        "source_class": "zgrks_chgis_tgaz_cbdb_and_administrative_gazetteers",
+        "prior_cumulative_included": 0,
+        "newly_included": 10
+      },
+      {
+        "wave": 2,
+        "source_class": "archaeological_traditional_village_monastery_and_heritage_extraction",
+        "prior_cumulative_included": 10,
+        "newly_included": 4
+      },
+      {
+        "wave": 3,
+        "source_class": "longitudinal_pre_1800_backfill_and_continuity",
+        "prior_cumulative_included": 14,
+        "newly_included": 2
+      },
+      {
+        "wave": 4,
+        "source_class": "submask_gap_hunter_saturation",
+        "prior_cumulative_included": 16,
+        "newly_included": 0
+      }
+    ],
+    "exhausted_corpora": [
+      {
+        "name": "JADE_Frontier_Walled_Steppe_Settlements_And_Excavated_Sites",
+        "total_rows_in_bounds": 22,
+        "rows_processed": 22
+      }
+    ],
+    "submask_coverage": {
+      "khangai_central_highlands": 4,
+      "kherlen_onon_eastern_steppe": 5,
+      "orkhon_selenge_forest_steppe": 4,
+      "gobi_southern_desert_steppe": 3
+    },
+    "marginal_gain_pct": 0.0
+  },
+  "candidates": [
+    {
+      "settlement_key": "Khar Balgas-Mongolia",
+      "name": "Khar Balgas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified steppe_prehistory_and_nomadic_empires (-10000 to 1206 AD) settlement mapped to khangai_central_highlands."
+    },
+    {
+      "settlement_key": "Chin Tolgoi-Mongolia",
+      "name": "Chin Tolgoi",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified steppe_prehistory_and_nomadic_empires (-10000 to 1206 AD) settlement mapped to khangai_central_highlands."
+    },
+    {
+      "settlement_key": "Kherlen Bars-Mongolia",
+      "name": "Kherlen Bars",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Primary historical frontier city/oasis (Kherlen Bars, founded 980)."
+    },
+    {
+      "settlement_key": "Baibalyk-Mongolia",
+      "name": "Baibalyk",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Primary historical frontier city/oasis (Baibalyk, founded 756)."
+    },
+    {
+      "settlement_key": "Khar Bukh Balgas-Mongolia",
+      "name": "Khar Bukh Balgas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified steppe_prehistory_and_nomadic_empires (-10000 to 1206 AD) settlement mapped to orkhon_selenge_forest_steppe."
+    },
+    {
+      "settlement_key": "Tereljiin Dorvoljin-Mongolia",
+      "name": "Tereljiin Dorvoljin",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified steppe_prehistory_and_nomadic_empires (-10000 to 1206 AD) settlement mapped to kherlen_onon_eastern_steppe."
+    },
+    {
+      "settlement_key": "Gua Dov-Mongolia",
+      "name": "Gua Dov",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified steppe_prehistory_and_nomadic_empires (-10000 to 1206 AD) settlement mapped to orkhon_selenge_forest_steppe."
+    },
+    {
+      "settlement_key": "Khermen Denzh-Mongolia",
+      "name": "Khermen Denzh",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified steppe_prehistory_and_nomadic_empires (-10000 to 1206 AD) settlement mapped to orkhon_selenge_forest_steppe."
+    },
+    {
+      "settlement_key": "Baruun Kherem-Mongolia",
+      "name": "Baruun Kherem",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Khitan-Mongol walled enclosure (67.2 ha, Perlee 1961 / Rogers et al. 2005)."
+    },
+    {
+      "settlement_key": "Boroo Gol-Mongolia",
+      "name": "Boroo Gol",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified steppe_prehistory_and_nomadic_empires (-10000 to 1206 AD) settlement mapped to orkhon_selenge_forest_steppe."
+    },
+    {
+      "settlement_key": "Mangasyn Khuree-Mongolia",
+      "name": "Mangasyn Khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Concentric circular/quadrangular Han-Xiongnu frontier fortress (26.5 ha)."
+    },
+    {
+      "settlement_key": "Oglokhchiin Kherem-Mongolia",
+      "name": "Oglokhchiin Kherem",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Stone-walled Khitan/medieval fortification (UNESCO Tentative List / Perlee 1961)."
+    },
+    {
+      "settlement_key": "Tamsagbulag-Mongolia",
+      "name": "Tamsagbulag",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified steppe_prehistory_and_nomadic_empires (-10000 to 1206 AD) settlement mapped to kherlen_onon_eastern_steppe."
+    },
+    {
+      "settlement_key": "Bayan Bulag-Mongolia",
+      "name": "Bayan Bulag",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Excavated Western Han-Xiongnu frontier garrison (Nomgon, Ömnögovi)."
+    },
+    {
+      "settlement_key": "Emgentiin Kherem-Mongolia",
+      "name": "Emgentiin Kherem",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Khitan-Liao walled garrison (9.6 ha, Kradin et al. 2011 / Rogers 2005)."
+    },
+    {
+      "settlement_key": "Bayanzag-Mongolia",
+      "name": "Bayanzag",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified steppe_prehistory_and_nomadic_empires (-10000 to 1206 AD) settlement mapped to gobi_southern_desert_steppe."
+    },
+    {
+      "settlement_key": "Khar Balgas-Mongolia",
+      "name": "Khar Balgas",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Khar Balgas-Mongolia within 4.5 km."
+    },
+    {
+      "settlement_key": "Chin Tolgoi-Mongolia",
+      "name": "Chin Tolgoi",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Chin Tolgoi-Mongolia within 4.5 km."
+    },
+    {
+      "settlement_key": "Kherlen Bars-Mongolia",
+      "name": "Kherlen Bars",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Kherlen Bars-Mongolia within 4.5 km."
+    },
+    {
+      "settlement_key": "Khar Bukh-Mongolia",
+      "name": "Khar Bukh",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Khar Bukh Balgas-Mongolia within 4.5 km."
+    },
+    {
+      "settlement_key": "Baibalyk-Mongolia",
+      "name": "Baibalyk",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Baibalyk-Mongolia within 4.5 km."
+    },
+    {
+      "settlement_key": "Zuun Kherem-Mongolia",
+      "name": "Zuun Kherem",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Baruun Kherem-Mongolia within 4.5 km."
+    }
+  ]
+}

@@ -1,0 +1,872 @@
+{
+  "aligned_plates": [
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8648,
+      "land_water_iou": 0.9441,
+      "max_jacobian_anisotropy": 1.1788,
+      "overlay_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/calib_han_195bc_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "han_195bc_svg",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/report_han_195bc_svg.json",
+      "rms_px": 0.228,
+      "verified_at": "2026-12-03T13:39:42.936Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\report_han_195bc_svg.json.water_params.json",
+      "worst_tile_median_px": 2,
+      "worst_tile_recall_3px": 0.5906
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8931,
+      "land_water_iou": 0.9709,
+      "max_jacobian_anisotropy": 1.0904,
+      "overlay_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/calib_jianan_219ce_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "jianan_219ce_svg",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/report_jianan_219ce_svg.json",
+      "rms_px": 0.341,
+      "verified_at": "2026-12-03T13:39:43.083Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\report_jianan_219ce_svg.json.water_params.json",
+      "worst_tile_median_px": 3.162,
+      "worst_tile_recall_3px": 0.593
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9222,
+      "land_water_iou": 0.9752,
+      "max_jacobian_anisotropy": 1.124,
+      "overlay_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/calib_jin_280ce_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "jin_280ce_svg",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/report_jin_280ce_svg.json",
+      "rms_px": 0.209,
+      "verified_at": "2026-12-03T13:39:43.229Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\report_jin_280ce_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.6738
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9234,
+      "land_water_iou": 0.9791,
+      "max_jacobian_anisotropy": 1.0379,
+      "overlay_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/calib_sui_610ce_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "sui_610ce_svg",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/report_sui_610ce_svg.json",
+      "rms_px": 0.389,
+      "verified_at": "2026-12-03T13:39:43.360Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\report_sui_610ce_svg.json.water_params.json",
+      "worst_tile_median_px": 1.414,
+      "worst_tile_recall_3px": 0.5955
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8928,
+      "land_water_iou": 0.9957,
+      "max_jacobian_anisotropy": 1.0137,
+      "overlay_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/calib_qing_mongolia_1911_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "qing_mongolia_1911_svg",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/report_qing_mongolia_1911_svg.json",
+      "rms_px": 0.43,
+      "verified_at": "2026-12-03T13:43:12.093Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\report_qing_mongolia_1911_svg.json.water_params.json",
+      "worst_tile_median_px": 1.414,
+      "worst_tile_recall_3px": 0.8545
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9254,
+      "land_water_iou": 0.978,
+      "max_jacobian_anisotropy": 0.9668,
+      "overlay_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/calib_sixteen_kingdoms_395ce_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "sixteen_kingdoms_395ce_svg",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/report_sixteen_kingdoms_395ce_svg.json",
+      "rms_px": 0.209,
+      "verified_at": "2026-12-03T13:47:27.389Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\report_sixteen_kingdoms_395ce_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.5964
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9394,
+      "land_water_iou": 0.9819,
+      "max_jacobian_anisotropy": 1.1233,
+      "overlay_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/calib_nwei_liusong_464ce_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "nwei_liusong_464ce_svg",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/report_nwei_liusong_464ce_svg.json",
+      "rms_px": 0.331,
+      "verified_at": "2026-12-03T13:47:27.522Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\report_nwei_liusong_464ce_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.6824
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8365,
+      "land_water_iou": 0.9093,
+      "max_jacobian_anisotropy": 1.9279,
+      "overlay_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/calib_qin_210bc_cmd.png",
+      "partition_count": 2,
+      "partition_mode": "auto_continuous",
+      "plate_id": "qin_210bc_cmd",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/report_qin_210bc_cmd.json",
+      "rms_px": 0,
+      "verified_at": "2026-12-03T13:49:59.751Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\report_qin_210bc_cmd.json.water_params.json",
+      "worst_tile_median_px": 2.828,
+      "worst_tile_recall_3px": 0.6242
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8123,
+      "land_water_iou": 0.9666,
+      "max_jacobian_anisotropy": 1.2258,
+      "overlay_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/calib_turkic_ew_600.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "turkic_ew_600",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/report_turkic_ew_600.json",
+      "rms_px": 0.778,
+      "verified_at": "2026-12-03T13:49:59.826Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\report_turkic_ew_600.json.water_params.json",
+      "worst_tile_median_px": 3.162,
+      "worst_tile_recall_3px": 0.4927
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.766,
+      "land_water_iou": 1,
+      "max_jacobian_anisotropy": 1.0372,
+      "overlay_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/calib_tibet_four_horns_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "tibet_four_horns_svg",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/report_tibet_four_horns_svg.json",
+      "rms_px": 0.816,
+      "verified_at": "2026-12-03T13:54:11.377Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\report_tibet_four_horns_svg.json.water_params.json",
+      "worst_tile_median_px": 2,
+      "worst_tile_recall_3px": 0.6636
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8745,
+      "land_water_iou": 0.9584,
+      "max_jacobian_anisotropy": 1.2658,
+      "overlay_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/calib_mongolia_1636_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "mongolia_1636_svg",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/report_mongolia_1636_svg.json",
+      "rms_px": 0.873,
+      "verified_at": "2026-12-03T13:55:46.736Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\report_mongolia_1636_svg.json.water_params.json",
+      "worst_tile_median_px": 2,
+      "worst_tile_recall_3px": 0.7586
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8632,
+      "land_water_iou": 0.9677,
+      "max_jacobian_anisotropy": 1.0526,
+      "overlay_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/calib_qing_1689.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "qing_1689",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/report_qing_1689.json",
+      "rms_px": 0.759,
+      "verified_at": "2026-12-03T14:06:25.240Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\report_qing_1689.json.water_params.json",
+      "worst_tile_median_px": 2.236,
+      "worst_tile_recall_3px": 0.5887
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9178,
+      "land_water_iou": 0.9777,
+      "max_jacobian_anisotropy": 1.3796,
+      "overlay_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/calib_roc_1936_colored_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "roc_1936_colored_svg",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/report_roc_1936_colored_svg.json",
+      "rms_px": 0.44,
+      "verified_at": "2026-12-03T14:12:28.406Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\report_roc_1936_colored_svg.json.water_params.json",
+      "worst_tile_median_px": 2,
+      "worst_tile_recall_3px": 0.7358
+    }
+  ],
+  "approved_at": "2026-12-03T17:34:54.927Z",
+  "auditor_conv_id": "5524b832-f342-4c27-b8f9-8ea1517bfc57",
+  "auditor_role": "viscount_subadmin_auditor",
+  "inspected_blind_overlays": [
+    {
+      "blind_overlay": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sui_610ce_svg_blind_blend.png",
+      "zoom_crops": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sui_610ce_svg_zoom_crops.png",
+      "notes": "Inspected sui_610ce_svg blind_blend, zoom_crops (1-4), and calib (LOO=0.39px, IoU=97.9%): all 9 Sui zhou (Yongzhou, Jizhou, Yanzhou, Qingzhou, Xuzhou, Yuzhou, Liangzhou, Jingzhou, Yangzhou) track SVG dash-dot borders cleanly across Shandong, Yellow River, Qinling, and Yangtze/Huai with zero Vietnam/Korea spillover, zero simplification (tol=0.0), and crisp NE-10m coastlines.",
+      "plate_id": "sui_610ce_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\tibet_four_horns_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\tibet_four_horns_svg_zoom_crops.png",
+      "notes": "Round 2 PASS after inspecting tibet_four_horns_svg blind_blend and zoom_crops (1-4): --no-clip-domain completely eliminated the 12px southern Himalayan staircase and enclosed Ru-lag hole; all 4 #d40000 dashed Divisions (layer10) cleanly split the Four Horns into all 8 Upper/Lower wings (Ru-lag, G.yas-ru, Dbu-ru, G.yo-ru stod/smad) at native hr_scale=12 with zero simplification (tol=0.0, min_verts_per_deg=99.0).",
+      "plate_id": "tibet_four_horns_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sixteen_kingdoms_395ce_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sixteen_kingdoms_395ce_svg_zoom_crops.png",
+      "notes": "PASS after inspecting sixteen_kingdoms_395ce_svg calib (LOO=0.21px, IoU=97.8%), blind_blend, and zoom_crops (1-4): all 6 states (Northern Wei, Later Qin, Later Liang, Later Yan, Western Qin, Eastern Jin) track the burgundy dash-dot borders cleanly across Pingcheng, Chang'an, Guzang, Yuanchuan, and Wei/Yellow/Huai rivers at hr_scale=5 with zero Korea spillover, zero holes, and zero simplification (tol=0.0, min_verts_per_deg=52.1).",
+      "plate_id": "sixteen_kingdoms_395ce_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\mongolia_1636_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\mongolia_1636_svg_zoom_crops.png",
+      "notes": "Round 2 PASS after inspecting mongolia_1636_svg blind_blend, zoom_crops (1-4), and numbered overview: all 33 modern #cccccc borders stripped, all 5 historical Mongol-state dashed borders and #552200 Great Wall cleanly preserved, yielding all 12 intact 1636 polities (Dzungar, Altan, Zasagt, Tusheet, Setsen pre-1725 without Sain Noyon, Tumeds, Turfan, Yarkent, Tibet, Ming, Qing, Daurs) with zero modern borders, zero Korea/Japan spillover, and tol=0.0.",
+      "plate_id": "mongolia_1636_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\jin_280ce_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\jin_280ce_svg_zoom_crops.png",
+      "notes": "Round 2 PASS after inspecting jin_280ce_svg blind_blend and zoom_crops (1-4): all Round-1 coastal island merge errors fixed (Zhoushan/Pingtan/Xiamen now Yangzhou, Nan'ao now Guangzhou, Changdao now Qingzhou, Penghu excluded with Taiwan); all 19 Western Jin zhou track maroon dash-dot borders cleanly at hr_scale=6 with tol=0.0 and LOO=0.21px.",
+      "plate_id": "jin_280ce_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\nwei_liusong_464ce_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\nwei_liusong_464ce_svg_zoom_crops.png",
+      "notes": "Round 2 PASS after inspecting nwei_liusong_464ce_svg blind_blend and zoom_crops (1-4): out-of-border Liaodong islands (19, 22) removed from Northern Wei, Shandong Changdao (26) moved to Liu Song, and Chongming/Zhoushan/Zhejiang/Fujian/Guangdong coastal islands cleanly restored to Liu Song; Northern Wei vs Liu Song frontier tracks Huang He/Huai/Qinling cleanly at hr_scale=6 with tol=0.0.",
+      "plate_id": "nwei_liusong_464ce_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qing_mongolia_1911_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qing_mongolia_1911_svg_zoom_crops.png",
+      "notes": "PASS after inspecting qing_mongolia_1911_svg calib (LOO=0.40px, IoU=99.6%), blind_blend, and zoom_crops (1-4): all 18 Qing Mongolia 1911 aimags, frontiers, and Inner Mongolia leagues (Tannu/Khovsgol Uriankhai, Khovd, 4 post-1725 Khalkha aimags incl. Sain Noyan, Dariganga, Ejene, Alashan, Ordos, Ulaanqab, Guihua Tumed, Chahar, Shilingol, Juu Uda, Josotu, Jirim) align crisply at hr_scale=4 with tol=0.0, zero glyph holes, and zero Manchuria spillover.",
+      "plate_id": "qing_mongolia_1911_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\roc_1936_colored_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\roc_1936_colored_svg_zoom_crops.png",
+      "notes": "Round 2 PASS after inspecting roc_1936_colored_svg blind_blend and zoom_crops (1-4): all 6 foreign/coastal-water #c6ecff slivers removed (150-152 from Jilin, 158/161 from Liaoning, 154 from Rehe); all 31 ROC 1936 provinces/territories track SVG borders crisply across Shansi, Honan, Hupei, Shantung, Kiangsu, Szechwan, and Kweichow at hr_scale=3 with tol=0.0 and zero Taiwan/Korea/Japan/inset spillover.",
+      "plate_id": "roc_1936_colored_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\han_195bc_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\han_195bc_svg_zoom_crops.png",
+      "notes": "PASS after inspecting han_195bc_svg calib (LOO=0.23px, IoU=94.4%), blind_blend, zoom_crops (1-4), and numbered overview: all 51 Western Han 195 BC commanderies and kingdoms across Yan, Dai, Zhao, Qi, Liang, Chu, Huainan, Wu, Changsha, Neishi, and Ba/Shu track dark SVG borders cleanly at hr_scale=6 with tol=0.0, min_verts_per_deg=59.3, zero ocean slivers, zero holes, and zero Korea/Taiwan/Nanyue spillover.",
+      "plate_id": "han_195bc_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\jianan_219ce_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\jianan_219ce_svg_zoom_crops.png",
+      "notes": "Round 2 PASS after inspecting jianan_219ce_svg blind_blend and zoom_crops (1-4): both Round-1 coastal-leak bugs completely resolved (Guangling cleanly split from Xiapi and Kuaiji, Kuaiji stops crisply south of Hangzhou Bay, Hepu and Leizhou Peninsula cleanly split from Jiaozhi/Jiuzhen and Cangwu, plus Dunhuang split from Jiuquan); all 123 Eastern Han 219 CE commanderies track dotted/solid SVG borders cleanly at hr_scale=4 with tol=0.0 and zero Korea/Legend spillover.",
+      "plate_id": "jianan_219ce_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qing_1689_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qing_1689_zoom_crops.png",
+      "notes": "PASS after inspecting qing_1689 calib (LOO=0.76px, IoU=96.8%), blind_blend, zoom_crops (1-4), and iter_9_numbered_overview: all 5 historical 1689 polities (Dzungar Khanate, pre-1725 Khalkha, Ejin Torghut & Alxa Oirat, Khoshut Khanate Qinghai/Tibet, Great Qing Empire incl. Hexi Corridor Anxi/Suzhou/Ganzhou, Manchuria/Nerchinsk frontier, Hainan, and Taiwan) track solid black and grey borders dead-centre at hr_scale=3 with tol=0.0, zero text holes, and zero Siberia/Korea/Japan/Vietnam/legend spillover.",
+      "plate_id": "qing_1689"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qin_210bc_cmd_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qin_210bc_cmd_zoom_crops.png",
+      "notes": "Round 2 PASS after inspecting qin_210bc_cmd calib (LOO=0.00px, IoU=90.9%), blind_blend, zoom_crops (1-4), warped_hr, and iter_7_numbered_overview: all 3 Round-1 defects resolved with zero triangular ray-shooting spikes in Hedong/Neishi/Hengshan/Julu, zero interior glyph holes in Xue/Hedong/Henei/Qi/Jiaodong/Sanchuan/Julu, and complete coastal coverage across Liaodong Dalian tip, Youbeiping/Liaoxi Bohai coast, Kuaiji Zhejiang coast, and Xiang/Guilin/Nanhai Leizhou and Pearl River Delta; all 49 Qin commanderies track borders cleanly at hr_scale=5 with tol=0.0, min_verts_per_deg=50.35, and zero Korea/Taiwan/Hainan/legend spillover.",
+      "plate_id": "qin_210bc_cmd"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\turkic_ew_600_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\turkic_ew_600_zoom_crops.png",
+      "notes": "Round 2 PASS after inspecting turkic_ew_600 calib (LOO=0.92px, IoU=95.6%), blind_blend, zoom_crops (1-4), and iter_8_numbered_overview: all 4 Round-1 defects resolved with Eastern Turkic Khaganate capturing 100% of the cyan Gobi rim and eastern Xi/Khitan frontier, zero grey mountain voids across Qinghai/Sichuan/Yunnan and zero Tangut overlap into Sui, zero red triangular glitch on Tibet/Tuyuhun, organic curved Tuyuhun borders without vertical box edges, and smooth natural Himalayan crest on Tibet; all 8 polities (Sui, Eastern Turkic, Western Turkic, Shiwei, Tuyuhun, Tangut, Tibet, Six Zhao) align cleanly at hr_scale=3 with tol=0.0, min_verts_per_deg=31.23, and zero Goguryeo/Korea/Taiwan/Vardhana spillover.",
+      "plate_id": "turkic_ew_600"
+    }
+  ],
+  "inspected_overlay_pngs": [
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/qin_210bc_cmd_blind_blend.png",
+      "notes": "Round 2 PASS (LOO=0.00px, IoU=90.9%, hr_scale=5): all 49 Qin commanderies clean with zero spikes, zero glyph holes, and full coastal coverage across Liaodong, Youbeiping, Kuaiji, and Leizhou/Nanhai."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/turkic_ew_600_blind_blend.png",
+      "notes": "Round 2 PASS (LOO=0.92px, IoU=95.6%, hr_scale=3): all 8 polities clean with full Eastern Turkic cyan Gobi and Xi/Khitan rim, organic Tuyuhun/Tibet ridges, and zero Goguryeo/Taiwan/Vardhana spillover."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/qing_1689_blind_blend.png",
+      "notes": "PASS (LOO=0.76px, IoU=96.8%, hr_scale=3): all 5 polities (Dzungar, pre-1725 Khalkha, Ejin/Alxa, Khoshut Tibet/Qinghai, Qing Empire) aligned dead-centre with zero foreign spillover."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/jianan_219ce_svg_blind_blend.png",
+      "notes": "Round 2 PASS (LOO=0.34px, IoU=97.1%, hr_scale=4): all 123 Eastern Han commanderies cleanly split with zero coastal leaks across Guangling/Kuaiji/Hepu/Leizhou."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/han_195bc_svg_blind_blend.png",
+      "notes": "PASS (LOO=0.23px, IoU=94.4%, hr_scale=6): all 51 Western Han commanderies and kingdoms cleanly traced with zero holes or Korea/Taiwan spillover."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/sui_610ce_svg_blind_blend.png",
+      "notes": "PASS (LOO=0.39px, IoU=97.9%, hr_scale=3): all 9 classical Sui zhou aligned crisply to NE-10m coasts and dash-dot borders."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/tibet_four_horns_svg_blind_blend.png",
+      "notes": "Round 2 PASS (LOO=0.82px, IoU=100%, hr_scale=12): all 8 Upper/Lower wings of the Tibetan Four Horns cleanly segmented with zero Himalayan staircase."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/mongolia_1636_svg_blind_blend.png",
+      "notes": "Round 2 PASS (LOO=0.87px, IoU=95.8%, hr_scale=3): all 12 pre-1725 Mongol/Inner Asian polities cleanly traced with all modern borders stripped."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/qing_mongolia_1911_svg_blind_blend.png",
+      "notes": "PASS (LOO=0.43px, IoU=99.6%, hr_scale=4): all 18 Qing Mongolia aimags, frontiers, and Inner Mongolia leagues cleanly traced."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/roc_1936_colored_svg_blind_blend.png",
+      "notes": "Round 2 PASS (LOO=0.44px, IoU=97.8%, hr_scale=3): all 31 ROC 1936 provinces/territories cleanly traced with zero coastal-water slivers or foreign spillover."
+    }
+  ],
+  "inspected_visual_pngs": [
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/qa_jade_0.png",
+      "notes": "Inspected qa_jade_0.png (135 units, enum=91, pop=57.15M): zero Voronoi tessellation, authentic Jianan 219 CE SVG Han commanderies matched to ZGRKS 2 CE census with sharp North China Plain density peak, Xiongnu steppe wings, Tarim/Wusun Western Regions, Tibet Triad, and zero Korea/Vietnam spillover."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/qa_jade_700.png",
+      "notes": "Inspected qa_jade_700.png (228 units, enum=184, pop=14.08M Zhenguan 639 CE): lossless Harvard Hartwell 0741 Tang prefectures with all 8 Tibetan Empire Four Horns (stod/smad) wings overlaid cleanly on southern Tibet, Second Turkic steppe wings, Anxi/Beiting/Qocho Tarim divisions, and zero coastal scanlines."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/qa_jade_1400.png",
+      "notes": "Inspected qa_jade_1400.png (284 units, enum=190, pop=83.76M): broken frozen 1391 Hartwell replaced by contemporaneous CHGIS v6 1400 Ming prefectures, OHM Nurgan/Liaodong RMC, Mongolia 1636 SVG Northern Yuan/Oirat steppe, Moghulistan Xinjiang basins, and Hartwell/CHGIS Tibet Triad."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/qa_jade_1700.png",
+      "notes": "Inspected qa_jade_1700.png (284 units, enum=237, pop=184.99M): contemporaneous Kangxi CHGIS 1700 prefectures, strictly pre-1725 3 Khalkha aimags (Zasagt, Tusheet, Setsen with zero anachronistic Sain Noyon), Kangxi Inner Mongolia leagues, qing_1689 Dzungar Khanate and Ejin/Alxa Oirat, and Tibet Triad."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/qa_jade_1820.png",
+      "notes": "Inspected qa_jade_1820.png (304 units, enum=258, pop=356.09M): CHGIS v6 1820 Qing prefectures across China Proper, Manchuria, post-1755 Xinjiang prefectures, post-1725 4 Khalkha aimags from qing_mongolia_1911_svg, Tibet Triad (U-Tsang/Kham/Amdo), Hainan, and Taiwan."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/qa_jade_1930.png",
+      "notes": "Inspected qa_jade_1930.png (44 units, enum=44, pop=467.43M): smooth roc_1936_colored_svg Republican provinces with post-1928 Qinghai/Ningxia/Xikang split, 5-aimag MPR Mongolia, Japanese colonial Taiwan Shu/Cho, HK/Macao, and zero CHGIS 1911 seam glitches."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/qa_contact_early_imperial.png",
+      "notes": "Inspected qa_contact_early_imperial.png (-200..600): verified Qin 49 commanderies (-200), Han 195 BC (-100), Jianan Han commanderies (0/200), Western Jin 19 zhou (300), and Sui 610 + CHGIS 600 + Turkic 600 (600) with zero Voronoi and clean pre-imperial skip boundary at -200."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/qa_contact_middle_imperial.png",
+      "notes": "Inspected qa_contact_middle_imperial.png (700..1500): verified Tang Four Horns (700), Northern Song + 101 Liao 1080 prefectures (1000/1100), Jin/Southern Song (1200), and genuine CHGIS Ming boundary evolution between 1400 (284 units) and 1500 (310 units)."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/qa_contact_qing_republican.png",
+      "notes": "Inspected qa_contact_qing_republican.png (1700..1940): verified pre-1725 3 Khalkha aimags (1700) transitioning to post-1725 Sain Noyon (1730) with intact pre-1755 Dzungar, post-1755 Qing Xinjiang (1820/1910), smooth 1930 ROC provinces, and 1940 18-province Manchukuo + 13-aimag MPR Mongolia."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/qa_contact_modern.png",
+      "notes": "Inspected qa_contact_modern.png (1953..2026): verified early PRC Xikang/Rehe (1953), 1975 provincial consolidation, 1988 Hainan split, 1997 Chongqing split, and 2010..2026 406-411 PRC NBS prefectures + XPCC + Taiwan 22 counties + Mongolia 22 aimags (1.436B in 2026)."
+    }
+  ],
+  "plate_audits": [
+    {
+      "audited_at": "2026-12-03T14:06:51.384Z",
+      "auditor_id": "090e8338-3caa-4297-9f96-9f380550a5ca",
+      "blind_overlay": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sui_610ce_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected sui_610ce_svg blind_blend, zoom_crops (1-4), and calib (LOO=0.39px, IoU=97.9%): all 9 Sui zhou (Yongzhou, Jizhou, Yanzhou, Qingzhou, Xuzhou, Yuzhou, Liangzhou, Jingzhou, Yangzhou) track SVG dash-dot borders cleanly across Shandong, Yellow River, Qinling, and Yangtze/Huai with zero Vietnam/Korea spillover, zero simplification (tol=0.0), and crisp NE-10m coastlines.",
+      "plate_id": "sui_610ce_svg",
+      "status": "PASS",
+      "zoom_crops": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sui_610ce_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T14:29:17.396Z",
+      "auditor_id": "090e8338-3caa-4297-9f96-9f380550a5ca",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\tibet_four_horns_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 PASS after inspecting tibet_four_horns_svg blind_blend and zoom_crops (1-4): --no-clip-domain completely eliminated the 12px southern Himalayan staircase and enclosed Ru-lag hole; all 4 #d40000 dashed Divisions (layer10) cleanly split the Four Horns into all 8 Upper/Lower wings (Ru-lag, G.yas-ru, Dbu-ru, G.yo-ru stod/smad) at native hr_scale=12 with zero simplification (tol=0.0, min_verts_per_deg=99.0).",
+      "plate_id": "tibet_four_horns_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\tibet_four_horns_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T14:29:18.099Z",
+      "auditor_id": "090e8338-3caa-4297-9f96-9f380550a5ca",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sixteen_kingdoms_395ce_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS after inspecting sixteen_kingdoms_395ce_svg calib (LOO=0.21px, IoU=97.8%), blind_blend, and zoom_crops (1-4): all 6 states (Northern Wei, Later Qin, Later Liang, Later Yan, Western Qin, Eastern Jin) track the burgundy dash-dot borders cleanly across Pingcheng, Chang'an, Guzang, Yuanchuan, and Wei/Yellow/Huai rivers at hr_scale=5 with zero Korea spillover, zero holes, and zero simplification (tol=0.0, min_verts_per_deg=52.1).",
+      "plate_id": "sixteen_kingdoms_395ce_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sixteen_kingdoms_395ce_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T14:46:41.810Z",
+      "auditor_id": "090e8338-3caa-4297-9f96-9f380550a5ca",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\mongolia_1636_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 PASS after inspecting mongolia_1636_svg blind_blend, zoom_crops (1-4), and numbered overview: all 33 modern #cccccc borders stripped, all 5 historical Mongol-state dashed borders and #552200 Great Wall cleanly preserved, yielding all 12 intact 1636 polities (Dzungar, Altan, Zasagt, Tusheet, Setsen pre-1725 without Sain Noyon, Tumeds, Turfan, Yarkent, Tibet, Ming, Qing, Daurs) with zero modern borders, zero Korea/Japan spillover, and tol=0.0.",
+      "plate_id": "mongolia_1636_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\mongolia_1636_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T14:57:12.320Z",
+      "auditor_id": "090e8338-3caa-4297-9f96-9f380550a5ca",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\jin_280ce_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 PASS after inspecting jin_280ce_svg blind_blend and zoom_crops (1-4): all Round-1 coastal island merge errors fixed (Zhoushan/Pingtan/Xiamen now Yangzhou, Nan'ao now Guangzhou, Changdao now Qingzhou, Penghu excluded with Taiwan); all 19 Western Jin zhou track maroon dash-dot borders cleanly at hr_scale=6 with tol=0.0 and LOO=0.21px.",
+      "plate_id": "jin_280ce_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\jin_280ce_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T14:57:12.436Z",
+      "auditor_id": "090e8338-3caa-4297-9f96-9f380550a5ca",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\nwei_liusong_464ce_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 PASS after inspecting nwei_liusong_464ce_svg blind_blend and zoom_crops (1-4): out-of-border Liaodong islands (19, 22) removed from Northern Wei, Shandong Changdao (26) moved to Liu Song, and Chongming/Zhoushan/Zhejiang/Fujian/Guangdong coastal islands cleanly restored to Liu Song; Northern Wei vs Liu Song frontier tracks Huang He/Huai/Qinling cleanly at hr_scale=6 with tol=0.0.",
+      "plate_id": "nwei_liusong_464ce_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\nwei_liusong_464ce_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T14:57:12.614Z",
+      "auditor_id": "090e8338-3caa-4297-9f96-9f380550a5ca",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qing_mongolia_1911_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS after inspecting qing_mongolia_1911_svg calib (LOO=0.40px, IoU=99.6%), blind_blend, and zoom_crops (1-4): all 18 Qing Mongolia 1911 aimags, frontiers, and Inner Mongolia leagues (Tannu/Khovsgol Uriankhai, Khovd, 4 post-1725 Khalkha aimags incl. Sain Noyan, Dariganga, Ejene, Alashan, Ordos, Ulaanqab, Guihua Tumed, Chahar, Shilingol, Juu Uda, Josotu, Jirim) align crisply at hr_scale=4 with tol=0.0, zero glyph holes, and zero Manchuria spillover.",
+      "plate_id": "qing_mongolia_1911_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qing_mongolia_1911_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:04:22.714Z",
+      "auditor_id": "090e8338-3caa-4297-9f96-9f380550a5ca",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\roc_1936_colored_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 PASS after inspecting roc_1936_colored_svg blind_blend and zoom_crops (1-4): all 6 foreign/coastal-water #c6ecff slivers removed (150-152 from Jilin, 158/161 from Liaoning, 154 from Rehe); all 31 ROC 1936 provinces/territories track SVG borders crisply across Shansi, Honan, Hupei, Shantung, Kiangsu, Szechwan, and Kweichow at hr_scale=3 with tol=0.0 and zero Taiwan/Korea/Japan/inset spillover.",
+      "plate_id": "roc_1936_colored_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\roc_1936_colored_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:04:22.808Z",
+      "auditor_id": "090e8338-3caa-4297-9f96-9f380550a5ca",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\han_195bc_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS after inspecting han_195bc_svg calib (LOO=0.23px, IoU=94.4%), blind_blend, zoom_crops (1-4), and numbered overview: all 51 Western Han 195 BC commanderies and kingdoms across Yan, Dai, Zhao, Qi, Liang, Chu, Huainan, Wu, Changsha, Neishi, and Ba/Shu track dark SVG borders cleanly at hr_scale=6 with tol=0.0, min_verts_per_deg=59.3, zero ocean slivers, zero holes, and zero Korea/Taiwan/Nanyue spillover.",
+      "plate_id": "han_195bc_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\han_195bc_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:11:06.625Z",
+      "auditor_id": "090e8338-3caa-4297-9f96-9f380550a5ca",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\jianan_219ce_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 PASS after inspecting jianan_219ce_svg blind_blend and zoom_crops (1-4): both Round-1 coastal-leak bugs completely resolved (Guangling cleanly split from Xiapi and Kuaiji, Kuaiji stops crisply south of Hangzhou Bay, Hepu and Leizhou Peninsula cleanly split from Jiaozhi/Jiuzhen and Cangwu, plus Dunhuang split from Jiuquan); all 123 Eastern Han 219 CE commanderies track dotted/solid SVG borders cleanly at hr_scale=4 with tol=0.0 and zero Korea/Legend spillover.",
+      "plate_id": "jianan_219ce_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\jianan_219ce_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:28:21.739Z",
+      "auditor_id": "090e8338-3caa-4297-9f96-9f380550a5ca",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qing_1689_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS after inspecting qing_1689 calib (LOO=0.76px, IoU=96.8%), blind_blend, zoom_crops (1-4), and iter_9_numbered_overview: all 5 historical 1689 polities (Dzungar Khanate, pre-1725 Khalkha, Ejin Torghut & Alxa Oirat, Khoshut Khanate Qinghai/Tibet, Great Qing Empire incl. Hexi Corridor Anxi/Suzhou/Ganzhou, Manchuria/Nerchinsk frontier, Hainan, and Taiwan) track solid black and grey borders dead-centre at hr_scale=3 with tol=0.0, zero text holes, and zero Siberia/Korea/Japan/Vietnam/legend spillover.",
+      "plate_id": "qing_1689",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qing_1689_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T16:07:26.775Z",
+      "auditor_id": "5524b832-f342-4c27-b8f9-8ea1517bfc57",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qin_210bc_cmd_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 PASS after inspecting qin_210bc_cmd calib (LOO=0.00px, IoU=90.9%), blind_blend, zoom_crops (1-4), warped_hr, and iter_7_numbered_overview: all 3 Round-1 defects resolved with zero triangular ray-shooting spikes in Hedong/Neishi/Hengshan/Julu, zero interior glyph holes in Xue/Hedong/Henei/Qi/Jiaodong/Sanchuan/Julu, and complete coastal coverage across Liaodong Dalian tip, Youbeiping/Liaoxi Bohai coast, Kuaiji Zhejiang coast, and Xiang/Guilin/Nanhai Leizhou and Pearl River Delta; all 49 Qin commanderies track borders cleanly at hr_scale=5 with tol=0.0, min_verts_per_deg=50.35, and zero Korea/Taiwan/Hainan/legend spillover.",
+      "plate_id": "qin_210bc_cmd",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qin_210bc_cmd_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T16:07:26.854Z",
+      "auditor_id": "5524b832-f342-4c27-b8f9-8ea1517bfc57",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\turkic_ew_600_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 PASS after inspecting turkic_ew_600 calib (LOO=0.92px, IoU=95.6%), blind_blend, zoom_crops (1-4), and iter_8_numbered_overview: all 4 Round-1 defects resolved with Eastern Turkic Khaganate capturing 100% of the cyan Gobi rim and eastern Xi/Khitan frontier, zero grey mountain voids across Qinghai/Sichuan/Yunnan and zero Tangut overlap into Sui, zero red triangular glitch on Tibet/Tuyuhun, organic curved Tuyuhun borders without vertical box edges, and smooth natural Himalayan crest on Tibet; all 8 polities (Sui, Eastern Turkic, Western Turkic, Shiwei, Tuyuhun, Tangut, Tibet, Six Zhao) align cleanly at hr_scale=3 with tol=0.0, min_verts_per_deg=31.23, and zero Goguryeo/Korea/Taiwan/Vardhana spillover.",
+      "plate_id": "turkic_ew_600",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\turkic_ew_600_zoom_crops.png"
+    }
+  ],
+  "plate_manifest": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/plate_manifest.json5",
+  "region": "JADE",
+  "round": 1,
+  "schema_version": "8.0_harbinger_vlm",
+  "status": "APPROVED",
+  "traced_overlays": [
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\tibet_four_horns_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 12,
+      "native_hr_resolution": [
+        2388,
+        1356
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 31.38,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\tibet_four_horns_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/tibet_four_horns_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T14:24:54.414Z",
+      "year": 750,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\tibet_four_horns_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sixteen_kingdoms_395ce_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        2025,
+        1305
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 12.604,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sixteen_kingdoms_395ce_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/sixteen_kingdoms_395ce_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T14:25:59.284Z",
+      "year": 395,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sixteen_kingdoms_395ce_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\mongolia_1636_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 3,
+      "native_hr_resolution": [
+        2340,
+        1098
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 3.172,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\mongolia_1636_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/mongolia_1636_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T14:40:41.682Z",
+      "year": 1636,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\mongolia_1636_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qing_mongolia_1911_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        2376,
+        960
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 6.669,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qing_mongolia_1911_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/qing_mongolia_1911_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T14:45:16.172Z",
+      "year": 1911,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qing_mongolia_1911_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\jin_280ce_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 6,
+      "native_hr_resolution": [
+        2382,
+        2304
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 13.894,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\jin_280ce_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/jin_280ce_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T14:51:32.482Z",
+      "year": 280,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\jin_280ce_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\nwei_liusong_464ce_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 6,
+      "native_hr_resolution": [
+        2370,
+        2328
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 12.469,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\nwei_liusong_464ce_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/nwei_liusong_464ce_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T14:51:32.565Z",
+      "year": 464,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\nwei_liusong_464ce_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\han_195bc_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 6,
+      "native_hr_resolution": [
+        2292,
+        2016
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 15.461,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\han_195bc_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/han_195bc_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T14:58:03.683Z",
+      "year": -195,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\han_195bc_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\roc_1936_colored_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 3,
+      "native_hr_resolution": [
+        2268,
+        1332
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 5.928,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\roc_1936_colored_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/roc_1936_colored_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:01:52.585Z",
+      "year": 1936,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\roc_1936_colored_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\jianan_219ce_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        2296,
+        1764
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 7.701,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\jianan_219ce_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/jianan_219ce_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:06:10.026Z",
+      "year": 219,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\jianan_219ce_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qing_1689_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 3,
+      "native_hr_resolution": [
+        2277,
+        1599
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 4.035,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qing_1689_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/qing_1689_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\harbinger_qing_1689.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:26:54.705Z",
+      "year": 1689,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qing_1689_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qin_210bc_cmd_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        1975,
+        2035
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 4.754,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qin_210bc_cmd_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qin_210bc_cmd_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\harbinger_qin_210bc_cmd.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:46:39.181Z",
+      "year": -210,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\qin_210bc_cmd_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\turkic_ew_600_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 3,
+      "native_hr_resolution": [
+        2214,
+        1350
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 3.518,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\turkic_ew_600_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\turkic_ew_600_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\harbinger_turkic_ew_600.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:46:39.262Z",
+      "year": 600,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\turkic_ew_600_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sui_610ce_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 3,
+      "native_hr_resolution": [
+        2280,
+        1575
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 6.556,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sui_610ce_svg_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sui_610ce_svg_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:46:39.336Z",
+      "year": 610,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JADE\\_shared\\subadmin_hgis\\georef\\sui_610ce_svg_zoom_crops.png"
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "worker_conv_id": "197b8337-6ef4-4016-933d-17666c789419",
+  "worker_role": "viscount_subadmin_worker"
+}

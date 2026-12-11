@@ -1,0 +1,393 @@
+{
+  "Khar Balgas-Mongolia": {
+    "name": "Khar Balgas",
+    "other_names": [
+      "Ordu-Baliq",
+      "Хар балгас",
+      "Karabalgasun"
+    ],
+    "coords": [
+      47.434,
+      102.662
+    ],
+    "country": "Mongolia",
+    "key": "Khar Balgas-Mongolia",
+    "region_id": "khangai_central_highlands",
+    "region": "khangai_central_highlands",
+    "population": {
+      "750": 42000,
+      "820": 48000,
+      "840": 25000,
+      "960": 6000,
+      "980": 8000,
+      "1080": 6500
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 744
+  },
+  "Chin Tolgoi-Mongolia": {
+    "name": "Chin Tolgoi",
+    "other_names": [
+      "Чин толгойн балгас"
+    ],
+    "coords": [
+      47.763,
+      102.498
+    ],
+    "country": "Mongolia",
+    "key": "Chin Tolgoi-Mongolia",
+    "region_id": "khangai_central_highlands",
+    "region": "khangai_central_highlands",
+    "population": {
+      "980": 11000,
+      "1000": 11000,
+      "1080": 14000,
+      "1100": 14000,
+      "1102": 14000,
+      "1125": 8000
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 950
+  },
+  "Kherlen Bars-Mongolia": {
+    "name": "Kherlen Bars",
+    "other_names": [
+      "Bars Khot",
+      "Хэрлэн Барс"
+    ],
+    "coords": [
+      48.053,
+      113.347
+    ],
+    "country": "Mongolia",
+    "key": "Kherlen Bars-Mongolia",
+    "region_id": "kherlen_onon_eastern_steppe",
+    "region": "kherlen_onon_eastern_steppe",
+    "population": {
+      "980": 9500,
+      "1000": 9500,
+      "1080": 12000,
+      "1100": 11000,
+      "1102": 12000,
+      "1125": 6000
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 980
+  },
+  "Baibalyk-Mongolia": {
+    "name": "Baibalyk",
+    "other_names": [
+      "Biibulag",
+      "Байбалык"
+    ],
+    "coords": [
+      49.02,
+      102.67
+    ],
+    "country": "Mongolia",
+    "key": "Baibalyk-Mongolia",
+    "region_id": "khangai_central_highlands",
+    "region": "khangai_central_highlands",
+    "population": {
+      "756": 7500,
+      "760": 7500,
+      "820": 9000,
+      "840": 4500,
+      "980": 4000
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 756
+  },
+  "Khar Bukh Balgas-Mongolia": {
+    "name": "Khar Bukh Balgas",
+    "other_names": [
+      "Хар бухын балгас",
+      "Khar Bukh",
+      "Khar Bukhyn Balgas"
+    ],
+    "coords": [
+      47.967,
+      104.371
+    ],
+    "country": "Mongolia",
+    "key": "Khar Bukh Balgas-Mongolia",
+    "region_id": "orkhon_selenge_forest_steppe",
+    "region": "orkhon_selenge_forest_steppe",
+    "population": {
+      "980": 6500,
+      "1000": 6500,
+      "1080": 7500,
+      "1100": 7500,
+      "1102": 7500,
+      "1200": 5000
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 960
+  },
+  "Tereljiin Dorvoljin-Mongolia": {
+    "name": "Tereljiin Dorvoljin",
+    "other_names": [
+      "Тэрэлжийн дөрвөлжин"
+    ],
+    "coords": [
+      48.12,
+      108.45
+    ],
+    "country": "Mongolia",
+    "key": "Tereljiin Dorvoljin-Mongolia",
+    "region_id": "kherlen_onon_eastern_steppe",
+    "region": "kherlen_onon_eastern_steppe",
+    "population": {
+      "-150": 2200,
+      "0": 2800,
+      "90": 1600
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": -200
+  },
+  "Gua Dov-Mongolia": {
+    "name": "Gua Dov",
+    "other_names": [
+      "Гуа дов"
+    ],
+    "coords": [
+      47.742,
+      107.47
+    ],
+    "country": "Mongolia",
+    "key": "Gua Dov-Mongolia",
+    "region_id": "orkhon_selenge_forest_steppe",
+    "region": "orkhon_selenge_forest_steppe",
+    "population": {
+      "-150": 1600,
+      "0": 2000,
+      "90": 1200
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": -200
+  },
+  "Khermen Denzh-Mongolia": {
+    "name": "Khermen Denzh",
+    "other_names": [
+      "Хэрмэн дэнж"
+    ],
+    "coords": [
+      47.92,
+      104.7
+    ],
+    "country": "Mongolia",
+    "key": "Khermen Denzh-Mongolia",
+    "region_id": "orkhon_selenge_forest_steppe",
+    "region": "orkhon_selenge_forest_steppe",
+    "population": {
+      "1000": 4200,
+      "1100": 5000
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 950
+  },
+  "Baruun Kherem-Mongolia": {
+    "name": "Baruun Kherem",
+    "other_names": [
+      "Zuun Baruun Kherem",
+      "Баруун хэрэм",
+      "Zuun Kherem",
+      "Зүүн хэрэм"
+    ],
+    "coords": [
+      47.375,
+      110.32
+    ],
+    "country": "Mongolia",
+    "key": "Baruun Kherem-Mongolia",
+    "region_id": "kherlen_onon_eastern_steppe",
+    "region": "kherlen_onon_eastern_steppe",
+    "population": {
+      "1000": 1340,
+      "1100": 1550
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 980
+  },
+  "Boroo Gol-Mongolia": {
+    "name": "Boroo Gol",
+    "other_names": [
+      "Бороо гол"
+    ],
+    "coords": [
+      48.72,
+      106.28
+    ],
+    "country": "Mongolia",
+    "key": "Boroo Gol-Mongolia",
+    "region_id": "orkhon_selenge_forest_steppe",
+    "region": "orkhon_selenge_forest_steppe",
+    "population": {
+      "-150": 1100,
+      "0": 1400,
+      "100": 850
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": -200
+  },
+  "Mangasyn Khuree-Mongolia": {
+    "name": "Mangasyn Khuree",
+    "other_names": [
+      "Мангасын хүрээ"
+    ],
+    "coords": [
+      42.562,
+      107.404
+    ],
+    "country": "Mongolia",
+    "key": "Mangasyn Khuree-Mongolia",
+    "region_id": "gobi_southern_desert_steppe",
+    "region": "gobi_southern_desert_steppe",
+    "population": {
+      "-100": 790,
+      "0": 920,
+      "90": 610
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": -120
+  },
+  "Oglokhchiin Kherem-Mongolia": {
+    "name": "Oglokhchiin Kherem",
+    "other_names": [
+      "Uglugchiin Kherem",
+      "Өглөгчийн хэрэм"
+    ],
+    "coords": [
+      48.391,
+      110.259
+    ],
+    "country": "Mongolia",
+    "key": "Oglokhchiin Kherem-Mongolia",
+    "region_id": "kherlen_onon_eastern_steppe",
+    "region": "kherlen_onon_eastern_steppe",
+    "population": {
+      "1000": 480,
+      "1100": 560
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 980
+  },
+  "Tamsagbulag-Mongolia": {
+    "name": "Tamsagbulag",
+    "other_names": [
+      "Тамсагбулаг"
+    ],
+    "coords": [
+      47.18,
+      117.3
+    ],
+    "country": "Mongolia",
+    "key": "Tamsagbulag-Mongolia",
+    "region_id": "kherlen_onon_eastern_steppe",
+    "region": "kherlen_onon_eastern_steppe",
+    "population": {
+      "-5500": 280,
+      "-4000": 420,
+      "-3000": 320
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": -6000
+  },
+  "Bayan Bulag-Mongolia": {
+    "name": "Bayan Bulag",
+    "other_names": [
+      "Баян булаг"
+    ],
+    "coords": [
+      42.55,
+      105.12
+    ],
+    "country": "Mongolia",
+    "key": "Bayan Bulag-Mongolia",
+    "region_id": "gobi_southern_desert_steppe",
+    "region": "gobi_southern_desert_steppe",
+    "population": {
+      "-100": 350,
+      "0": 420,
+      "90": 280
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": -120
+  },
+  "Emgentiin Kherem-Mongolia": {
+    "name": "Emgentiin Kherem",
+    "other_names": [
+      "Эмгэнтийн хэрэм"
+    ],
+    "coords": [
+      47.82,
+      103.98
+    ],
+    "country": "Mongolia",
+    "key": "Emgentiin Kherem-Mongolia",
+    "region_id": "khangai_central_highlands",
+    "region": "khangai_central_highlands",
+    "population": {
+      "1000": 340,
+      "1100": 410
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 980
+  },
+  "Bayanzag-Mongolia": {
+    "name": "Bayanzag",
+    "other_names": [
+      "Shabarakh-Usu",
+      "Баянзаг"
+    ],
+    "coords": [
+      44.145,
+      103.715
+    ],
+    "country": "Mongolia",
+    "key": "Bayanzag-Mongolia",
+    "region_id": "gobi_southern_desert_steppe",
+    "region": "gobi_southern_desert_steppe",
+    "population": {
+      "-7000": 150,
+      "-5000": 240,
+      "-3000": 320,
+      "-1000": 280,
+      "0": 350
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": -8000
+  }
+}

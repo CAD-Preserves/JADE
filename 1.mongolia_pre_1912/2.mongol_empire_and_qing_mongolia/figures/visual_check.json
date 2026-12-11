@@ -1,0 +1,38 @@
+{
+  "approved": true,
+  "inspected_at_gmt0": "2026-11-20T18:51:55Z",
+  "inspector": "read_file_optical_qa",
+  "polaris_visual_parity": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "figures": [
+    {
+      "file": "fig1_mongol_empire_and_qing_mongolia_spatial.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Albers Equal-Area map of six Khalkha and frontier jurisdictions (1206AD-1912AD) showing the full DOMM monastic and aimag settlement cloud (n=1.220) with eight crisp non-overlapping leader callouts including Ulaanbaatar (50k), Karakorum (38k) and Avraga Ord (14k)."
+    },
+    {
+      "file": "fig2_mongol_empire_and_qing_mongolia_trajectory.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified 1206AD-1912AD trajectories tracking Tusheet Khan peak (234k) and aggregate rise to 780k in 1280AD followed by post-Yuan contraction and Qing stabilisation with ample clearance below the Panel B legend."
+    },
+    {
+      "file": "fig3_mongol_empire_and_qing_mongolia_shares.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified six-zone percentage share bands and Peak vs Terminal (1912AD) bars contrasting 1280AD imperial maxima against late-Qing Khalkha totals across all six historical territories."
+    },
+    {
+      "file": "fig4_mongol_empire_and_qing_mongolia_settlements.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified log-log rank-size distribution (n=1.220 sites including 911 pre-1912 DOMM monasteries) and top-15 bars led by Ulaanbaatar (50k), Karakorum (38k) and Avraga Ord (14k) with zero label clipping."
+    }
+  ],
+  "checked_at": "2026-11-20T18:51:55Z"
+}

@@ -1,0 +1,395 @@
+{
+  "stem": "liao_song_jin_and_yuan",
+  "valid_pdfs": [
+    "wu_songdi_2000_zhongguo_renkou_shi_vol3.pdf",
+    "cn_grand_canal_population.pdf",
+    "debin_ma_richard_von_glahn_the_cambridge_economic_.pdf",
+    "xu_2015_urbanization_in_china_ca_1100_1900.pdf",
+    "wang_2016_from_kilns_to_markets_re_examinati.pdf",
+    "apter_2013_saving_the_young_a_history_of_the_.pdf",
+    "ge_2026_spatial_distribution_characteristi.pdf",
+    "yin_2026_a_spatial_anthropology_perspective.pdf",
+    "fl_ckiger_2019_transport_infrastructure_growth_an.pdf",
+    "zhao_2026_nonlinear_proximity_effects_of_lin.pdf",
+    "stephen_2012_deep_ditches_and_well_built_walls_.pdf",
+    "gao_2018_ethnic_culture_and_literature_of_w.pdf",
+    "wei_2024_the_formation_of_hui_ethnic_group_.pdf",
+    "dugdale_2019_pagodas_polities_period_and_place_.pdf",
+    "sun_2021_the_han_dynasty_xiongnu_relationsh.pdf",
+    "wang_2024_reflecting_power_and_identity_the_.pdf",
+    "wang_2022_the_geography_of_contemporary_chin.pdf",
+    "ma_2026_the_historical_evolution_of_the_gr.pdf"
+  ],
+  "bib_entries": [
+    {
+      "key": "Xu2015Urbanization",
+      "authors": "Yi Xu and Bas van Leeuwen and Jan Luiten van Zanden",
+      "title": "Urbanization in China, ca. 1100–1900",
+      "journal": "Frontiers of Economics in China",
+      "year": "2015",
+      "doi": "10.3868/s060-007-018-0018-9",
+      "url": "https://hdl.handle.net/20.500.11755/4948ace9-a455-4535-af32-7be50dbcf8d7",
+      "has_pdf": true
+    },
+    {
+      "key": "Wang2016From",
+      "authors": "Yun Wang",
+      "title": "From Kilns to Markets: Re-examinations and Re-interpretations on Cizhou-Ware Pillows of Song-Jin Dynasties (10th-13th Centuries), China",
+      "journal": "TSpace (University of Toronto)",
+      "year": "2016",
+      "doi": "",
+      "url": "http://hdl.handle.net/1807/76220",
+      "has_pdf": true
+    },
+    {
+      "key": "Zhang2026Understanding",
+      "authors": "Honghao Zhang and XingMing Li and Xiang Zhang",
+      "title": "Understanding the Dynamics of Urban Heritage: A Quantitative Analysis of Historic Districts Across China’s Rapid Urbanization",
+      "journal": "Land",
+      "year": "2026",
+      "doi": "10.3390/land15020239",
+      "url": "https://doi.org/10.3390/land15020239",
+      "has_pdf": false
+    },
+    {
+      "key": "Wen2011China",
+      "authors": "Guanzhong James Wen",
+      "title": "Why was china trapped in an agrarian society? An economic geographical approach to the needham puzzle",
+      "journal": "Frontiers of Economics in China",
+      "year": "2011",
+      "doi": "10.1007/s11459-011-0145-1",
+      "url": "https://digitalrepository.trincoll.edu/facpub/72",
+      "has_pdf": false
+    },
+    {
+      "key": "Anon2008Bibliography",
+      "authors": "Hirata Shigeki 平田茂樹",
+      "title": "Bibliography of Song Studies in Japan (2007)",
+      "journal": "Project Muse (Johns Hopkins University)",
+      "year": "2008",
+      "doi": "",
+      "url": "https://muse.jhu.edu/pub/123/article/380506",
+      "has_pdf": false
+    },
+    {
+      "key": "Lin2019Shadow",
+      "authors": "Fan Lin",
+      "title": "The Shadow of Prosperity: Fake Goods and Anxiety in Song Urban Space",
+      "journal": "Journal of Sung-Yuan studies",
+      "year": "2019",
+      "doi": "10.1353/sys.2019.0008",
+      "url": "http://hdl.handle.net/1887/3199145",
+      "has_pdf": false
+    },
+    {
+      "key": "Apter2013Saving",
+      "authors": "Norman D. Apter",
+      "title": "Saving the Young: A History of the Child Relief Movement in Modern China",
+      "journal": "eScholarship (California Digital Library)",
+      "year": "2013",
+      "doi": "",
+      "url": "https://escholarship.org/uc/item/7645h3t1",
+      "has_pdf": true
+    },
+    {
+      "key": "Shi2024Analysis",
+      "authors": "Ge Shi and Ziying Feng and Jingran Zhang and Jinghai Xu and Yu Chen and Jiahang Liu",
+      "title": "An Analysis of the Spatiotemporal Distribution and Influencing Factors of National Intangible Cultural Heritage Along the Grand Canal of China",
+      "journal": "Sustainability",
+      "year": "2024",
+      "doi": "10.3390/su16209138",
+      "url": "https://doi.org/10.3390/su16209138",
+      "has_pdf": false
+    },
+    {
+      "key": "Sedo2010Linzhang",
+      "authors": "Timothy R. Sedo",
+      "title": "Linzhang county and the culturally central periphery in mid-Ming China",
+      "journal": "cIRcle (University of British Columbia)",
+      "year": "2010",
+      "doi": "10.14288/1.0071536",
+      "url": "http://hdl.handle.net/2429/30400",
+      "has_pdf": false
+    },
+    {
+      "key": "Hald2009Sustainable",
+      "authors": "May Hald",
+      "title": "Sustainable Urban Development and the Chinese Eco-City : Concepts, Strategies, Policies and Assessments",
+      "journal": "NORA - Norwegian Open Research Archives",
+      "year": "2009",
+      "doi": "",
+      "url": "http://hdl.handle.net/10852/32713",
+      "has_pdf": false
+    },
+    {
+      "key": "Gunther2015Chinese",
+      "authors": "Michael Gunther",
+      "title": "The Chinese Maritime Frontier: 10th — 16th Century",
+      "journal": "Lund University Publications Student Papers (Lund University)",
+      "year": "2015",
+      "doi": "",
+      "url": "http://lup.lub.lu.se/student-papers/record/5473965",
+      "has_pdf": false
+    },
+    {
+      "key": "Guo2025After",
+      "authors": "Yanli Guo and Marcella Festa and Miao Wu and Quanmin Zhang",
+      "title": "After the Capital: Animal Economies in the Ming–Qing Period (1368–1912) at Xiajiazhuang, Xi’an, China",
+      "journal": "International Journal of Historical Archaeology",
+      "year": "2025",
+      "doi": "10.1007/s10761-025-00807-4",
+      "url": "https://doi.org/10.1007/s10761-025-00807-4",
+      "has_pdf": false
+    },
+    {
+      "key": "Ge2026Spatial",
+      "authors": "Yipeng Ge and Yang Liu and Chuanxi Fang and Qizheng Gan and Letian Chen and Yibo Yang",
+      "title": "Spatial distribution characteristics and influencing factors of traditional villages from a multi-dimensional perspective: a case study of Shanxi, Hebei, Shandong, and Henan, China",
+      "journal": "Humanities and Social Sciences Communications",
+      "year": "2026",
+      "doi": "10.1057/s41599-026-08015-z",
+      "url": "https://doi.org/10.1057/s41599-026-08015-z",
+      "has_pdf": true
+    },
+    {
+      "key": "Yin2026Spatial",
+      "authors": "Jianqiang Yin and Mengyan Jia",
+      "title": "A spatial anthropology perspective on the coupling mechanism between infrastructure and market settlements",
+      "journal": "npj Heritage Science",
+      "year": "2026",
+      "doi": "10.1038/s40494-026-02373-2",
+      "url": "https://doi.org/10.1038/s40494-026-02373-2",
+      "has_pdf": true
+    },
+    {
+      "key": "WANG2021Postal",
+      "authors": "Zhe WANG and Yayuan LIU",
+      "title": "Postal Space in Modern China:A GIS-based Analysis of the Postal Atlases",
+      "journal": "Institutional Repositories DataBase (IRDB)",
+      "year": "2021",
+      "doi": "10.24739/00007611",
+      "url": "http://id.nii.ac.jp/1629/00007611/",
+      "has_pdf": false
+    },
+    {
+      "key": "Flckiger2019Transport",
+      "authors": "M Flückiger and Markus Ludwig",
+      "title": "Transport infrastructure, growth and persistence: The rise and demise of the Sui Canal",
+      "journal": "Canadian Journal of Economics/Revue canadienne d économique",
+      "year": "2019",
+      "doi": "10.1111/caje.12378",
+      "url": "https://pure.qub.ac.uk/en/publications/3e353f40-5ff8-4869-b8dd-f1fab95cef17",
+      "has_pdf": true
+    },
+    {
+      "key": "Zhao2026Nonlinear",
+      "authors": "Shuang Zhao and Miao Wang and Tao Xu and Roland Chih-Hung LIN and G. Mathias Kondolf",
+      "title": "Nonlinear proximity effects of linear cultural heritage as reflected in traditional village morphology along the Grand Canal",
+      "journal": "npj Heritage Science",
+      "year": "2026",
+      "doi": "10.1038/s40494-026-03011-7",
+      "url": "https://doi.org/10.1038/s40494-026-03011-7",
+      "has_pdf": true
+    },
+    {
+      "key": "Stephen2012Deep",
+      "authors": "Pow, Lindsey Stephen",
+      "title": "Deep ditches and well-built walls: a reappraisal of the mongol withdrawal from Europe in 1242",
+      "journal": "Libraries and Cultural Resources (University of Calgary)",
+      "year": "2012",
+      "doi": "10.11575/prism/25533",
+      "url": "http://hdl.handle.net/11023/232",
+      "has_pdf": true
+    },
+    {
+      "key": "FENG2015Urban",
+      "authors": "Lei FENG",
+      "title": "Urban Spatial Attributes and Sustainability",
+      "journal": "Institutional Repositories DataBase (IRDB)",
+      "year": "2015",
+      "doi": "",
+      "url": "https://tohoku.repo.nii.ac.jp/records/70677",
+      "has_pdf": false
+    },
+    {
+      "key": "Buell2020Histories",
+      "authors": "Paul David Buell and E. N. Anderson and Montserrat de Pablo Moya and Moldir Oskenbay",
+      "title": "Histories",
+      "journal": "BRILL eBooks",
+      "year": "2020",
+      "doi": "10.1163/9789004432109_005",
+      "url": "https://doi.org/10.1163/9789004432109_005",
+      "has_pdf": false
+    },
+    {
+      "key": "Beaujard2019Worlds",
+      "authors": "Philippe Beaujard",
+      "title": "The Worlds of the Indian Ocean: A Global History",
+      "journal": "Cambridge University Press eBooks",
+      "year": "2019",
+      "doi": "10.1017/9781108341219",
+      "url": "https://doi.org/10.1017/9781108341219",
+      "has_pdf": false
+    },
+    {
+      "key": "addiction2024Abstract",
+      "authors": "The objective of this study is to delve into the intricate relationship between internet addiction and academic procrastination and and mental resilience among Chinese college students. This research aims to uncover the interplay among these factors and their collective impact on students' psychological well-being and academic success. A particular focus is placed on the mediating role of mental resilience in the link between internet addiction and academic procrastination and offering a nuanced perspective on this triadic relationship.",
+      "title": "Abstract",
+      "journal": "International Journal of Mental Health Nursing",
+      "year": "2024",
+      "doi": "10.1111/inm.13468",
+      "url": "https://doi.org/10.1111/inm.13468",
+      "has_pdf": false
+    },
+    {
+      "key": "Schfer2020Seri",
+      "authors": "Dagmar Schäfer and Giorgio Riello and Luca Molà",
+      "title": "Seri-Technics: Historical Silk Technologies",
+      "journal": "Directory of Open access Books (OAPEN Foundation)",
+      "year": "2020",
+      "doi": "",
+      "url": "https://www.doabooks.org/doab?func=search&query=rid:49103",
+      "has_pdf": false
+    },
+    {
+      "key": "Jinbo2021Empire",
+      "authors": "Shi Jinbo and Li Hansong",
+      "title": "The Empire of Western Xia and the Tangut Economy",
+      "journal": "BRILL eBooks",
+      "year": "2021",
+      "doi": "10.1163/9789004461321_003",
+      "url": "https://doi.org/10.1163/9789004461321_003",
+      "has_pdf": false
+    },
+    {
+      "key": "Gao2018Ethnic",
+      "authors": "Renxiong Gao",
+      "title": "Ethnic Culture and Literature of Western Liao Dynasty",
+      "journal": "International Conference on Art Studies: Science, Experience, Education (ICASSEE)",
+      "year": "2018",
+      "doi": "10.2991/icassee-18.2018.42",
+      "url": "https://doi.org/10.2991/icassee-18.2018.42",
+      "has_pdf": true
+    },
+    {
+      "key": "Schfer2020What",
+      "authors": "Dagmar Schäfer and Shih-Pei Chen and Qun Che",
+      "title": "What is Local Knowledge? Digital Humanities and Yuan Dynasty Disasters in Imperial China's Local Gazetteers",
+      "journal": "Journal of Chinese History",
+      "year": "2020",
+      "doi": "10.1017/jch.2020.31",
+      "url": "https://doi.org/10.1017/jch.2020.31",
+      "has_pdf": false
+    },
+    {
+      "key": "Wu2025Historically",
+      "authors": "Zhilei Wu and Zhiqiang Hu and Qiong Chen and Qiang Zhou and Fenggui Liu",
+      "title": "Historically, how much cropland was on the Qinghai–Tibetan Plateau? Case study of the Tubo Kingdom and the Yuan Dynasty",
+      "journal": "Regional Environmental Change",
+      "year": "2025",
+      "doi": "10.1007/s10113-025-02402-z",
+      "url": "https://doi.org/10.1007/s10113-025-02402-z",
+      "has_pdf": false
+    },
+    {
+      "key": "Axiang2024Origin",
+      "authors": "HU A-xiang",
+      "title": "The Origin and Evolution of China's Names I: The Reigning Dynasties",
+      "journal": "Routledge eBooks",
+      "year": "2024",
+      "doi": "10.4324/9781003510390",
+      "url": "http://dx.doi.org/10.4324/9781003510390",
+      "has_pdf": false
+    },
+    {
+      "key": "Wei2024Formation",
+      "authors": "Zhang Wei and Rukhsana Iftikhar",
+      "title": "The Formation of Hui Ethnic Group in China in Yuang Dynasty: Diversity and Integration",
+      "journal": "Annals of Human and Social Sciences",
+      "year": "2024",
+      "doi": "10.35484/ahss.2024(5-ii)31",
+      "url": "http://dx.doi.org/10.35484/ahss.2024(5-ii)31",
+      "has_pdf": true
+    },
+    {
+      "key": "Dugdale2019Pagodas",
+      "authors": "Jonathan S Dugdale",
+      "title": "Pagodas, polities, period and place: a data led exploration of the regional and chronological context of Liao dynasty architecture",
+      "journal": "University of Birmingham Institutional Research Archive (University of Birmingham)",
+      "year": "2019",
+      "doi": "",
+      "url": "http://etheses.bham.ac.uk//id/eprint/9526/1/Dugdale2019PhD_vol1.pdf",
+      "has_pdf": true
+    },
+    {
+      "key": "Sun2021Dynasty",
+      "authors": "Ming Sun",
+      "title": "The Han Dynasty-Xiongnu Relationship in the Early Western Han Dynasty: The Peace between the Enemies",
+      "journal": "Advances in Social Science, Education and Humanities Research/Advances in social science, education and humanities research",
+      "year": "2021",
+      "doi": "10.2991/assehr.k.211020.244",
+      "url": "https://doi.org/10.2991/assehr.k.211020.244",
+      "has_pdf": true
+    },
+    {
+      "key": "Li2025Veneration",
+      "authors": "X Li",
+      "title": "Veneration of the Buddhist Canon and National Integration in the Yuan Dynasty: Religious Policy and Cultural Convergence",
+      "journal": "Religions",
+      "year": "2025",
+      "doi": "10.3390/rel16060715",
+      "url": "https://doi.org/10.3390/rel16060715",
+      "has_pdf": false
+    },
+    {
+      "key": "Jinbo2021Economy",
+      "authors": "Shi Jinbo and Li Hansong",
+      "title": "The Economy of Western Xia: A Study of 11th to 13th Century Tangut Records",
+      "journal": "BRILL eBooks",
+      "year": "2021",
+      "doi": "10.1163/9789004461321",
+      "url": "https://doi.org/10.1163/9789004461321",
+      "has_pdf": false
+    },
+    {
+      "key": "Welden2015Bring",
+      "authors": "John Welden",
+      "title": "To bring order out of chaos: Literati medicine of the Jin Dynasty (1115-1234)",
+      "journal": "ScholarSpace (University of Hawaii at Manoa)",
+      "year": "2015",
+      "doi": "",
+      "url": "http://hdl.handle.net/10125/51030",
+      "has_pdf": false
+    },
+    {
+      "key": "Wang2024Reflecting",
+      "authors": "Xueqian Wang and Peng Sun and Teik Soon Boey",
+      "title": "Reflecting Power and Identity: The Cultural Significance of Jin Dynasty Mirrors and Their Transmission Across Eurasia",
+      "journal": "Journal of Scientific Reports",
+      "year": "2024",
+      "doi": "10.58970/jsr.1081",
+      "url": "https://doi.org/10.58970/jsr.1081",
+      "has_pdf": true
+    },
+    {
+      "key": "Wang2022Geography",
+      "authors": "Jing’ai Wang and Shunlin Liang and Peijun Shi",
+      "title": "The Geography of Contemporary China",
+      "journal": "World regional geography book series",
+      "year": "2022",
+      "doi": "10.1007/978-3-031-04158-7",
+      "url": "http://media.obvsg.at/AC16919166-1001",
+      "has_pdf": true
+    },
+    {
+      "key": "Ma2026Historical",
+      "authors": "Haoyu Ma",
+      "title": "The historical evolution of the \"great unification\" pattern and the formation of the community of the Chinese nation",
+      "journal": "Advances in Humanities Research",
+      "year": "2026",
+      "doi": "10.54254/2753-7080/2026.31683",
+      "url": "https://doi.org/10.54254/2753-7080/2026.31683",
+      "has_pdf": true
+    }
+  ]
+}

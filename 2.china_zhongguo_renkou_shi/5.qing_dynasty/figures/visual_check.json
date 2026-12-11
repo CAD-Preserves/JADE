@@ -1,0 +1,38 @@
+{
+  "approved": true,
+  "inspected_at_gmt0": "2026-11-20T18:51:55Z",
+  "inspector": "read_file_optical_qa",
+  "polaris_visual_parity": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "figures": [
+    {
+      "file": "fig1_qing_dynasty_spatial.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Albers Equal-Area map of twenty-five Qing provinces and borderlands displaying the full 49.910-site cloud across China proper, Taiwan, Tibet, Xinjiang and Manchuria with crisp callouts for Shanghai (1,29M), Beijing (1,15M), Nanjing (920k) and Guangzhou (900k)."
+    },
+    {
+      "file": "fig2_qing_dynasty_trajectory.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Qing trajectories capturing expansion to 444M in 1851AD, severe Taiping contraction across Jiangsu, Anhui and Zhejiang by 1880AD, and Sichuan surge to 51,8M by 1911AD."
+    },
+    {
+      "file": "fig3_qing_dynasty_shares.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Qing provincial share evolution reflecting Sichuan westward growth and Lower Yangtze Taiping loss alongside Peak vs 1911AD Terminal bars for the ten largest provinces."
+    },
+    {
+      "file": "fig4_qing_dynasty_settlements.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified log-log rank-size distribution (n=49.910 Qing settlements) and top-15 bars led by Shanghai (1,29M), Beijing (1,15M), Nanjing (920k) and Guangzhou (900k) with zero clipping."
+    }
+  ],
+  "checked_at": "2026-11-20T18:51:55Z"
+}

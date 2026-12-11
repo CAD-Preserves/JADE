@@ -1,0 +1,38 @@
+{
+  "approved": true,
+  "inspected_at_gmt0": "2026-11-20T18:51:55Z",
+  "inspector": "read_file_optical_qa",
+  "polaris_visual_parity": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "figures": [
+    {
+      "file": "fig1_liao_song_jin_and_yuan_spatial.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Equal-Area map of 14 Song-Liao-Jin-Yuan xingsheng provinces and frontiers (960AD-1368AD) with matched muted swatches and clear callouts for Kaifeng (1,15M), Hangzhou (1,15M), Beijing (960k), Nanjing (380k) and Quanzhou (340k)."
+    },
+    {
+      "file": "fig2_liao_song_jin_and_yuan_trajectory.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Song-Jin-Yuan trajectories tracking dual 1102AD (128M) and 1210AD (138M) peaks, Mongol-conquest contraction in Sichuan and North China, and Jiangzhe resilience above 21M through 1368AD."
+    },
+    {
+      "file": "fig3_liao_song_jin_and_yuan_shares.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified sub-regional share expansion of Jiangzhe, Jiangxi and Huguang across 1210-1368AD alongside Peak vs 1368AD Terminal bars led by Jiangzhe (30,21M) and Zhongshusheng North China (26,09M)."
+    },
+    {
+      "file": "fig4_liao_song_jin_and_yuan_settlements.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified log-log rank-size distribution (n=20.775 Song-Liao-Jin-Yuan seats, shangshui market towns, CBDB, TGAZ, MOHURD villages and TBRC monasteries) and top-15 bars led by Hangzhou (1,15M), Kaifeng (1,15M) and Beijing (960k)."
+    }
+  ],
+  "checked_at": "2026-11-20T18:51:55Z"
+}

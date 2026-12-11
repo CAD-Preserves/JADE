@@ -1,0 +1,38 @@
+{
+  "approved": true,
+  "inspected_at_gmt0": "2026-11-20T18:51:55Z",
+  "inspector": "read_file_optical_qa",
+  "polaris_visual_parity": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "figures": [
+    {
+      "file": "fig1_republican_and_transitional_era_spatial.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Equal-Area map of 28 Republican provinces, Taiwan, Hong Kong and Macao (1910AD-1953AD) with matched muted legend swatches and eight callouts led by Shanghai (6,2M), Beijing (2,77M), Shenyang (2,3M) and Hong Kong (2,24M)."
+    },
+    {
+      "file": "fig2_republican_and_transitional_era_trajectory.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified 1910AD-1953AD provincial trajectories ascending from 417M to 592M led by Sichuan-Chongqing-Xikang (65,7M), Shandong (48,9M) and Jiangsu-Nanjing-Shanghai (47,5M) with clean +/-8% interval."
+    },
+    {
+      "file": "fig3_republican_and_transitional_era_shares.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Republican provincial share bands and Peak vs 1953AD Terminal bars confirming alignment across all ten top provinces with zero label clipping."
+    },
+    {
+      "file": "fig4_republican_and_transitional_era_settlements.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified log-log rank-size distribution (n=48.776 Republican settlements bridged continuously from late Qing through 1953) and top-15 bars led by Shanghai (6,2M), Beijing (2,77M), Tianjin (2,69M), Shenyang (2,3M) and Hong Kong (2,24M)."
+    }
+  ],
+  "checked_at": "2026-11-20T18:51:55Z"
+}

@@ -1,0 +1,2681 @@
+{
+  "project": "JADE",
+  "chapter": "mongol_empire_and_qing_mongolia",
+  "domain": [
+    1206,
+    1912
+  ],
+  "total_included": 307,
+  "total_excluded": 21,
+  "total_raw_excluded": 21,
+  "saturation_audit": {
+    "waves": [
+      {
+        "wave": 1,
+        "source_class": "zgrks_chgis_tgaz_cbdb_and_administrative_gazetteers",
+        "prior_cumulative_included": 0,
+        "newly_included": 190
+      },
+      {
+        "wave": 2,
+        "source_class": "archaeological_traditional_village_monastery_and_heritage_extraction",
+        "prior_cumulative_included": 190,
+        "newly_included": 86
+      },
+      {
+        "wave": 3,
+        "source_class": "longitudinal_pre_1800_backfill_and_continuity",
+        "prior_cumulative_included": 276,
+        "newly_included": 31
+      },
+      {
+        "wave": 4,
+        "source_class": "submask_gap_hunter_saturation",
+        "prior_cumulative_included": 307,
+        "newly_included": 0
+      }
+    ],
+    "exhausted_corpora": [
+      {
+        "name": "DOMM_Major_Pre1912_Mongolian_Monasteries_And_Maiskii_1921",
+        "total_rows_in_bounds": 1254,
+        "rows_processed": 328
+      }
+    ],
+    "submask_coverage": {
+      "tusheet_khan_aimag": 120,
+      "sain_noyon_khan_aimag": 56,
+      "setsen_khan_aimag": 35,
+      "zasagt_khan_aimag": 15,
+      "khovd_frontier_district": 33,
+      "khovsgol_and_dariganga": 48
+    },
+    "marginal_gain_pct": 0.0
+  },
+  "candidates": [
+    {
+      "settlement_key": "Ulaanbaatar-Mongolia",
+      "name": "Ulaanbaatar",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified mongol_empire_and_qing_mongolia (1206 to 1912 AD) settlement mapped to tusheet_khan_aimag."
+    },
+    {
+      "settlement_key": "Karakorum-Mongolia",
+      "name": "Karakorum",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified mongol_empire_and_qing_mongolia (1206 to 1912 AD) settlement mapped to sain_noyon_khan_aimag."
+    },
+    {
+      "settlement_key": "Avraga Ord-Mongolia",
+      "name": "Avraga Ord",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified mongol_empire_and_qing_mongolia (1206 to 1912 AD) settlement mapped to setsen_khan_aimag."
+    },
+    {
+      "settlement_key": "Uliastai-Mongolia",
+      "name": "Uliastai",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified mongol_empire_and_qing_mongolia (1206 to 1912 AD) settlement mapped to zasagt_khan_aimag."
+    },
+    {
+      "settlement_key": "Khovd-Mongolia",
+      "name": "Khovd",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified mongol_empire_and_qing_mongolia (1206 to 1912 AD) settlement mapped to khovd_frontier_district."
+    },
+    {
+      "settlement_key": "Altanbulag-Mongolia",
+      "name": "Altanbulag",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified mongol_empire_and_qing_mongolia (1206 to 1912 AD) settlement mapped to tusheet_khan_aimag."
+    },
+    {
+      "settlement_key": "Kherlen Bars-Mongolia",
+      "name": "Kherlen Bars",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Primary historical frontier city/oasis (Kherlen Bars, founded 980)."
+    },
+    {
+      "settlement_key": "Chin Tolgoi-Mongolia",
+      "name": "Chin Tolgoi",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Primary historical frontier city/oasis (Chin Tolgoi, founded 950)."
+    },
+    {
+      "settlement_key": "Tsetserleg-Mongolia",
+      "name": "Tsetserleg",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified mongol_empire_and_qing_mongolia (1206 to 1912 AD) settlement mapped to sain_noyon_khan_aimag."
+    },
+    {
+      "settlement_key": "Choibalsan-Mongolia",
+      "name": "Choibalsan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified mongol_empire_and_qing_mongolia (1206 to 1912 AD) settlement mapped to setsen_khan_aimag."
+    },
+    {
+      "settlement_key": "Khar Bukh-Mongolia",
+      "name": "Khar Bukh",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Primary historical frontier city/oasis (Khar Bukh, founded 960)."
+    },
+    {
+      "settlement_key": "Chinggis-Mongolia",
+      "name": "Chinggis",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified mongol_empire_and_qing_mongolia (1206 to 1912 AD) settlement mapped to setsen_khan_aimag."
+    },
+    {
+      "settlement_key": "Tsagaan Baishin-Mongolia",
+      "name": "Tsagaan Baishin",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Primary historical frontier city/oasis (Tsagaan Baishin, founded 1601)."
+    },
+    {
+      "settlement_key": "Amarbayasgalant-Mongolia",
+      "name": "Amarbayasgalant",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "Verified mongol_empire_and_qing_mongolia (1206 to 1912 AD) settlement mapped to tusheet_khan_aimag."
+    },
+    {
+      "settlement_key": "Vangiin khuree-Mongolia",
+      "name": "Vangiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (5000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Sain khaany khuree-Mongolia",
+      "name": "Sain khaany khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (3000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zayayn Deed Khuree-Mongolia",
+      "name": "Zayayn Deed Khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (2500 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Baruun khuree-Mongolia",
+      "name": "Baruun khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1500 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tesiin khuree-Mongolia",
+      "name": "Tesiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1500 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zuun janjin Choiryn khiid-Mongolia",
+      "name": "Zuun janjin Choiryn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1250 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ulgii khiid-Mongolia",
+      "name": "Ulgii khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1150 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Munkh khaany khuree-Mongolia",
+      "name": "Munkh khaany khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Gundgavarlin khiid-Mongolia",
+      "name": "Gundgavarlin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khoshuu khiid-Mongolia",
+      "name": "Khoshuu khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Kherlen golyn zuun khuree-Mongolia",
+      "name": "Kherlen golyn zuun khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tariatyn Zuun khuree-Mongolia",
+      "name": "Tariatyn Zuun khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zuun So Gunii Khuree-Mongolia",
+      "name": "Zuun So Gunii Khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Erdene khambyn khuree-Mongolia",
+      "name": "Erdene khambyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Amgalanbayasgalan khuree-Mongolia",
+      "name": "Amgalanbayasgalan khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zuulungiin khuree-Mongolia",
+      "name": "Zuulungiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Arvaikheeriin khuree-Mongolia",
+      "name": "Arvaikheeriin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tamsagiin khiid-Mongolia",
+      "name": "Tamsagiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Eguzeriin khiid-Mongolia",
+      "name": "Eguzeriin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dalai vangiin khuree-Mongolia",
+      "name": "Dalai vangiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Nomun khaany khuree-Mongolia",
+      "name": "Nomun khaany khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ilden beiliin khoshuuny khuree-Mongolia",
+      "name": "Ilden beiliin khoshuuny khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Galsharyn khiid-Mongolia",
+      "name": "Galsharyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (986 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Galuutyn khuree-Mongolia",
+      "name": "Galuutyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (900 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bugsiin khuree-Mongolia",
+      "name": "Bugsiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (850 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tugs Buyantiin Khuree-Mongolia",
+      "name": "Tugs Buyantiin Khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (835 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Shivaa shireetiin khuree-Mongolia",
+      "name": "Shivaa shireetiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (800 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Baatar vangiin khuree-Mongolia",
+      "name": "Baatar vangiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (800 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Lamyn khuree-Mongolia",
+      "name": "Lamyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (800 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Urd khuree-Mongolia",
+      "name": "Urd khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (750 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Chin sujigt nomun khany khiid-Mongolia",
+      "name": "Chin sujigt nomun khany khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (700 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tegshiin khuree-Mongolia",
+      "name": "Tegshiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (700 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zuun khuree-Mongolia",
+      "name": "Zuun khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (630 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Noyon khutagtyn khiid-Mongolia",
+      "name": "Noyon khutagtyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (600 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zuutyn khiid-Mongolia",
+      "name": "Zuutyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (600 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Oldokhiin khiid-Mongolia",
+      "name": "Oldokhiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (600 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Noromchoimpellin khiid-Mongolia",
+      "name": "Noromchoimpellin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (600 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Gembellen khuree-Mongolia",
+      "name": "Gembellen khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (600 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Avarga Guulingiin khiid-Mongolia",
+      "name": "Avarga Guulingiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (550 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Taravchambuulin khiid-Mongolia",
+      "name": "Taravchambuulin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (510 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dund burdiin khiid-Mongolia",
+      "name": "Dund burdiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (503 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khan Unduriin khuree-Mongolia",
+      "name": "Khan Unduriin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (500 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Saruul gunii khiid-Mongolia",
+      "name": "Saruul gunii khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (500 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Yaruugiin khuree-Mongolia",
+      "name": "Yaruugiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (500 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ovootyn khiid-Mongolia",
+      "name": "Ovootyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (500 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bodonchiin khuree-Mongolia",
+      "name": "Bodonchiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (500 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khamaryn khiid-Mongolia",
+      "name": "Khamaryn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (500 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dopanlin khiid-Mongolia",
+      "name": "Dopanlin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (500 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dashsampillin khiid-Mongolia",
+      "name": "Dashsampillin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (500 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Baishintyn khiid-Mongolia",
+      "name": "Baishintyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (450 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dayan deerkhiin khuree-Mongolia",
+      "name": "Dayan deerkhiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (420 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Biruuzana gegeenii khiid-Mongolia",
+      "name": "Biruuzana gegeenii khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (400 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Shireetiin khiid-Mongolia",
+      "name": "Shireetiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (400 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Undur Maidaryn khiid-Mongolia",
+      "name": "Undur Maidaryn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (400 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zergiin khuree-Mongolia",
+      "name": "Zergiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (400 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Burgasny Khiid-Mongolia",
+      "name": "Burgasny Khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (360 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Namnangiin khuree-Mongolia",
+      "name": "Namnangiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (350 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Unstiin khiid-Mongolia",
+      "name": "Unstiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (320 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bayankhongoryn khuree-Mongolia",
+      "name": "Bayankhongoryn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zostyn khuree-Mongolia",
+      "name": "Zostyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Biger nomun khaany khuree-Mongolia",
+      "name": "Biger nomun khaany khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dashtsepelin khiid-Mongolia",
+      "name": "Dashtsepelin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Manzushir khiid-Mongolia",
+      "name": "Manzushir khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bambar erdene lamyn khuree-Mongolia",
+      "name": "Bambar erdene lamyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Gungiin khuree-Mongolia",
+      "name": "Gungiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Shar Tsukhiin khuree-Mongolia",
+      "name": "Shar Tsukhiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khoshuu khiid_Tsheet-Mongolia",
+      "name": "Khoshuu khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Uuld Beisiin Khuree-Mongolia",
+      "name": "Uuld Beisiin Khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Avzagyn khuree-Mongolia",
+      "name": "Avzagyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Duutyn khuree-Mongolia",
+      "name": "Duutyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Buuriin khiid-Mongolia",
+      "name": "Buuriin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Gegeenii khuree-Mongolia",
+      "name": "Gegeenii khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Guchityn jasyn khiid-Mongolia",
+      "name": "Guchityn jasyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (277 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Murungiin khuree-Mongolia",
+      "name": "Murungiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (275 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khanuin khuree-Mongolia",
+      "name": "Khanuin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (260 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Sangiin dalain khuree-Mongolia",
+      "name": "Sangiin dalain khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (250 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dari ekh lamyn khiid-Mongolia",
+      "name": "Dari ekh lamyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (250 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Baligiin khuree-Mongolia",
+      "name": "Baligiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (240 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tugrugiin khuree-Mongolia",
+      "name": "Tugrugiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (228 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tsagaan burgasny khuree-Mongolia",
+      "name": "Tsagaan burgasny khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (223 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dayanchiin khiid-Mongolia",
+      "name": "Dayanchiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Udgany khuree-Mongolia",
+      "name": "Udgany khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khorchingiin khiid-Mongolia",
+      "name": "Khorchingiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Burdnii dugana khuree-Mongolia",
+      "name": "Burdnii dugana khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zurkh chandmaniin khiid-Mongolia",
+      "name": "Zurkh chandmaniin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Beisiin khuree-Mongolia",
+      "name": "Beisiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Guruuchnii khuree-Mongolia",
+      "name": "Guruuchnii khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Agityn khuree-Mongolia",
+      "name": "Agityn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tunkhiin khuree-Mongolia",
+      "name": "Tunkhiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Janchivlin khuree-Mongolia",
+      "name": "Janchivlin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Mogoin khuree-Mongolia",
+      "name": "Mogoin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Shireet lamyn khiid-Mongolia",
+      "name": "Shireet lamyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tsee Gunii khuree-Mongolia",
+      "name": "Tsee Gunii khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khuvilgaan khiid-Mongolia",
+      "name": "Khuvilgaan khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (175 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tenuunii khuree-Mongolia",
+      "name": "Tenuunii khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (170 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Moltsogiin khiid-Mongolia",
+      "name": "Moltsogiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (167 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tudev gunii khuree-Mongolia",
+      "name": "Tudev gunii khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (160 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Aryn khambyn khiid-Mongolia",
+      "name": "Aryn khambyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (150 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Nukhtiin khuree-Mongolia",
+      "name": "Nukhtiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (150 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khotontyn khuree-Mongolia",
+      "name": "Khotontyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (150 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khuisiin khuree-Mongolia",
+      "name": "Khuisiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (145 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Mogodyn khuree-Mongolia",
+      "name": "Mogodyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (140 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khailantain khuree-Mongolia",
+      "name": "Khailantain khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (139 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Baataryn khiid-Mongolia",
+      "name": "Baataryn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (135 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tugrugiin khiid-Mongolia",
+      "name": "Tugrugiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (132 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Asaityn khuree-Mongolia",
+      "name": "Asaityn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (120 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tsagaan sumiin golyn khuree-Mongolia",
+      "name": "Tsagaan sumiin golyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (120 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ikh Nomgony khiid-Mongolia",
+      "name": "Ikh Nomgony khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (120 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tashiriin khiid-Mongolia",
+      "name": "Tashiriin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (120 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Monchaagiin khuree-Mongolia",
+      "name": "Monchaagiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (120 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khevtuuliin khiid-Mongolia",
+      "name": "Khevtuuliin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (113 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ikh bulgiin khiid-Mongolia",
+      "name": "Ikh bulgiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (107 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tsogtsolyn khiid-Mongolia",
+      "name": "Tsogtsolyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Biluutiin khuree-Mongolia",
+      "name": "Biluutiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Sain Usny Tsagaan Ovoony khiid-Mongolia",
+      "name": "Sain Usny Tsagaan Ovoony khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Luusyn khiid-Mongolia",
+      "name": "Luusyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khadan usny khiid-Mongolia",
+      "name": "Khadan usny khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dalai khiid-Mongolia",
+      "name": "Dalai khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Gandan khiid-Mongolia",
+      "name": "Gandan khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Argalantyn khuree-Mongolia",
+      "name": "Argalantyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bor uzuuriin khuree-Mongolia",
+      "name": "Bor uzuuriin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Gilberiin khiid-Mongolia",
+      "name": "Gilberiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Shar khulsny khiid-Mongolia",
+      "name": "Shar khulsny khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khurkhree golyn khiid-Mongolia",
+      "name": "Khurkhree golyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khugshnii khuree-Mongolia",
+      "name": "Khugshnii khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Namiryn khuree-Mongolia",
+      "name": "Namiryn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Evderkhii khiid-Mongolia",
+      "name": "Evderkhii khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zuun Ganjuuryn khiid-Mongolia",
+      "name": "Zuun Ganjuuryn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (97 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bugdgeenii khuree-Mongolia",
+      "name": "Bugdgeenii khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (90 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Mengetiin khiid-Mongolia",
+      "name": "Mengetiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (86 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Baga nardyn khiid-Mongolia",
+      "name": "Baga nardyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (80 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khuungiin khuree-Mongolia",
+      "name": "Khuungiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (80 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Chavchiryn khiid-Mongolia",
+      "name": "Chavchiryn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (75 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Rashaantyn khuree-Mongolia",
+      "name": "Rashaantyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (70 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Duvkhen khiid-Mongolia",
+      "name": "Duvkhen khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (70 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Uguumuriin khiid-Mongolia",
+      "name": "Uguumuriin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (67 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Uul manbemiin khiid-Mongolia",
+      "name": "Uul manbemiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (65 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Aryn khuree-Mongolia",
+      "name": "Aryn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (65 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Sharyn khiid-Mongolia",
+      "name": "Sharyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (60 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tunkheliin khiid-Mongolia",
+      "name": "Tunkheliin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (60 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tsagaan aryn khuree-Mongolia",
+      "name": "Tsagaan aryn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (60 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Onongiin khaluun rashaany khiid-Mongolia",
+      "name": "Onongiin khaluun rashaany khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (60 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Aryn khuree_Sain-Mongolia",
+      "name": "Aryn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (60 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bayan munkhiin khiid-Mongolia",
+      "name": "Bayan munkhiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (58 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ikh Khujirtyn khuree-Mongolia",
+      "name": "Ikh Khujirtyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (55 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dordogoin khiid-Mongolia",
+      "name": "Dordogoin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (55 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Shuvuutain khiid-Mongolia",
+      "name": "Shuvuutain khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (50 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khar noyony khiid-Mongolia",
+      "name": "Khar noyony khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (50 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dalain khuree-Mongolia",
+      "name": "Dalain khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (50 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Belsegiin khiid-Mongolia",
+      "name": "Belsegiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (50 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Baishintyn khuree-Mongolia",
+      "name": "Baishintyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (50 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ulaan Uzuuriin khuree-Mongolia",
+      "name": "Ulaan Uzuuriin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (50 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Erkhemseg beisiin khuree-Mongolia",
+      "name": "Erkhemseg beisiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (49 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zambuugiin khiid-Mongolia",
+      "name": "Zambuugiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (47 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Davkharyn khiid-Mongolia",
+      "name": "Davkharyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (45 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dambadarjaalin khiid-Mongolia",
+      "name": "Dambadarjaalin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (45 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Burdiin khuree-Mongolia",
+      "name": "Burdiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (45 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dashdorjlin khiid-Mongolia",
+      "name": "Dashdorjlin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (42 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Sajaa dorjiin khiid-Mongolia",
+      "name": "Sajaa dorjiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Delgerekhiin khiid-Mongolia",
+      "name": "Delgerekhiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Erdene uulyn khiid-Mongolia",
+      "name": "Erdene uulyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khooltyn khuree-Mongolia",
+      "name": "Khooltyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Murungiin khuree_Khvsgl-Mongolia",
+      "name": "Murungiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Burdnii khiid-Mongolia",
+      "name": "Burdnii khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Alagiin khuree-Mongolia",
+      "name": "Alagiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dund Jargalantyn Khuree-Mongolia",
+      "name": "Dund Jargalantyn Khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Beisiin khuree_Khovd-Mongolia",
+      "name": "Beisiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Taijiin khuree-Mongolia",
+      "name": "Taijiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bayany khiid-Mongolia",
+      "name": "Bayany khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (35 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Barjingiin khiid-Mongolia",
+      "name": "Barjingiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (35 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bumbatyn khiid-Mongolia",
+      "name": "Bumbatyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (35 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tsagaan khudgiin khiid-Mongolia",
+      "name": "Tsagaan khudgiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (35 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Asartyn khiid-Mongolia",
+      "name": "Asartyn khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (35 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Rashaantyn khuree_Khvsgl-Mongolia",
+      "name": "Rashaantyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Kharganatyn khuree-Mongolia",
+      "name": "Kharganatyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Aman usny khiid-Mongolia",
+      "name": "Aman usny khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bayanzurkhiin khiid-Mongolia",
+      "name": "Bayanzurkhiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Nariiny khuree-Mongolia",
+      "name": "Nariiny khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tsagaan chuluuny khiid-Mongolia",
+      "name": "Tsagaan chuluuny khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khar tsokhion khuree-Mongolia",
+      "name": "Khar tsokhion khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khankhyn khuree-Mongolia",
+      "name": "Khankhyn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Agaryn khuree-Mongolia",
+      "name": "Agaryn khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Taviny khiid-Mongolia",
+      "name": "Taviny khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (25 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ulgiin khiid-Mongolia",
+      "name": "Ulgiin khiid",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (22 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Jarantain khuree-Mongolia",
+      "name": "Jarantain khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Belchiriin khuree-Mongolia",
+      "name": "Belchiriin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khorigiin khuree-Mongolia",
+      "name": "Khorigiin khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zagastain khuree-Mongolia",
+      "name": "Zagastain khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bumbatyn deed khuree-Mongolia",
+      "name": "Bumbatyn deed khuree",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.45 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Amarbayasgalant_Tsheet-Mongolia",
+      "name": "Amarbayasgalant",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (10000 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Baldanbereeven-Mongolia",
+      "name": "Baldanbereeven",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (4000 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dashgaldan-Mongolia",
+      "name": "Dashgaldan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1937 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Amar buyant-Mongolia",
+      "name": "Amar buyant",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1400 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Erdene zuu-Mongolia",
+      "name": "Erdene zuu",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ovoon sum-Mongolia",
+      "name": "Ovoon sum",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (1000 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Akhai beisiin dugan-Mongolia",
+      "name": "Akhai beisiin dugan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (700 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ganjuuryn khural-Mongolia",
+      "name": "Ganjuuryn khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (650 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khuiten-Mongolia",
+      "name": "Khuiten",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (600 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Terguun bayan soum-Mongolia",
+      "name": "Terguun bayan soum",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (600 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Gandanshadavpeljeelin-Mongolia",
+      "name": "Gandanshadavpeljeelin",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (600 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dashchoimbellin-Mongolia",
+      "name": "Dashchoimbellin",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (500 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dashgempilin-Mongolia",
+      "name": "Dashgempilin",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (400 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khuuchin Tuviin Am-Mongolia",
+      "name": "Khuuchin Tuviin Am",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (350 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dambadarjaalin-Mongolia",
+      "name": "Dambadarjaalin",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zeerengiin sum-Mongolia",
+      "name": "Zeerengiin sum",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ugtam tegchinlen-Mongolia",
+      "name": "Ugtam tegchinlen",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Devsenbulgiin khural-Mongolia",
+      "name": "Devsenbulgiin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (300 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Guchin jas-Mongolia",
+      "name": "Guchin jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Doloo zag sum-Mongolia",
+      "name": "Doloo zag sum",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ekhen zagiin khural-Mongolia",
+      "name": "Ekhen zagiin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (200 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bii bulagiin sum-Mongolia",
+      "name": "Bii bulagiin sum",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (150 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zuukhein khural-Mongolia",
+      "name": "Zuukhein khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (150 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Gandanrashdarjaalin-Mongolia",
+      "name": "Gandanrashdarjaalin",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (138 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zoogiin khural-Mongolia",
+      "name": "Zoogiin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (120 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Nariin chingeliin khural-Mongolia",
+      "name": "Nariin chingeliin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (120 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dalai jas-Mongolia",
+      "name": "Dalai jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (117 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khorin jas-Mongolia",
+      "name": "Khorin jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tavin jas-Mongolia",
+      "name": "Tavin jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Shine shavi-Mongolia",
+      "name": "Shine shavi",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Uizenkhai-Mongolia",
+      "name": "Uizenkhai",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tavany jas-Mongolia",
+      "name": "Tavany jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tegshiin jas-Mongolia",
+      "name": "Tegshiin jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khutuliin jas-Mongolia",
+      "name": "Khutuliin jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dashgundedlen-Mongolia",
+      "name": "Dashgundedlen",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dalain eejiin jas-Mongolia",
+      "name": "Dalain eejiin jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Seruun dugan-Mongolia",
+      "name": "Seruun dugan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Yesun zuiliin sum-Mongolia",
+      "name": "Yesun zuiliin sum",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zuun khural-Mongolia",
+      "name": "Zuun khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Uvgun datsan-Mongolia",
+      "name": "Uvgun datsan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Baruun ganjuur-Mongolia",
+      "name": "Baruun ganjuur",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Lamyn mod-Mongolia",
+      "name": "Lamyn mod",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Golyn datsan-Mongolia",
+      "name": "Golyn datsan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Uuldiin shar sum-Mongolia",
+      "name": "Uuldiin shar sum",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (100 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khatgal kharuulyn dugan-Mongolia",
+      "name": "Khatgal kharuulyn dugan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (95 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Urtuu khural-Mongolia",
+      "name": "Urtuu khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (80 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Erengiin khural-Mongolia",
+      "name": "Erengiin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (80 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dechinshadavpeljeelin-Mongolia",
+      "name": "Dechinshadavpeljeelin",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (77 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Darigatyn jas-Mongolia",
+      "name": "Darigatyn jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (75 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Baraatyn jas-Mongolia",
+      "name": "Baraatyn jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (70 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zoogiin jas-Mongolia",
+      "name": "Zoogiin jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (65 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khartstain sum-Mongolia",
+      "name": "Khartstain sum",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (60 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Avrakhyn jas-Mongolia",
+      "name": "Avrakhyn jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (55 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ijirgiin jas-Mongolia",
+      "name": "Ijirgiin jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (55 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khyadgiin khural-Mongolia",
+      "name": "Khyadgiin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (55 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Iveeltiin khural-Mongolia",
+      "name": "Iveeltiin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (55 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bulgiin khuitan-Mongolia",
+      "name": "Bulgiin khuitan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (55 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dugant jas-Mongolia",
+      "name": "Dugant jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (50 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ulaan sum-Mongolia",
+      "name": "Ulaan sum",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (50 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khadatyn urtuu sum-Mongolia",
+      "name": "Khadatyn urtuu sum",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (50 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Naidan datsan-Mongolia",
+      "name": "Naidan datsan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (50 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khalkhyn sum-Mongolia",
+      "name": "Khalkhyn sum",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (49 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Avai eejiin jas-Mongolia",
+      "name": "Avai eejiin jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (45 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khorin khural-Mongolia",
+      "name": "Khorin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (45 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Beliin jas-Mongolia",
+      "name": "Beliin jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (45 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Maaniin khural-Mongolia",
+      "name": "Maaniin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (45 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Talyn khural-Mongolia",
+      "name": "Talyn khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Guyengiin jas-Mongolia",
+      "name": "Guyengiin jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Naimny khural-Mongolia",
+      "name": "Naimny khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tolityn sum-Mongolia",
+      "name": "Tolityn sum",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Gyalaadyn khural-Mongolia",
+      "name": "Gyalaadyn khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Nalikhyn khural-Mongolia",
+      "name": "Nalikhyn khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Suvargana khural-Mongolia",
+      "name": "Suvargana khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bayan Jargallantyn dugan-Mongolia",
+      "name": "Bayan Jargallantyn dugan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (40 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bulag biluunii khural-Mongolia",
+      "name": "Bulag biluunii khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (35 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khalzan Gelengiin jas-Mongolia",
+      "name": "Khalzan Gelengiin jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (35 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Gendlengiin jas-Mongolia",
+      "name": "Gendlengiin jas",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khyaraany dugan-Mongolia",
+      "name": "Khyaraany dugan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ar Bulgiin khural-Mongolia",
+      "name": "Ar Bulgiin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Noyodyn khural-Mongolia",
+      "name": "Noyodyn khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Duganyn khavtgai-Mongolia",
+      "name": "Duganyn khavtgai",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Zagzuugiin khural-Mongolia",
+      "name": "Zagzuugiin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Jasyn denjiin dugan-Mongolia",
+      "name": "Jasyn denjiin dugan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Uvgudiin khuin khural-Mongolia",
+      "name": "Uvgudiin khuin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tsookhoryn khural-Mongolia",
+      "name": "Tsookhoryn khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Doloony khural-Mongolia",
+      "name": "Doloony khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bayangolyn khural-Mongolia",
+      "name": "Bayangolyn khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tsagaan nuuryn khural-Mongolia",
+      "name": "Tsagaan nuuryn khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (30 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tsagaan khadat-Mongolia",
+      "name": "Tsagaan khadat",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (25 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Dugana khural-Mongolia",
+      "name": "Dugana khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (25 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khunjliin dugan-Mongolia",
+      "name": "Khunjliin dugan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (25 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Khavtsgaityn khural-Mongolia",
+      "name": "Khavtsgaityn khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (25 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Kharlagiin khural-Mongolia",
+      "name": "Kharlagiin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (22 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Kholtost nugyn khural-Mongolia",
+      "name": "Kholtost nugyn khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (22 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ovoot tolhoin dugan-Mongolia",
+      "name": "Ovoot tolhoin dugan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Buuruljuutiin khural-Mongolia",
+      "name": "Buuruljuutiin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bukhyn khural-Mongolia",
+      "name": "Bukhyn khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tsookhoryn khural_Tsheet-Mongolia",
+      "name": "Tsookhoryn khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Tengeleg-Mongolia",
+      "name": "Tengeleg",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bayandelgeriin khural-Mongolia",
+      "name": "Bayandelgeriin khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Goyot-Mongolia",
+      "name": "Goyot",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Ikh Jargalantyn dugan-Mongolia",
+      "name": "Ikh Jargalantyn dugan",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Mirkhain khural-Mongolia",
+      "name": "Mirkhain khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Bulnain khural-Mongolia",
+      "name": "Bulnain khural",
+      "country": "Mongolia",
+      "status": "included",
+      "reason": "primary_source_verified",
+      "justification": "DOMM primary survey (20 monks in old temple, lay factor 1.15 per Maiskii 1921 / Pozdneyev 1892)."
+    },
+    {
+      "settlement_key": "Karakorum-Mongolia",
+      "name": "Karakorum",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Karakorum-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Avraga-Mongolia",
+      "name": "Avraga",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Avraga Ord-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Zayayn dood khuree-Mongolia",
+      "name": "Zayayn dood khuree",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Zayayn Deed Khuree-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Tsagaan uulyn khiid-Mongolia",
+      "name": "Tsagaan uulyn khiid",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Coordinates (41.599, 103.150) lie outside mongol_empire_and_qing_mongolia areal mask."
+    },
+    {
+      "settlement_key": "Mandalyn khuree-Mongolia",
+      "name": "Mandalyn khuree",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Coordinates (49.956, 112.574) lie outside mongol_empire_and_qing_mongolia areal mask."
+    },
+    {
+      "settlement_key": "Yalguusny deed khiid-Mongolia",
+      "name": "Yalguusny deed khiid",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Urd khuree-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Tukhumiin khiid-Mongolia",
+      "name": "Tukhumiin khiid",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Gungiin khuree-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Ivdiin khiid-Mongolia",
+      "name": "Ivdiin khiid",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Zuulungiin khuree-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Narangiin khuree-Mongolia",
+      "name": "Narangiin khuree",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Baligiin khuree-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Budarganyn khiid-Mongolia",
+      "name": "Budarganyn khiid",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Shireetiin khiid-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Khuiten Galuutain khuree-Mongolia",
+      "name": "Khuiten Galuutain khuree",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Tegshiin khuree-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Bayngolyn khuree-Mongolia",
+      "name": "Bayngolyn khuree",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Tsagaan burgasny khuree-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Kharganatyn khiid-Mongolia",
+      "name": "Kharganatyn khiid",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Monchaagiin khuree-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Tsorjiin khuree-Mongolia",
+      "name": "Tsorjiin khuree",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Sajaa dorjiin khiid-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Khoshuu khural-Mongolia",
+      "name": "Khoshuu khural",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Khoshuu khiid-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Yundujinbalin-Mongolia",
+      "name": "Yundujinbalin",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Dashtsepelin khiid-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Khuitnii khural-Mongolia",
+      "name": "Khuitnii khural",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Shireetiin khiid-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Teeliin uushkhai-Mongolia",
+      "name": "Teeliin uushkhai",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Sain khaany khuree-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Bayantsagaany khural-Mongolia",
+      "name": "Bayantsagaany khural",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Zayayn Deed Khuree-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Choyannamdagchilen-Mongolia",
+      "name": "Choyannamdagchilen",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Noromchoimpellin khiid-Mongolia within 3.0 km."
+    },
+    {
+      "settlement_key": "Bor burgasny khural-Mongolia",
+      "name": "Bor burgasny khural",
+      "country": "Mongolia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged temporal series into co-located settlement Ikh Khujirtyn khuree-Mongolia within 3.0 km."
+    }
+  ]
+}

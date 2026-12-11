@@ -1,0 +1,8908 @@
+{
+  "Ulaanbaatar-Mongolia": {
+    "name": "Ulaanbaatar",
+    "other_names": [
+      "Улаанбаатар",
+      "Urga"
+    ],
+    "coords": [
+      47.918,
+      106.918
+    ],
+    "country": "Mongolia",
+    "key": "Ulaanbaatar-Mongolia",
+    "region_id": "mng_ulaanbaatar",
+    "region": "mng_ulaanbaatar",
+    "population": {
+      "1918": 50000,
+      "1935": 68000,
+      "1944": 75000,
+      "1956": 118400,
+      "1963": 217800,
+      "1969": 267400,
+      "1979": 402300,
+      "1989": 548400,
+      "2000": 760077,
+      "2010": 1154290,
+      "2020": 1539810,
+      "2025": 1732000
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1639
+  },
+  "Erdenet-Mongolia": {
+    "name": "Erdenet",
+    "other_names": [
+      "Эрдэнэт"
+    ],
+    "coords": [
+      49.028,
+      104.045
+    ],
+    "country": "Mongolia",
+    "key": "Erdenet-Mongolia",
+    "region_id": "mng_orkhon",
+    "region": "mng_orkhon",
+    "population": {
+      "1974": 18000,
+      "1979": 31900,
+      "1989": 56100,
+      "2000": 68310,
+      "2010": 83379,
+      "2020": 100728,
+      "2025": 106800
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1974
+  },
+  "Darkhan-Mongolia": {
+    "name": "Darkhan",
+    "other_names": [
+      "Дархан"
+    ],
+    "coords": [
+      49.487,
+      105.923
+    ],
+    "country": "Mongolia",
+    "key": "Darkhan-Mongolia",
+    "region_id": "mng_selenge",
+    "region": "mng_selenge",
+    "population": {
+      "1961": 11000,
+      "1969": 23300,
+      "1979": 50700,
+      "1989": 85737,
+      "2000": 65791,
+      "2010": 74738,
+      "2020": 85167,
+      "2025": 90500
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1961
+  },
+  "Choir-Mongolia": {
+    "name": "Choir",
+    "other_names": [
+      "Чойр",
+      "Sumber"
+    ],
+    "coords": [
+      46.361,
+      108.361
+    ],
+    "country": "Mongolia",
+    "key": "Choir-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1956": 2500,
+      "1969": 4500,
+      "1979": 7200,
+      "1989": 9500,
+      "2000": 8983,
+      "2010": 9708,
+      "2020": 12300,
+      "2025": 13200
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1956
+  },
+  "Sharyngol-Mongolia": {
+    "name": "Sharyngol",
+    "other_names": [
+      "Шарынгол"
+    ],
+    "coords": [
+      49.5,
+      106.333
+    ],
+    "country": "Mongolia",
+    "key": "Sharyngol-Mongolia",
+    "region_id": "mng_selenge",
+    "region": "mng_selenge",
+    "population": {
+      "1969": 4200,
+      "1979": 6800,
+      "1989": 8900,
+      "2000": 8100,
+      "2010": 7800,
+      "2020": 8200,
+      "2025": 8400
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1965
+  },
+  "Shiveegovi-Mongolia": {
+    "name": "Shiveegovi",
+    "other_names": [
+      "Шивээговь"
+    ],
+    "coords": [
+      47.817,
+      108.3
+    ],
+    "country": "Mongolia",
+    "key": "Shiveegovi-Mongolia",
+    "region_id": "mng_govisumber",
+    "region": "mng_govisumber",
+    "population": {
+      "1969": 1500,
+      "1979": 2200,
+      "1989": 2800,
+      "2000": 2745,
+      "2010": 2875,
+      "2020": 3250,
+      "2025": 3400
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1968
+  },
+  "Kherlen-Mongolia": {
+    "name": "Kherlen",
+    "other_names": [],
+    "coords": [
+      48.1373,
+      114.55294
+    ],
+    "country": "Mongolia",
+    "key": "Kherlen-Mongolia",
+    "region_id": "mng_dornod",
+    "region": "mng_dornod",
+    "population": {
+      "1918": 11081,
+      "1935": 12869,
+      "1944": 13584,
+      "1956": 15729,
+      "1969": 22164,
+      "1979": 28597,
+      "1989": 34317,
+      "2001": 35747,
+      "2005": 36519,
+      "2010": 35351,
+      "2015": 39533,
+      "2020": 43336,
+      "2025": 43884
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Mörön-Mongolia": {
+    "name": "Mörön",
+    "other_names": [
+      "Moeroen",
+      "Moron",
+      "Moron'i hurie",
+      "Moronii Huryee",
+      "Moeron",
+      "Murun"
+    ],
+    "coords": [
+      49.63417,
+      100.1625
+    ],
+    "country": "Mongolia",
+    "key": "Mörön-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 8662,
+      "1935": 10060,
+      "1944": 10618,
+      "1956": 12294,
+      "1969": 17325,
+      "1979": 22354,
+      "1989": 26825,
+      "2001": 27943,
+      "2005": 33927,
+      "2010": 33258,
+      "2015": 37612,
+      "2020": 41404,
+      "2025": 43365
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Arvayheer-Mongolia": {
+    "name": "Arvayheer",
+    "other_names": [
+      "Arvaiheer",
+      "Arvaiheer Sum",
+      "Arvajkhehehr Sum",
+      "Arvajkhehehr",
+      "Arvaikheer"
+    ],
+    "coords": [
+      46.25893,
+      102.77538
+    ],
+    "country": "Mongolia",
+    "key": "Arvayheer-Mongolia",
+    "region_id": "mng_uvurkhangai",
+    "region": "mng_uvurkhangai",
+    "population": {
+      "1918": 5991,
+      "1935": 6957,
+      "1944": 7344,
+      "1956": 8502,
+      "1969": 11981,
+      "1979": 15459,
+      "1989": 18552,
+      "2001": 19324,
+      "2005": 21820,
+      "2010": 23539,
+      "2015": 28944,
+      "2020": 31859,
+      "2025": 35656
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Khovd-Mongolia": {
+    "name": "Khovd",
+    "other_names": [
+      "Chirgalantu",
+      "Dund-Us",
+      "Chzhirgalantu",
+      "Jargalant",
+      "Dzhaghalantu",
+      "Djirgalantu"
+    ],
+    "coords": [
+      48.00556,
+      91.64194
+    ],
+    "country": "Mongolia",
+    "key": "Khovd-Mongolia",
+    "region_id": "mng_khovd",
+    "region": "mng_khovd",
+    "population": {
+      "1918": 7946,
+      "1935": 9228,
+      "1944": 9740,
+      "1956": 11278,
+      "1969": 15893,
+      "1979": 20508,
+      "1989": 24608,
+      "2001": 25634,
+      "2005": 28761,
+      "2010": 24807,
+      "2015": 27216,
+      "2020": 30856,
+      "2025": 34436
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ulaangom-Mongolia": {
+    "name": "Ulaangom",
+    "other_names": [
+      "Ulaanggom",
+      "Ulaan Goom",
+      "ULO",
+      "Ulaangom sumu"
+    ],
+    "coords": [
+      49.98111,
+      92.06667
+    ],
+    "country": "Mongolia",
+    "key": "Ulaangom-Mongolia",
+    "region_id": "mng_uvs",
+    "region": "mng_uvs",
+    "population": {
+      "1918": 7764,
+      "1935": 9017,
+      "1944": 9518,
+      "1956": 11020,
+      "1969": 15528,
+      "1979": 20037,
+      "1989": 24044,
+      "2001": 25046,
+      "2005": 24421,
+      "2010": 24683,
+      "2015": 29457,
+      "2020": 32451,
+      "2025": 34422
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dalandzadgad-Mongolia": {
+    "name": "Dalandzadgad",
+    "other_names": [
+      "DLZ",
+      "Dalan Dzadagad",
+      "Dalanzadgad",
+      "Dalan Dsadagad",
+      "Dalan Tzadagad",
+      "Dalan Tszadagad"
+    ],
+    "coords": [
+      43.57083,
+      104.425
+    ],
+    "country": "Mongolia",
+    "key": "Dalandzadgad-Mongolia",
+    "region_id": "mng_umnugovi",
+    "region": "mng_umnugovi",
+    "population": {
+      "1918": 4382,
+      "1935": 5089,
+      "1944": 5372,
+      "1956": 6219,
+      "1969": 8764,
+      "1979": 11308,
+      "1989": 13570,
+      "2001": 14135,
+      "2005": 17504,
+      "2010": 21903,
+      "2015": 23144,
+      "2020": 27694,
+      "2025": 33891
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Saynshand-Mongolia": {
+    "name": "Saynshand",
+    "other_names": [
+      "Darai Sain Shanda",
+      "Dalai Sain Shanda",
+      "Buyant-Uhaa",
+      "Sain Shanda",
+      "Sainshand",
+      "Dalay Sayn Shanda"
+    ],
+    "coords": [
+      44.88239,
+      110.11631
+    ],
+    "country": "Mongolia",
+    "key": "Saynshand-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1918": 5887,
+      "1935": 6836,
+      "1944": 7215,
+      "1956": 8355,
+      "1969": 11773,
+      "1979": 15191,
+      "1989": 18229,
+      "2001": 18989,
+      "2005": 20111,
+      "2010": 21785,
+      "2015": 24545,
+      "2020": 28096,
+      "2025": 30383
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dzüünkharaa-Mongolia": {
+    "name": "Dzüünkharaa",
+    "other_names": [
+      "Dzun-khara",
+      "Dzüün Hara",
+      "Mandal",
+      "Dzuun Hara",
+      "Dzuunkharaa"
+    ],
+    "coords": [
+      48.63333,
+      106.73333
+    ],
+    "country": "Mongolia",
+    "key": "Dzüünkharaa-Mongolia",
+    "region_id": "mng_selenge",
+    "region": "mng_selenge",
+    "population": {
+      "1918": 7150,
+      "1935": 8303,
+      "1944": 8764,
+      "1956": 10148,
+      "1969": 14300,
+      "1979": 18451,
+      "1989": 22141,
+      "2001": 23063,
+      "2005": 23775,
+      "2010": 23044,
+      "2015": 25886,
+      "2020": 26822,
+      "2025": 26032
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Baruun-Urt-Mongolia": {
+    "name": "Baruun-Urt",
+    "other_names": [
+      "Baruun Urta",
+      "Barun Urt",
+      "Barun Urtas",
+      "Barun-Urt"
+    ],
+    "coords": [
+      46.68056,
+      113.27917
+    ],
+    "country": "Mongolia",
+    "key": "Baruun-Urt-Mongolia",
+    "region_id": "mng_sukhbaatar",
+    "region": "mng_sukhbaatar",
+    "population": {
+      "1918": 4467,
+      "1935": 5187,
+      "1944": 5475,
+      "1956": 6339,
+      "1969": 8933,
+      "1979": 11527,
+      "1989": 13833,
+      "2001": 14408,
+      "2005": 13855,
+      "2010": 15406,
+      "2015": 19171,
+      "2020": 22096,
+      "2025": 25003
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Herlen-Mongolia": {
+    "name": "Herlen",
+    "other_names": [
+      "Kherlen"
+    ],
+    "coords": [
+      47.3,
+      110.56667
+    ],
+    "country": "Mongolia",
+    "key": "Herlen-Mongolia",
+    "region_id": "mng_khentii",
+    "region": "mng_khentii",
+    "population": {
+      "1918": 5277,
+      "1935": 6129,
+      "1944": 6469,
+      "1956": 7490,
+      "1969": 10554,
+      "1979": 13619,
+      "1989": 16343,
+      "2001": 17023,
+      "2005": 17190,
+      "2010": 17732,
+      "2015": 21072,
+      "2020": 23944,
+      "2025": 24807
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Sühbaatar-Mongolia": {
+    "name": "Sühbaatar",
+    "other_names": [
+      "Suhe Baatar",
+      "Suhe Batar",
+      "Sukhbaatar",
+      "Suhbaatar",
+      "Suehbaatar",
+      "Suekhbaatar"
+    ],
+    "coords": [
+      50.23139,
+      106.20778
+    ],
+    "country": "Mongolia",
+    "key": "Sühbaatar-Mongolia",
+    "region_id": "mng_selenge",
+    "region": "mng_selenge",
+    "population": {
+      "1918": 7095,
+      "1935": 8240,
+      "1944": 8697,
+      "1956": 10071,
+      "1969": 14190,
+      "1979": 18309,
+      "1989": 21971,
+      "2001": 22887,
+      "2005": 21529,
+      "2010": 21717,
+      "2015": 23804,
+      "2020": 23895,
+      "2025": 22579
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Erdenebulgan-Mongolia": {
+    "name": "Erdenebulgan",
+    "other_names": [
+      "Tsetserleg",
+      "Cecerleg",
+      "TSZ",
+      "Cecerlegas",
+      "Cehcehrlehg",
+      "Cehcehrlehg khot"
+    ],
+    "coords": [
+      47.4715,
+      101.45737
+    ],
+    "country": "Mongolia",
+    "key": "Erdenebulgan-Mongolia",
+    "region_id": "mng_arkhangai",
+    "region": "mng_arkhangai",
+    "population": {
+      "1918": 5319,
+      "1935": 6178,
+      "1944": 6521,
+      "1956": 7550,
+      "1969": 10639,
+      "1979": 13728,
+      "1989": 16473,
+      "2001": 17160,
+      "2005": 16952,
+      "2010": 17277,
+      "2015": 20463,
+      "2020": 20965,
+      "2025": 20940
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Zamiin Uud-Mongolia": {
+    "name": "Zamiin Uud",
+    "other_names": [
+      "Zamiin-Uud"
+    ],
+    "coords": [
+      43.7193,
+      111.90777
+    ],
+    "country": "Mongolia",
+    "key": "Zamiin Uud-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1918": 1896,
+      "1935": 2203,
+      "1944": 2325,
+      "1956": 2693,
+      "1969": 3793,
+      "1979": 4894,
+      "1989": 5874,
+      "2001": 6118,
+      "2005": 7811,
+      "2010": 12420,
+      "2015": 15281,
+      "2020": 18119,
+      "2025": 17538
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dzuunmod-Mongolia": {
+    "name": "Dzuunmod",
+    "other_names": [
+      "Dzun-modo",
+      "Dzuun Modo",
+      "Zuunmod",
+      "Dzun-mod",
+      "Zun-Mod"
+    ],
+    "coords": [
+      47.70694,
+      106.95278
+    ],
+    "country": "Mongolia",
+    "key": "Dzuunmod-Mongolia",
+    "region_id": "mng_ulaanbaatar",
+    "region": "mng_ulaanbaatar",
+    "population": {
+      "1918": 4462,
+      "1935": 5182,
+      "1944": 5470,
+      "1956": 6333,
+      "1969": 8924,
+      "1979": 11515,
+      "1989": 13818,
+      "2001": 14393,
+      "2005": 13812,
+      "2010": 14134,
+      "2015": 15791,
+      "2020": 16624,
+      "2025": 17352
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Mandal-Mongolia": {
+    "name": "Mandal",
+    "other_names": [
+      "Sayntsagaan Suma",
+      "Saïntsagaan",
+      "Saintsagaan",
+      "Sayntsagaan"
+    ],
+    "coords": [
+      45.75,
+      106.3
+    ],
+    "country": "Mongolia",
+    "key": "Mandal-Mongolia",
+    "region_id": "mng_dundgovi",
+    "region": "mng_dundgovi",
+    "population": {
+      "1918": 4226,
+      "1935": 4908,
+      "1944": 5181,
+      "1956": 5999,
+      "1969": 8453,
+      "1979": 10907,
+      "1989": 13089,
+      "2001": 13634,
+      "2005": 13099,
+      "2010": 11712,
+      "2015": 14527,
+      "2020": 16307,
+      "2025": 17615
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Kharkhorin-Mongolia": {
+    "name": "Kharkhorin",
+    "other_names": [
+      "Хархорин",
+      "Karakorum",
+      "KHR"
+    ],
+    "coords": [
+      47.19245,
+      102.81349
+    ],
+    "country": "Mongolia",
+    "key": "Kharkhorin-Mongolia",
+    "region_id": "mng_uvurkhangai",
+    "region": "mng_uvurkhangai",
+    "population": {
+      "1918": 4480,
+      "1935": 5203,
+      "1944": 5491,
+      "1956": 6359,
+      "1969": 8960,
+      "1979": 11562,
+      "1989": 13874,
+      "2001": 14452,
+      "2005": 13219,
+      "2010": 12469,
+      "2015": 13135,
+      "2020": 13124,
+      "2025": 12686
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Baruunsuu-Mongolia": {
+    "name": "Baruunsuu",
+    "other_names": [
+      "Tsogto Tsetsey Suma",
+      "Tsetsey sumu",
+      "Tsogttsetsii",
+      "Tsetsey",
+      "Tsetsen Sume",
+      "Tsogt-Tsetsey"
+    ],
+    "coords": [
+      43.65595,
+      105.75577
+    ],
+    "country": "Mongolia",
+    "key": "Baruunsuu-Mongolia",
+    "region_id": "mng_umnugovi",
+    "region": "mng_umnugovi",
+    "population": {
+      "1918": 675,
+      "1935": 784,
+      "1944": 827,
+      "1956": 958,
+      "1969": 1350,
+      "1979": 1742,
+      "1989": 2090,
+      "2001": 2177,
+      "2005": 2164,
+      "2010": 3311,
+      "2015": 6653,
+      "2020": 7847,
+      "2025": 10502
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Höshööt-Mongolia": {
+    "name": "Höshööt",
+    "other_names": [
+      "Tsengel Suma",
+      "Tsengel",
+      "Tsengel' somon"
+    ],
+    "coords": [
+      48.94776,
+      89.14358
+    ],
+    "country": "Mongolia",
+    "key": "Höshööt-Mongolia",
+    "region_id": "mng_bayan_ulgii",
+    "region": "mng_bayan_ulgii",
+    "population": {
+      "1918": 2356,
+      "1935": 2735,
+      "1944": 2887,
+      "1956": 3343,
+      "1969": 4711,
+      "1979": 6078,
+      "1989": 7293,
+      "2001": 7598,
+      "2005": 7556,
+      "2010": 7462,
+      "2015": 8408,
+      "2020": 9199,
+      "2025": 9507
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bürenhayrhan-Mongolia": {
+    "name": "Bürenhayrhan",
+    "other_names": [
+      "Bulagan",
+      "Bulagan Somon",
+      "Bulagan gol sumu",
+      "Bulgan",
+      "Bulagan Gol Suma",
+      "Buergenkhe"
+    ],
+    "coords": [
+      46.09237,
+      91.54796
+    ],
+    "country": "Mongolia",
+    "key": "Bürenhayrhan-Mongolia",
+    "region_id": "mng_khovd",
+    "region": "mng_khovd",
+    "population": {
+      "1918": 2793,
+      "1935": 3244,
+      "1944": 3424,
+      "1956": 3964,
+      "1969": 5586,
+      "1979": 7208,
+      "1989": 8650,
+      "2001": 9010,
+      "2005": 8509,
+      "2010": 8861,
+      "2015": 9600,
+      "2020": 10020,
+      "2025": 10094
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ongi-Mongolia": {
+    "name": "Ongi",
+    "other_names": [
+      "Uyanga",
+      "Ongin",
+      "Ongi sumu",
+      "Ongi Suma"
+    ],
+    "coords": [
+      46.46667,
+      102.28333
+    ],
+    "country": "Mongolia",
+    "key": "Ongi-Mongolia",
+    "region_id": "mng_uvurkhangai",
+    "region": "mng_uvurkhangai",
+    "population": {
+      "1918": 2206,
+      "1935": 2562,
+      "1944": 2703,
+      "1956": 3130,
+      "1969": 4412,
+      "1979": 5692,
+      "1989": 6831,
+      "2001": 7115,
+      "2005": 9271,
+      "2010": 8185,
+      "2015": 8840,
+      "2020": 9011,
+      "2025": 8557
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tosontsengel-Mongolia": {
+    "name": "Tosontsengel",
+    "other_names": [
+      "Shumuultayn Huryee",
+      "Shumultuyn-khure",
+      "Shumultuin Khure",
+      "Shumultain khure",
+      "Shumuultayn Hüryee"
+    ],
+    "coords": [
+      48.75667,
+      98.28389
+    ],
+    "country": "Mongolia",
+    "key": "Tosontsengel-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 3175,
+      "1935": 3687,
+      "1944": 3893,
+      "1956": 4507,
+      "1969": 6350,
+      "1979": 8194,
+      "1989": 9833,
+      "2001": 10243,
+      "2005": 5513,
+      "2010": 8109,
+      "2015": 9282,
+      "2020": 9925,
+      "2025": 9983
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ihbulag-Mongolia": {
+    "name": "Ihbulag",
+    "other_names": [
+      "Han bogda sumu",
+      "Han bogda",
+      "Hanbogd",
+      "Haan Bogdo Suma",
+      "Khanbogd"
+    ],
+    "coords": [
+      43.2,
+      107.2
+    ],
+    "country": "Mongolia",
+    "key": "Ihbulag-Mongolia",
+    "region_id": "mng_umnugovi",
+    "region": "mng_umnugovi",
+    "population": {
+      "1918": 776,
+      "1935": 902,
+      "1944": 951,
+      "1956": 1101,
+      "1969": 1552,
+      "1979": 2003,
+      "1989": 2403,
+      "2001": 2503,
+      "2005": 2858,
+      "2010": 3931,
+      "2015": 5379,
+      "2020": 8637,
+      "2025": 9522
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Sayhan-Mongolia": {
+    "name": "Sayhan",
+    "other_names": [
+      "Saikhan District",
+      "Sajkhan Sum",
+      "Sajkhan",
+      "Saikhan"
+    ],
+    "coords": [
+      49.09304,
+      105.55922
+    ],
+    "country": "Mongolia",
+    "key": "Sayhan-Mongolia",
+    "region_id": "mng_selenge",
+    "region": "mng_selenge",
+    "population": {
+      "1918": 2891,
+      "1935": 3358,
+      "1944": 3544,
+      "1956": 4103,
+      "1969": 5782,
+      "1979": 7461,
+      "1989": 8953,
+      "2001": 9326,
+      "2005": 8736,
+      "2010": 8267,
+      "2015": 9309,
+      "2020": 9451,
+      "2025": 9158
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bilüü-Mongolia": {
+    "name": "Bilüü",
+    "other_names": [
+      "Ulaan husu",
+      "Ulaan Husa",
+      "Ulaankhus",
+      "Bilueue",
+      "Ulaan Husa Suma"
+    ],
+    "coords": [
+      49.04372,
+      89.43798
+    ],
+    "country": "Mongolia",
+    "key": "Bilüü-Mongolia",
+    "region_id": "mng_bayan_ulgii",
+    "region": "mng_bayan_ulgii",
+    "population": {
+      "1918": 2647,
+      "1935": 3074,
+      "1944": 3245,
+      "1956": 3757,
+      "1969": 5295,
+      "1979": 6831,
+      "1989": 8198,
+      "2001": 8540,
+      "2005": 8706,
+      "2010": 7678,
+      "2015": 8392,
+      "2020": 8968,
+      "2025": 9185
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Nogoonnuur-Mongolia": {
+    "name": "Nogoonnuur",
+    "other_names": [
+      "Notoonnuur",
+      "Nogon-Nur",
+      "Ногон-Нур"
+    ],
+    "coords": [
+      49.61627,
+      90.24204
+    ],
+    "country": "Mongolia",
+    "key": "Nogoonnuur-Mongolia",
+    "region_id": "mng_bayan_ulgii",
+    "region": "mng_bayan_ulgii",
+    "population": {
+      "1918": 2114,
+      "1935": 2455,
+      "1944": 2591,
+      "1956": 3000,
+      "1969": 4227,
+      "1979": 5454,
+      "1989": 6545,
+      "2001": 6818,
+      "2005": 6316,
+      "2010": 5736,
+      "2015": 7384,
+      "2020": 7830,
+      "2025": 8094
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Rashaant-Mongolia": {
+    "name": "Rashaant",
+    "other_names": [
+      "Delüün",
+      "Hoshog Suma",
+      "Deluun",
+      "Khosak Suma",
+      "Deliin"
+    ],
+    "coords": [
+      47.86587,
+      90.69863
+    ],
+    "country": "Mongolia",
+    "key": "Rashaant-Mongolia",
+    "region_id": "mng_bayan_ulgii",
+    "region": "mng_bayan_ulgii",
+    "population": {
+      "1918": 2401,
+      "1935": 2789,
+      "1944": 2943,
+      "1956": 3408,
+      "1969": 4802,
+      "1979": 6196,
+      "1989": 7436,
+      "2001": 7745,
+      "2005": 7454,
+      "2010": 6111,
+      "2015": 6681,
+      "2020": 7037,
+      "2025": 7059
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Khujirt-Mongolia": {
+    "name": "Khujirt",
+    "other_names": [
+      "HJT",
+      "Khalun Usuni Somon",
+      "Haluun Usanii Suma",
+      "Haluun Usanii",
+      "Hujirtay"
+    ],
+    "coords": [
+      46.89704,
+      102.76903
+    ],
+    "country": "Mongolia",
+    "key": "Khujirt-Mongolia",
+    "region_id": "mng_uvurkhangai",
+    "region": "mng_uvurkhangai",
+    "population": {
+      "1918": 2474,
+      "1935": 2873,
+      "1944": 3033,
+      "1956": 3512,
+      "1969": 4948,
+      "1979": 6385,
+      "1989": 7661,
+      "2001": 7980,
+      "2005": 7036,
+      "2010": 6429,
+      "2015": 6887,
+      "2020": 7137,
+      "2025": 6768
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Mandal_Tuv-Mongolia": {
+    "name": "Mandal",
+    "other_names": [
+      "Bata Sumber Suma",
+      "Batsumber",
+      "Bata Sümber Somon",
+      "Bata Sumber Somon",
+      "Bata Sümber Suma"
+    ],
+    "coords": [
+      48.37062,
+      106.74076
+    ],
+    "country": "Mongolia",
+    "key": "Mandal_Tuv-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 1938,
+      "1935": 2251,
+      "1944": 2376,
+      "1956": 2750,
+      "1969": 3875,
+      "1979": 5001,
+      "1989": 6000,
+      "2001": 6251,
+      "2005": 5999,
+      "2010": 6260,
+      "2015": 6692,
+      "2020": 6801,
+      "2025": 7188
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Chonogol-Mongolia": {
+    "name": "Chonogol",
+    "other_names": [
+      "Yagutszarin-khure",
+      "Yegudzeri'iin hurie",
+      "Chonoyn Gol",
+      "Erdenetsagaan"
+    ],
+    "coords": [
+      45.9,
+      115.36667
+    ],
+    "country": "Mongolia",
+    "key": "Chonogol-Mongolia",
+    "region_id": "mng_sukhbaatar",
+    "region": "mng_sukhbaatar",
+    "population": {
+      "1918": 1965,
+      "1935": 2283,
+      "1944": 2410,
+      "1956": 2790,
+      "1969": 3931,
+      "1979": 5073,
+      "1989": 6087,
+      "2001": 6340,
+      "2005": 6350,
+      "2010": 6475,
+      "2015": 6957,
+      "2020": 7304,
+      "2025": 7639
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Manhan-Mongolia": {
+    "name": "Manhan",
+    "other_names": [
+      "Alag Erdeni",
+      "Alag-Ehrdehneh",
+      "Alag-Erdene",
+      "Alag Erdeni Sume",
+      "Alag Erdeni Suma"
+    ],
+    "coords": [
+      50.12139,
+      100.04306
+    ],
+    "country": "Mongolia",
+    "key": "Manhan-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 927,
+      "1935": 1076,
+      "1944": 1136,
+      "1956": 1315,
+      "1969": 1853,
+      "1979": 2391,
+      "1989": 2869,
+      "2001": 2989,
+      "2005": 2902,
+      "2010": 2797,
+      "2015": 6330,
+      "2020": 7061,
+      "2025": 7234
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayan-Uhaa-Mongolia": {
+    "name": "Bayan-Uhaa",
+    "other_names": [
+      "Ikh-Uul",
+      "Ih-Uul",
+      "Ikhe Ula",
+      "Ihe ula sumu",
+      "Ikhe Ula Sume"
+    ],
+    "coords": [
+      48.71906,
+      98.79181
+    ],
+    "country": "Mongolia",
+    "key": "Bayan-Uhaa-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 2116,
+      "1935": 2457,
+      "1944": 2594,
+      "1956": 3003,
+      "1969": 4231,
+      "1979": 5460,
+      "1989": 6552,
+      "2001": 6825,
+      "2005": 4271,
+      "2010": 5423,
+      "2015": 6059,
+      "2020": 6457,
+      "2025": 6442
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Jargalant-Mongolia": {
+    "name": "Jargalant",
+    "other_names": [
+      "Jirgalantayn Sang",
+      "Dzhargalant",
+      "Chzhirgalantuin-sang",
+      "Джаргалант"
+    ],
+    "coords": [
+      48.52056,
+      105.86833
+    ],
+    "country": "Mongolia",
+    "key": "Jargalant-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 1688,
+      "1935": 1960,
+      "1944": 2069,
+      "1956": 2396,
+      "1969": 3376,
+      "1979": 4356,
+      "1989": 5227,
+      "2001": 5445,
+      "2005": 5152,
+      "2010": 5383,
+      "2015": 5903,
+      "2020": 6151,
+      "2025": 6077
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tooromt-Mongolia": {
+    "name": "Tooromt",
+    "other_names": [
+      "Tesin Suma",
+      "Tes"
+    ],
+    "coords": [
+      50.46667,
+      93.58333
+    ],
+    "country": "Mongolia",
+    "key": "Tooromt-Mongolia",
+    "region_id": "mng_uvs",
+    "region": "mng_uvs",
+    "population": {
+      "1918": 2089,
+      "1935": 2426,
+      "1944": 2561,
+      "1956": 2965,
+      "1969": 4177,
+      "1979": 5391,
+      "1989": 6469,
+      "2001": 6738,
+      "2005": 6015,
+      "2010": 5278,
+      "2015": 5296,
+      "2020": 5373,
+      "2025": 5080
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ihtamir-Mongolia": {
+    "name": "Ihtamir",
+    "other_names": [
+      "Ikh tamir",
+      "Ikh-Tamir",
+      "Ikhtamir Sum",
+      "Ikhtamir",
+      "Ihtamir Sum"
+    ],
+    "coords": [
+      47.48972,
+      100.87955
+    ],
+    "country": "Mongolia",
+    "key": "Ihtamir-Mongolia",
+    "region_id": "mng_arkhangai",
+    "region": "mng_arkhangai",
+    "population": {
+      "1918": 1925,
+      "1935": 2235,
+      "1944": 2359,
+      "1956": 2731,
+      "1969": 3850,
+      "1979": 4967,
+      "1989": 5961,
+      "2001": 6209,
+      "2005": 5627,
+      "2010": 4738,
+      "2015": 5226,
+      "2020": 5367,
+      "2025": 5258
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Öldziyt-Mongolia": {
+    "name": "Öldziyt",
+    "other_names": [
+      "Erdenemandal",
+      "Erdeni Mandel Sumu",
+      "Ehrdehneh-Mandal",
+      "Erdeni Mandal Suma",
+      "Erdeni Mandal Sume"
+    ],
+    "coords": [
+      48.52843,
+      101.37394
+    ],
+    "country": "Mongolia",
+    "key": "Öldziyt-Mongolia",
+    "region_id": "mng_arkhangai",
+    "region": "mng_arkhangai",
+    "population": {
+      "1918": 1858,
+      "1935": 2158,
+      "1944": 2277,
+      "1956": 2637,
+      "1969": 3716,
+      "1979": 4794,
+      "1989": 5754,
+      "2001": 5993,
+      "2005": 5725,
+      "2010": 5168,
+      "2015": 5179,
+      "2020": 5324,
+      "2025": 4996
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Badrah-Mongolia": {
+    "name": "Badrah",
+    "other_names": [
+      "Taralang somon",
+      "Taryaalan Suma",
+      "Taryaalang Suma",
+      "Tarialan"
+    ],
+    "coords": [
+      49.61833,
+      101.98972
+    ],
+    "country": "Mongolia",
+    "key": "Badrah-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 1932,
+      "1935": 2244,
+      "1944": 2368,
+      "1956": 2743,
+      "1969": 3865,
+      "1979": 4987,
+      "1989": 5984,
+      "2001": 6233,
+      "2005": 5813,
+      "2010": 5759,
+      "2015": 5953,
+      "2020": 6441,
+      "2025": 6468
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Urt-Mongolia": {
+    "name": "Urt",
+    "other_names": [
+      "Gurvantes"
+    ],
+    "coords": [
+      43.23245,
+      101.04813
+    ],
+    "country": "Mongolia",
+    "key": "Urt-Mongolia",
+    "region_id": "mng_umnugovi",
+    "region": "mng_umnugovi",
+    "population": {
+      "1918": 1072,
+      "1935": 1245,
+      "1944": 1314,
+      "1956": 1522,
+      "1969": 2145,
+      "1979": 2767,
+      "1989": 3320,
+      "2001": 3458,
+      "2005": 3741,
+      "2010": 4813,
+      "2015": 4535,
+      "2020": 5153,
+      "2025": 6176
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsenher-Mongolia": {
+    "name": "Tsenher",
+    "other_names": [
+      "Tsenher sumu",
+      "Tsenkher",
+      "Tsenkher Somon",
+      "Tsenher Suma"
+    ],
+    "coords": [
+      47.21667,
+      101.75
+    ],
+    "country": "Mongolia",
+    "key": "Tsenher-Mongolia",
+    "region_id": "mng_arkhangai",
+    "region": "mng_arkhangai",
+    "population": {
+      "1918": 1535,
+      "1935": 1783,
+      "1944": 1882,
+      "1956": 2180,
+      "1969": 3071,
+      "1979": 3963,
+      "1989": 4755,
+      "2001": 4954,
+      "2005": 5006,
+      "2010": 4700,
+      "2015": 5169,
+      "2020": 5529,
+      "2025": 5621
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Hongor-Mongolia": {
+    "name": "Hongor",
+    "other_names": [
+      "Khongor",
+      "Хонгор"
+    ],
+    "coords": [
+      49.23012,
+      105.89674
+    ],
+    "country": "Mongolia",
+    "key": "Hongor-Mongolia",
+    "region_id": "mng_selenge",
+    "region": "mng_selenge",
+    "population": {
+      "1918": 1758,
+      "1935": 2041,
+      "1944": 2155,
+      "1956": 2495,
+      "1969": 3516,
+      "1979": 4537,
+      "1989": 5445,
+      "2001": 5671,
+      "2005": 5305,
+      "2010": 5631,
+      "2015": 6154,
+      "2020": 5998,
+      "2025": 5641
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bogd-Mongolia": {
+    "name": "Bogd",
+    "other_names": [
+      "Богд"
+    ],
+    "coords": [
+      44.67024,
+      102.17491
+    ],
+    "country": "Mongolia",
+    "key": "Bogd-Mongolia",
+    "region_id": "mng_uvurkhangai",
+    "region": "mng_uvurkhangai",
+    "population": {
+      "1918": 1929,
+      "1935": 2241,
+      "1944": 2365,
+      "1956": 2739,
+      "1969": 3859,
+      "1979": 4979,
+      "1989": 5976,
+      "2001": 6225,
+      "2005": 5728,
+      "2010": 5117,
+      "2015": 5671,
+      "2020": 6046,
+      "2025": 5510
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Sharga-Mongolia": {
+    "name": "Sharga",
+    "other_names": [
+      "Tsagaan uula",
+      "Tsagaan uula sumu",
+      "Tsagaan-Uul",
+      "Tsagaan Uula Suma"
+    ],
+    "coords": [
+      49.8,
+      98.8
+    ],
+    "country": "Mongolia",
+    "key": "Sharga-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 1781,
+      "1935": 2069,
+      "1944": 2183,
+      "1956": 2528,
+      "1969": 3561,
+      "1979": 4596,
+      "1989": 5515,
+      "2001": 5745,
+      "2005": 4796,
+      "2010": 4833,
+      "2015": 5331,
+      "2020": 5709,
+      "2025": 5814
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Jargalant_BayanUlgii-Mongolia": {
+    "name": "Jargalant",
+    "other_names": [
+      "Bulgan",
+      "Bulagan Suma"
+    ],
+    "coords": [
+      46.9267,
+      91.08782
+    ],
+    "country": "Mongolia",
+    "key": "Jargalant_BayanUlgii-Mongolia",
+    "region_id": "mng_bayan_ulgii",
+    "region": "mng_bayan_ulgii",
+    "population": {
+      "1918": 1800,
+      "1935": 2090,
+      "1944": 2206,
+      "1956": 2554,
+      "1969": 3600,
+      "1979": 4645,
+      "1989": 5574,
+      "2001": 5806,
+      "2005": 5637,
+      "2010": 5193,
+      "2015": 5114,
+      "2020": 5039,
+      "2025": 4381
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Halban-Mongolia": {
+    "name": "Halban",
+    "other_names": [
+      "Tsetserlig somon",
+      "Tsetserleg",
+      "Tsetserlig Suma",
+      "Tsetserlig sumu",
+      "Tsetserlig"
+    ],
+    "coords": [
+      49.52877,
+      97.7409
+    ],
+    "country": "Mongolia",
+    "key": "Halban-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 1824,
+      "1935": 2119,
+      "1944": 2236,
+      "1956": 2590,
+      "1969": 3649,
+      "1979": 4708,
+      "1989": 5650,
+      "2001": 5886,
+      "2005": 4460,
+      "2010": 4337,
+      "2015": 4673,
+      "2020": 4720,
+      "2025": 4507
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dzaamar-Mongolia": {
+    "name": "Dzaamar",
+    "other_names": [
+      "Dzaamar Sum",
+      "Zaamar",
+      "Zaamar District",
+      "Zaamar Sum"
+    ],
+    "coords": [
+      48.20683,
+      104.77421
+    ],
+    "country": "Mongolia",
+    "key": "Dzaamar-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 1890,
+      "1935": 2194,
+      "1944": 2316,
+      "1956": 2682,
+      "1969": 3779,
+      "1979": 4876,
+      "1989": 5852,
+      "2001": 6095,
+      "2005": 5873,
+      "2010": 5383,
+      "2015": 5803,
+      "2020": 6212,
+      "2025": 5958
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dundbürd-Mongolia": {
+    "name": "Dundbürd",
+    "other_names": [
+      "Bata Chorböyn Khid",
+      "Bata Chorboin Khid",
+      "Batnorov",
+      "Bata Norboiin Hiid",
+      "Bata Chorboyn Khid",
+      "Bata Norboyn Khid"
+    ],
+    "coords": [
+      47.9459,
+      111.49784
+    ],
+    "country": "Mongolia",
+    "key": "Dundbürd-Mongolia",
+    "region_id": "mng_khentii",
+    "region": "mng_khentii",
+    "population": {
+      "1918": 897,
+      "1935": 1042,
+      "1944": 1099,
+      "1956": 1273,
+      "1969": 1795,
+      "1979": 2315,
+      "1989": 2779,
+      "2001": 2894,
+      "2005": 2712,
+      "2010": 3945,
+      "2015": 5083,
+      "2020": 5279,
+      "2025": 5400
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Horgo-Mongolia": {
+    "name": "Horgo",
+    "other_names": [
+      "Tariat",
+      "Тарят",
+      "Tarjat"
+    ],
+    "coords": [
+      48.16,
+      99.87556
+    ],
+    "country": "Mongolia",
+    "key": "Horgo-Mongolia",
+    "region_id": "mng_arkhangai",
+    "region": "mng_arkhangai",
+    "population": {
+      "1918": 1758,
+      "1935": 2042,
+      "1944": 2156,
+      "1956": 2496,
+      "1969": 3517,
+      "1979": 4539,
+      "1989": 5446,
+      "2001": 5673,
+      "2005": 5014,
+      "2010": 4707,
+      "2015": 4668,
+      "2020": 4893,
+      "2025": 4791
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Uujim-Mongolia": {
+    "name": "Uujim",
+    "other_names": [
+      "Sagsai",
+      "Sagsay",
+      "Sagsaj",
+      "Sagsaï"
+    ],
+    "coords": [
+      48.9,
+      89.61667
+    ],
+    "country": "Mongolia",
+    "key": "Uujim-Mongolia",
+    "region_id": "mng_bayan_ulgii",
+    "region": "mng_bayan_ulgii",
+    "population": {
+      "1918": 1569,
+      "1935": 1822,
+      "1944": 1923,
+      "1956": 2227,
+      "1969": 3138,
+      "1979": 4049,
+      "1989": 4859,
+      "2001": 5061,
+      "2005": 5205,
+      "2010": 4885,
+      "2015": 5219,
+      "2020": 5500,
+      "2025": 5842
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ulaanhudag-Mongolia": {
+    "name": "Ulaanhudag",
+    "other_names": [
+      "Erdeni Santa",
+      "Erdeni Santu Somon",
+      "Erdeni Santa Suma",
+      "Erdenesant",
+      "Erdeni santu sumu"
+    ],
+    "coords": [
+      47.33333,
+      104.5
+    ],
+    "country": "Mongolia",
+    "key": "Ulaanhudag-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 1772,
+      "1935": 2058,
+      "1944": 2172,
+      "1956": 2515,
+      "1969": 3543,
+      "1979": 4572,
+      "1989": 5487,
+      "2001": 5715,
+      "2005": 4933,
+      "2010": 4425,
+      "2015": 4454,
+      "2020": 4598,
+      "2025": 4355
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Hotont-Mongolia": {
+    "name": "Hotont",
+    "other_names": [
+      "Hotonto",
+      "Hotantu sumu",
+      "Hotontu",
+      "Hotonto Suma",
+      "Khotont"
+    ],
+    "coords": [
+      47.36278,
+      102.46794
+    ],
+    "country": "Mongolia",
+    "key": "Hotont-Mongolia",
+    "region_id": "mng_arkhangai",
+    "region": "mng_arkhangai",
+    "population": {
+      "1918": 1706,
+      "1935": 1981,
+      "1944": 2091,
+      "1956": 2421,
+      "1969": 3410,
+      "1979": 4401,
+      "1989": 5281,
+      "2001": 5501,
+      "2005": 4651,
+      "2010": 4088,
+      "2015": 4223,
+      "2020": 4340,
+      "2025": 4103
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Orgil-Mongolia": {
+    "name": "Orgil",
+    "other_names": [
+      "Ikhe Jirgalantu",
+      "Dzhargalant",
+      "Ikhe Djirgalantu Sume",
+      "Ikhe chzhirgalatu somon",
+      "Jargalant",
+      "Ihe jirgalantu sumu"
+    ],
+    "coords": [
+      48.58722,
+      99.35083
+    ],
+    "country": "Mongolia",
+    "key": "Orgil-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 1516,
+      "1935": 1761,
+      "1944": 1858,
+      "1956": 2152,
+      "1969": 3033,
+      "1979": 3913,
+      "1989": 4695,
+      "2001": 4891,
+      "2005": 4559,
+      "2010": 4425,
+      "2015": 4864,
+      "2020": 5184,
+      "2025": 5046
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ider-Mongolia": {
+    "name": "Ider",
+    "other_names": [
+      "Galt",
+      "Галт"
+    ],
+    "coords": [
+      48.77278,
+      99.87389
+    ],
+    "country": "Mongolia",
+    "key": "Ider-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 1675,
+      "1935": 1945,
+      "1944": 2054,
+      "1956": 2377,
+      "1969": 3349,
+      "1979": 4323,
+      "1989": 5187,
+      "2001": 5403,
+      "2005": 4579,
+      "2010": 4691,
+      "2015": 5209,
+      "2020": 5450,
+      "2025": 5344
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayanhoshuu-Mongolia": {
+    "name": "Bayanhoshuu",
+    "other_names": [
+      "Galuut",
+      "Bayanhushuu"
+    ],
+    "coords": [
+      46.70197,
+      100.1433
+    ],
+    "country": "Mongolia",
+    "key": "Bayanhoshuu-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 1575,
+      "1935": 1830,
+      "1944": 1932,
+      "1956": 2236,
+      "1969": 3151,
+      "1979": 4066,
+      "1989": 4879,
+      "2001": 5082,
+      "2005": 4084,
+      "2010": 3614,
+      "2015": 3769,
+      "2020": 4083,
+      "2025": 4059
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsagaannuur-Mongolia": {
+    "name": "Tsagaannuur",
+    "other_names": [
+      "Ihe tushig tsagaan nūr sumu",
+      "Tsagaan Nuuriin Suma",
+      "Ihe tushig tsagaan nuur",
+      "Ihe tushig tsagaan nur sumu",
+      "Ikhe-Tushig-Tsagan-Nur",
+      "Dzelter",
+      "Tüshig",
+      "Tushig",
+      "Zehltehr"
+    ],
+    "coords": [
+      50.33333,
+      105.05
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaannuur-Mongolia",
+    "region_id": "mng_selenge",
+    "region": "mng_selenge",
+    "population": {
+      "1918": 1459,
+      "1935": 1694,
+      "1944": 1788,
+      "1956": 2071,
+      "1969": 2918,
+      "1979": 3765,
+      "1989": 4518,
+      "2001": 4706,
+      "2005": 4429,
+      "2010": 4240,
+      "2015": 4973,
+      "2020": 5419,
+      "2025": 5390
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsul-Ulaan-Mongolia": {
+    "name": "Tsul-Ulaan",
+    "other_names": [
+      "Bayannuur"
+    ],
+    "coords": [
+      47.83333,
+      104.5
+    ],
+    "country": "Mongolia",
+    "key": "Tsul-Ulaan-Mongolia",
+    "region_id": "mng_bulgan",
+    "region": "mng_bulgan",
+    "population": {
+      "1918": 1466,
+      "1935": 1701,
+      "1944": 1796,
+      "1956": 2080,
+      "1969": 2930,
+      "1979": 3781,
+      "1989": 4538,
+      "2001": 4727,
+      "2005": 4766,
+      "2010": 4250,
+      "2015": 4481,
+      "2020": 4551,
+      "2025": 4673
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Shireet-Mongolia": {
+    "name": "Shireet",
+    "other_names": [
+      "Bain-delger Somon",
+      "Bayan Delger Suma",
+      "Bayandelger",
+      "Bayan delger sumu",
+      "Bain-Del'gir-Somon"
+    ],
+    "coords": [
+      45.72727,
+      112.35563
+    ],
+    "country": "Mongolia",
+    "key": "Shireet-Mongolia",
+    "region_id": "mng_sukhbaatar",
+    "region": "mng_sukhbaatar",
+    "population": {
+      "1918": 1501,
+      "1935": 1742,
+      "1944": 1840,
+      "1956": 2129,
+      "1969": 3001,
+      "1979": 3872,
+      "1989": 4647,
+      "2001": 4840,
+      "2005": 4994,
+      "2010": 4318,
+      "2015": 4786,
+      "2020": 5084,
+      "2025": 4958
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Harhiraa-Mongolia": {
+    "name": "Harhiraa",
+    "other_names": [
+      "Тарялан",
+      "Taryaalang Suma",
+      "Tarjalan",
+      "Tarialan"
+    ],
+    "coords": [
+      49.77849,
+      91.90424
+    ],
+    "country": "Mongolia",
+    "key": "Harhiraa-Mongolia",
+    "region_id": "mng_uvs",
+    "region": "mng_uvs",
+    "population": {
+      "1918": 1657,
+      "1935": 1925,
+      "1944": 2032,
+      "1956": 2353,
+      "1969": 3316,
+      "1979": 4279,
+      "1989": 5134,
+      "2001": 5348,
+      "2005": 5236,
+      "2010": 3954,
+      "2015": 4017,
+      "2020": 4240,
+      "2025": 4272
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bornuur-Mongolia": {
+    "name": "Bornuur",
+    "other_names": [
+      "Борнур",
+      "Bornur"
+    ],
+    "coords": [
+      48.46667,
+      106.26667
+    ],
+    "country": "Mongolia",
+    "key": "Bornuur-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 1311,
+      "1935": 1522,
+      "1944": 1607,
+      "1956": 1861,
+      "1969": 2622,
+      "1979": 3383,
+      "1989": 4060,
+      "2001": 4229,
+      "2005": 4157,
+      "2010": 4465,
+      "2015": 4993,
+      "2020": 4904,
+      "2025": 4672
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Javarthushuu-Mongolia": {
+    "name": "Javarthushuu",
+    "other_names": [
+      "Bayan Ula",
+      "Bayan Uula Suma",
+      "Bayan-Uul",
+      "Bayan Ula Sume",
+      "Bayan Uula Somon",
+      "Bayan ura"
+    ],
+    "coords": [
+      49.15,
+      112.73333
+    ],
+    "country": "Mongolia",
+    "key": "Javarthushuu-Mongolia",
+    "region_id": "mng_dornod",
+    "region": "mng_dornod",
+    "population": {
+      "1918": 1678,
+      "1935": 1948,
+      "1944": 2057,
+      "1956": 2381,
+      "1969": 3355,
+      "1979": 4331,
+      "1989": 5197,
+      "2001": 5413,
+      "2005": 4854,
+      "2010": 4438,
+      "2015": 4823,
+      "2020": 5113,
+      "2025": 5120
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Erdenetsogt-Mongolia": {
+    "name": "Erdenetsogt",
+    "other_names": [
+      "Erdeni Tsogtu",
+      "Erdeni Tsogtu Sume",
+      "Erdeni Tsogto Suma",
+      "Erdeni Tsogtu Somon",
+      "Erdeni tsogtu sumu"
+    ],
+    "coords": [
+      46.41845,
+      100.82239
+    ],
+    "country": "Mongolia",
+    "key": "Erdenetsogt-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 1527,
+      "1935": 1773,
+      "1944": 1873,
+      "1956": 2168,
+      "1969": 3055,
+      "1979": 3942,
+      "1989": 4731,
+      "2001": 4928,
+      "2005": 4146,
+      "2010": 3984,
+      "2015": 4169,
+      "2020": 4356,
+      "2025": 4221
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tögrög-Mongolia": {
+    "name": "Tögrög",
+    "other_names": [
+      "Mankhan",
+      "Manhan",
+      "Manhan sumu",
+      "Mankhan Somon",
+      "Manhan Suma"
+    ],
+    "coords": [
+      47.42414,
+      92.22439
+    ],
+    "country": "Mongolia",
+    "key": "Tögrög-Mongolia",
+    "region_id": "mng_khovd",
+    "region": "mng_khovd",
+    "population": {
+      "1918": 1569,
+      "1935": 1822,
+      "1944": 1922,
+      "1956": 2226,
+      "1969": 3138,
+      "1979": 4048,
+      "1989": 4857,
+      "2001": 5060,
+      "2005": 4173,
+      "2010": 3904,
+      "2015": 4174,
+      "2020": 4446,
+      "2025": 4262
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Altanbulag-Mongolia": {
+    "name": "Altanbulag",
+    "other_names": [
+      "Altan Bulak",
+      "Ch'ia-k'o-t'u",
+      "Altyn-Bulak",
+      "Alton Brok"
+    ],
+    "coords": [
+      50.31556,
+      106.49861
+    ],
+    "country": "Mongolia",
+    "key": "Altanbulag-Mongolia",
+    "region_id": "mng_selenge",
+    "region": "mng_selenge",
+    "population": {
+      "1918": 1126,
+      "1935": 1308,
+      "1944": 1381,
+      "1956": 1598,
+      "1969": 2252,
+      "1979": 2906,
+      "1989": 3487,
+      "2001": 3632,
+      "2005": 3873,
+      "2010": 4479,
+      "2015": 4614,
+      "2020": 4513,
+      "2025": 4220
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayan-Mongolia": {
+    "name": "Bayan",
+    "other_names": [
+      "Burin Togtoho Suma",
+      "Burentogtokh",
+      "Burentogtoh",
+      "Burin Togtahu"
+    ],
+    "coords": [
+      49.43333,
+      99.6
+    ],
+    "country": "Mongolia",
+    "key": "Bayan-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 1598,
+      "1935": 1856,
+      "1944": 1959,
+      "1956": 2269,
+      "1969": 3197,
+      "1979": 4125,
+      "1989": 4949,
+      "2001": 5155,
+      "2005": 4295,
+      "2010": 3931,
+      "2015": 4425,
+      "2020": 4691,
+      "2025": 4551
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Naranbulag-Mongolia": {
+    "name": "Naranbulag",
+    "other_names": [
+      "Naran-Bulak",
+      "Наран-Булак"
+    ],
+    "coords": [
+      49.36667,
+      92.56667
+    ],
+    "country": "Mongolia",
+    "key": "Naranbulag-Mongolia",
+    "region_id": "mng_uvs",
+    "region": "mng_uvs",
+    "population": {
+      "1918": 1506,
+      "1935": 1750,
+      "1944": 1847,
+      "1956": 2138,
+      "1969": 3012,
+      "1979": 3888,
+      "1989": 4665,
+      "2001": 4859,
+      "2005": 4964,
+      "2010": 4563,
+      "2015": 4256,
+      "2020": 4562,
+      "2025": 4553
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tolbo-Mongolia": {
+    "name": "Tolbo",
+    "other_names": [
+      "Tolbo-Nur",
+      "Tolbo Nuur Hoshuun",
+      "Tolbo Nuur Suma",
+      "Tolbo nuur hoshu"
+    ],
+    "coords": [
+      48.41667,
+      90.28333
+    ],
+    "country": "Mongolia",
+    "key": "Tolbo-Mongolia",
+    "region_id": "mng_bayan_ulgii",
+    "region": "mng_bayan_ulgii",
+    "population": {
+      "1918": 1516,
+      "1935": 1760,
+      "1944": 1858,
+      "1956": 2152,
+      "1969": 3032,
+      "1979": 3913,
+      "1989": 4696,
+      "2001": 4891,
+      "2005": 4448,
+      "2010": 3932,
+      "2015": 4161,
+      "2020": 4434,
+      "2025": 4657
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Delgerhaan-Mongolia": {
+    "name": "Delgerhaan",
+    "other_names": [
+      "Shamar",
+      "Shamor",
+      "Shaamar",
+      "Дэлгэрхан",
+      "Dehlgehrkhan"
+    ],
+    "coords": [
+      50.08578,
+      106.18578
+    ],
+    "country": "Mongolia",
+    "key": "Delgerhaan-Mongolia",
+    "region_id": "mng_selenge",
+    "region": "mng_selenge",
+    "population": {
+      "1918": 1398,
+      "1935": 1624,
+      "1944": 1714,
+      "1956": 1984,
+      "1969": 2796,
+      "1979": 3608,
+      "1989": 4330,
+      "2001": 4510,
+      "2005": 3821,
+      "2010": 3767,
+      "2015": 3819,
+      "2020": 3897,
+      "2025": 3728
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Jargalant_Arkhangai-Mongolia": {
+    "name": "Jargalant",
+    "other_names": [
+      "Tamiriin Hüryee",
+      "Tamiriin Huryee",
+      "Tamiriin Khure",
+      "Battsengel"
+    ],
+    "coords": [
+      47.79309,
+      101.97235
+    ],
+    "country": "Mongolia",
+    "key": "Jargalant_Arkhangai-Mongolia",
+    "region_id": "mng_arkhangai",
+    "region": "mng_arkhangai",
+    "population": {
+      "1918": 1487,
+      "1935": 1727,
+      "1944": 1823,
+      "1956": 2112,
+      "1969": 2976,
+      "1979": 3839,
+      "1989": 4607,
+      "2001": 4799,
+      "2005": 4273,
+      "2010": 4021,
+      "2015": 4541,
+      "2020": 4551,
+      "2025": 4432
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Sört-Mongolia": {
+    "name": "Sört",
+    "other_names": [
+      "Khangal",
+      "Hangal",
+      "Hangal Suma",
+      "Khangal Somon",
+      "Hangal sumu"
+    ],
+    "coords": [
+      49.31751,
+      104.38196
+    ],
+    "country": "Mongolia",
+    "key": "Sört-Mongolia",
+    "region_id": "mng_bulgan",
+    "region": "mng_bulgan",
+    "population": {
+      "1918": 1256,
+      "1935": 1458,
+      "1944": 1539,
+      "1956": 1782,
+      "1969": 2511,
+      "1979": 3240,
+      "1989": 3888,
+      "2001": 4050,
+      "2005": 3928,
+      "2010": 3862,
+      "2015": 4162,
+      "2020": 4143,
+      "2025": 4047
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Hüremt-Mongolia": {
+    "name": "Hüremt",
+    "other_names": [
+      "Targat",
+      "Targata Suma",
+      "Targatu",
+      "Targata",
+      "Taragt"
+    ],
+    "coords": [
+      46.30241,
+      102.44554
+    ],
+    "country": "Mongolia",
+    "key": "Hüremt-Mongolia",
+    "region_id": "mng_uvurkhangai",
+    "region": "mng_uvurkhangai",
+    "population": {
+      "1918": 1470,
+      "1935": 1706,
+      "1944": 1801,
+      "1956": 2085,
+      "1969": 2938,
+      "1979": 3792,
+      "1989": 4550,
+      "2001": 4739,
+      "2005": 3814,
+      "2010": 3077,
+      "2015": 3358,
+      "2020": 3349,
+      "2025": 3273
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Mandal_Khuvsgul-Mongolia": {
+    "name": "Mandal",
+    "other_names": [
+      "Ara bulag sumu",
+      "Ar-Bulak",
+      "Ara-Bulag",
+      "Ara Bulag Suma",
+      "Ara Buluk Sume",
+      "Arbulag"
+    ],
+    "coords": [
+      49.9,
+      99.43333
+    ],
+    "country": "Mongolia",
+    "key": "Mandal_Khuvsgul-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 1480,
+      "1935": 1720,
+      "1944": 1815,
+      "1956": 2101,
+      "1969": 2961,
+      "1979": 3821,
+      "1989": 4585,
+      "2001": 4776,
+      "2005": 4167,
+      "2010": 3844,
+      "2015": 4180,
+      "2020": 4317,
+      "2025": 4261
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsengel-Mongolia": {
+    "name": "Tsengel",
+    "other_names": [
+      "Tosontsengel",
+      "Toson-Cehngehl",
+      "Toson-tsengel somon",
+      "Toson Tsengel Suma",
+      "Toson tsengel sumu"
+    ],
+    "coords": [
+      49.47833,
+      100.88944
+    ],
+    "country": "Mongolia",
+    "key": "Tsengel-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 1307,
+      "1935": 1519,
+      "1944": 1603,
+      "1956": 1856,
+      "1969": 2615,
+      "1979": 3374,
+      "1989": 4050,
+      "2001": 4218,
+      "2005": 3592,
+      "2010": 3927,
+      "2015": 4211,
+      "2020": 4573,
+      "2025": 4447
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Erdenet_Khuvsgul-Mongolia": {
+    "name": "Erdenet",
+    "other_names": [
+      "Shineh-Idehr",
+      "Shine-Ider",
+      "Шинэ-Идэр"
+    ],
+    "coords": [
+      48.94877,
+      99.53665
+    ],
+    "country": "Mongolia",
+    "key": "Erdenet_Khuvsgul-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1979": 3442,
+      "1989": 4130,
+      "2001": 4302,
+      "2005": 3714,
+      "2010": 3319,
+      "2015": 3108,
+      "2020": 3073,
+      "2025": 2965
+    },
+    "sources": [
+      "JADE"
+    ],
+    "foundation_year": 1974
+  },
+  "Bulag-Mongolia": {
+    "name": "Bulag",
+    "other_names": [
+      "Тунэл",
+      "Tunel",
+      "Tünel",
+      "Tunehl"
+    ],
+    "coords": [
+      49.85946,
+      100.62687
+    ],
+    "country": "Mongolia",
+    "key": "Bulag-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 1089,
+      "1935": 1265,
+      "1944": 1335,
+      "1956": 1546,
+      "1969": 2178,
+      "1979": 2811,
+      "1989": 3373,
+      "2001": 3513,
+      "2005": 3173,
+      "2010": 3074,
+      "2015": 3761,
+      "2020": 4137,
+      "2025": 4167
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayansayr-Mongolia": {
+    "name": "Bayansayr",
+    "other_names": [
+      "Baatsagaan",
+      "Tsagaan Gol Suma",
+      "Tsagan gol Somon",
+      "Tsagan Gol"
+    ],
+    "coords": [
+      45.55529,
+      99.43314
+    ],
+    "country": "Mongolia",
+    "key": "Bayansayr-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 1429,
+      "1935": 1659,
+      "1944": 1751,
+      "1956": 2028,
+      "1969": 2858,
+      "1979": 3686,
+      "1989": 4424,
+      "2001": 4609,
+      "2005": 3548,
+      "2010": 3313,
+      "2015": 3305,
+      "2020": 3460,
+      "2025": 3182
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayan_Arkhangai-Mongolia": {
+    "name": "Bayan",
+    "other_names": [
+      "Hashiyantu sumu",
+      "Khashaat",
+      "Hashaat",
+      "Hashiatu",
+      "Hashaata Suma"
+    ],
+    "coords": [
+      47.45,
+      103.15
+    ],
+    "country": "Mongolia",
+    "key": "Bayan_Arkhangai-Mongolia",
+    "region_id": "mng_arkhangai",
+    "region": "mng_arkhangai",
+    "population": {
+      "1918": 1283,
+      "1935": 1489,
+      "1944": 1572,
+      "1956": 1820,
+      "1969": 2565,
+      "1979": 3309,
+      "1989": 3972,
+      "2001": 4137,
+      "2005": 3435,
+      "2010": 2998,
+      "2015": 3071,
+      "2020": 3056,
+      "2025": 2823
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tahilt-Mongolia": {
+    "name": "Tahilt",
+    "other_names": [
+      "Tsogtu Sumu",
+      "Tsogt",
+      "Tsogtu Somon",
+      "Tsogto Suma",
+      "Tsogtu"
+    ],
+    "coords": [
+      45.3466,
+      96.6457
+    ],
+    "country": "Mongolia",
+    "key": "Tahilt-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 1427,
+      "1935": 1657,
+      "1944": 1749,
+      "1956": 2025,
+      "1969": 2854,
+      "1979": 3682,
+      "1989": 4419,
+      "2001": 4603,
+      "2005": 4266,
+      "2010": 3727,
+      "2015": 3690,
+      "2020": 3774,
+      "2025": 3478
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Chihertey-Mongolia": {
+    "name": "Chihertey",
+    "other_names": [
+      "Altaj",
+      "Altay",
+      "Altai",
+      "Altaï"
+    ],
+    "coords": [
+      48.30272,
+      89.51557
+    ],
+    "country": "Mongolia",
+    "key": "Chihertey-Mongolia",
+    "region_id": "mng_bayan_ulgii",
+    "region": "mng_bayan_ulgii",
+    "population": {
+      "1918": 1190,
+      "1935": 1382,
+      "1944": 1459,
+      "1956": 1688,
+      "1969": 2379,
+      "1979": 3070,
+      "1989": 3684,
+      "2001": 3838,
+      "2005": 3644,
+      "2010": 3461,
+      "2015": 3904,
+      "2020": 4099,
+      "2025": 4127
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tögöl-Mongolia": {
+    "name": "Tögöl",
+    "other_names": [
+      "Togol",
+      "Ulaan Uula sumu",
+      "Ulaan Uula Suma",
+      "Ulaan-Uul",
+      "Toegoel"
+    ],
+    "coords": [
+      50.68333,
+      99.23333
+    ],
+    "country": "Mongolia",
+    "key": "Tögöl-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 1101,
+      "1935": 1279,
+      "1944": 1350,
+      "1956": 1563,
+      "1969": 2202,
+      "1979": 2842,
+      "1989": 3411,
+      "2001": 3553,
+      "2005": 3495,
+      "2010": 3642,
+      "2015": 4045,
+      "2020": 4096,
+      "2025": 4110
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsagaan-Ovoo-Mongolia": {
+    "name": "Tsagaan-Ovoo",
+    "other_names": [
+      "Narin Teli Sume",
+      "Narin del' Somon",
+      "Nariinteel",
+      "Narin teeli",
+      "Nariin Teeli Suma"
+    ],
+    "coords": [
+      45.96404,
+      101.45977
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaan-Ovoo-Mongolia",
+    "region_id": "mng_uvurkhangai",
+    "region": "mng_uvurkhangai",
+    "population": {
+      "1918": 1392,
+      "1935": 1617,
+      "1944": 1707,
+      "1956": 1976,
+      "1969": 2786,
+      "1979": 3594,
+      "1989": 4313,
+      "2001": 4493,
+      "2005": 3836,
+      "2010": 3562,
+      "2015": 3770,
+      "2020": 3785,
+      "2025": 3347
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bugat-Mongolia": {
+    "name": "Bugat",
+    "other_names": [],
+    "coords": [
+      48.95114,
+      90.01966
+    ],
+    "country": "Mongolia",
+    "key": "Bugat-Mongolia",
+    "region_id": "mng_bayan_ulgii",
+    "region": "mng_bayan_ulgii",
+    "population": {
+      "1918": 1091,
+      "1935": 1267,
+      "1944": 1337,
+      "1956": 1549,
+      "1969": 2182,
+      "1979": 2815,
+      "1989": 3378,
+      "2001": 3519,
+      "2005": 3513,
+      "2010": 3333,
+      "2015": 3602,
+      "2020": 3937,
+      "2025": 4289
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Jargalant_Bayankhongor-Mongolia": {
+    "name": "Jargalant",
+    "other_names": [],
+    "coords": [
+      47.15,
+      99.63333
+    ],
+    "country": "Mongolia",
+    "key": "Jargalant_Bayankhongor-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 1216,
+      "1935": 1412,
+      "1944": 1490,
+      "1956": 1726,
+      "1969": 2432,
+      "1979": 3137,
+      "1989": 3765,
+      "2001": 3922,
+      "2005": 3060,
+      "2010": 2616,
+      "2015": 2606,
+      "2020": 2698,
+      "2025": 2595
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ihsüüj-Mongolia": {
+    "name": "Ihsüüj",
+    "other_names": [
+      "Bayanchandmanĭ",
+      "Bayanchandmani"
+    ],
+    "coords": [
+      48.2257,
+      106.29152
+    ],
+    "country": "Mongolia",
+    "key": "Ihsüüj-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 1066,
+      "1935": 1238,
+      "1944": 1306,
+      "1956": 1513,
+      "1969": 2132,
+      "1979": 2751,
+      "1989": 3301,
+      "2001": 3438,
+      "2005": 3309,
+      "2010": 3573,
+      "2015": 4286,
+      "2020": 4442,
+      "2025": 4361
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Aldar-Mongolia": {
+    "name": "Aldar",
+    "other_names": [
+      "Aldar Haan Suma",
+      "Aldarhaan",
+      "A-lo-te-erh",
+      "Aldarkhaan",
+      "Aldar han",
+      "Aldar Khan Somon"
+    ],
+    "coords": [
+      47.64226,
+      96.53687
+    ],
+    "country": "Mongolia",
+    "key": "Aldar-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 1226,
+      "1935": 1424,
+      "1944": 1503,
+      "1956": 1741,
+      "1969": 2453,
+      "1979": 3165,
+      "1989": 3798,
+      "2001": 3956,
+      "2005": 3355,
+      "2010": 2639,
+      "2015": 2567,
+      "2020": 2828,
+      "2025": 2773
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Orhontuul-Mongolia": {
+    "name": "Orhontuul",
+    "other_names": [
+      "Deedu orhon",
+      "Dedu-Orkhon-Sumu",
+      "Orhon Tuula Suma",
+      "Dedu orhon sumu",
+      "Orkhontuul",
+      "Deede Orhon Suma"
+    ],
+    "coords": [
+      48.94972,
+      104.97583
+    ],
+    "country": "Mongolia",
+    "key": "Orhontuul-Mongolia",
+    "region_id": "mng_selenge",
+    "region": "mng_selenge",
+    "population": {
+      "1918": 1235,
+      "1935": 1434,
+      "1944": 1513,
+      "1956": 1752,
+      "1969": 2469,
+      "1979": 3186,
+      "1989": 3823,
+      "2001": 3982,
+      "2005": 3350,
+      "2010": 3068,
+      "2015": 3485,
+      "2020": 3610,
+      "2025": 3437
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Jargalant_Arkhangai_North-Mongolia": {
+    "name": "Jargalant",
+    "other_names": [
+      "Chuluut",
+      "Chulutuin khid",
+      "Chuluutayn Hiid",
+      "Tsuretoin-fure"
+    ],
+    "coords": [
+      47.53333,
+      100.21667
+    ],
+    "country": "Mongolia",
+    "key": "Jargalant_Arkhangai_North-Mongolia",
+    "region_id": "mng_arkhangai",
+    "region": "mng_arkhangai",
+    "population": {
+      "1918": 1188,
+      "1935": 1380,
+      "1944": 1456,
+      "1956": 1686,
+      "1969": 2377,
+      "1979": 3067,
+      "1989": 3679,
+      "2001": 3833,
+      "2005": 3847,
+      "2010": 3436,
+      "2015": 3848,
+      "2020": 4034,
+      "2025": 3933
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ih-Uul Sum-Mongolia": {
+    "name": "Ih-Uul Sum",
+    "other_names": [
+      "Ikh-Uul",
+      "Ih-Uul",
+      "Ikh-Uul District",
+      "Ikh-Uul Sum"
+    ],
+    "coords": [
+      49.50917,
+      101.43847
+    ],
+    "country": "Mongolia",
+    "key": "Ih-Uul Sum-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 1321,
+      "1935": 1533,
+      "1944": 1619,
+      "1956": 1875,
+      "1969": 2641,
+      "1979": 3408,
+      "1989": 4090,
+      "2001": 4260,
+      "2005": 4188,
+      "2010": 4103,
+      "2015": 4336,
+      "2020": 4475,
+      "2025": 4455
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Onon-Mongolia": {
+    "name": "Onon",
+    "other_names": [
+      "Bindur'ya sumu",
+      "Bindur somon",
+      "Bindiryaa",
+      "Bindiryaa Suma",
+      "Binder"
+    ],
+    "coords": [
+      48.61667,
+      110.6
+    ],
+    "country": "Mongolia",
+    "key": "Onon-Mongolia",
+    "region_id": "mng_khentii",
+    "region": "mng_khentii",
+    "population": {
+      "1918": 1100,
+      "1935": 1277,
+      "1944": 1348,
+      "1956": 1561,
+      "1969": 2200,
+      "1979": 2839,
+      "1989": 3407,
+      "2001": 3549,
+      "2005": 3323,
+      "2010": 3304,
+      "2015": 3735,
+      "2020": 3785,
+      "2025": 3872
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Buyant-Mongolia": {
+    "name": "Buyant",
+    "other_names": [
+      "Buyantu tsagaan gol",
+      "Buyanta Tsagaan Gol Suma",
+      "Buutsagaan",
+      "Buyantu Tsagan Gol Somon",
+      "Buyantu Tsagan gol Sumu"
+    ],
+    "coords": [
+      46.1664,
+      98.69173
+    ],
+    "country": "Mongolia",
+    "key": "Buyant-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 1329,
+      "1935": 1544,
+      "1944": 1629,
+      "1956": 1886,
+      "1969": 2658,
+      "1979": 3430,
+      "1989": 4116,
+      "2001": 4287,
+      "2005": 3332,
+      "2010": 3404,
+      "2015": 3717,
+      "2020": 3849,
+      "2025": 3760
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Hüremt_Bulgan-Mongolia": {
+    "name": "Hüremt",
+    "other_names": [
+      "Huremt",
+      "Hueremt",
+      "Sajkhan",
+      "Saikhan"
+    ],
+    "coords": [
+      48.66306,
+      102.62278
+    ],
+    "country": "Mongolia",
+    "key": "Hüremt_Bulgan-Mongolia",
+    "region_id": "mng_bulgan",
+    "region": "mng_bulgan",
+    "population": {
+      "1918": 1281,
+      "1935": 1488,
+      "1944": 1571,
+      "1956": 1819,
+      "1969": 2563,
+      "1979": 3307,
+      "1989": 3968,
+      "2001": 4134,
+      "2005": 3657,
+      "2010": 3460,
+      "2015": 3647,
+      "2020": 3633,
+      "2025": 3368
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Mayhan-Mongolia": {
+    "name": "Mayhan",
+    "other_names": [
+      "Santa Suma",
+      "Sant",
+      "Santo",
+      "Santu Somon",
+      "Santu"
+    ],
+    "coords": [
+      46.09121,
+      103.83951
+    ],
+    "country": "Mongolia",
+    "key": "Mayhan-Mongolia",
+    "region_id": "mng_uvurkhangai",
+    "region": "mng_uvurkhangai",
+    "population": {
+      "1918": 1194,
+      "1935": 1387,
+      "1944": 1464,
+      "1956": 1695,
+      "1969": 2388,
+      "1979": 3081,
+      "1989": 3697,
+      "2001": 3852,
+      "2005": 3412,
+      "2010": 3033,
+      "2015": 3405,
+      "2020": 3370,
+      "2025": 3014
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Baruunturuun-Mongolia": {
+    "name": "Baruunturuun",
+    "other_names": [
+      "Barun-Turun",
+      "Turun somon",
+      "Turun",
+      "Turin Golin Sume"
+    ],
+    "coords": [
+      49.65963,
+      94.40414
+    ],
+    "country": "Mongolia",
+    "key": "Baruunturuun-Mongolia",
+    "region_id": "mng_uvs",
+    "region": "mng_uvs",
+    "population": {
+      "1918": 1301,
+      "1935": 1510,
+      "1944": 1594,
+      "1956": 1847,
+      "1969": 2602,
+      "1979": 3357,
+      "1989": 4028,
+      "2001": 4197,
+      "2005": 2967,
+      "2010": 2845,
+      "2015": 2678,
+      "2020": 2854,
+      "2025": 2806
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Uulbayan-Mongolia": {
+    "name": "Uulbayan",
+    "other_names": [],
+    "coords": [
+      46.48333,
+      113.35
+    ],
+    "country": "Mongolia",
+    "key": "Uulbayan-Mongolia",
+    "region_id": "mng_sukhbaatar",
+    "region": "mng_sukhbaatar",
+    "population": {
+      "1918": 1251,
+      "1935": 1452,
+      "1944": 1534,
+      "1956": 1775,
+      "1969": 2502,
+      "1979": 3228,
+      "1989": 3874,
+      "2001": 4035,
+      "2005": 3818,
+      "2010": 2751,
+      "2015": 2880,
+      "2020": 3007,
+      "2025": 2776
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsagaan-Owoo-Mongolia": {
+    "name": "Tsagaan-Owoo",
+    "other_names": [
+      "Höövör",
+      "Tsagaan-Ovoo",
+      "Hoovor"
+    ],
+    "coords": [
+      48.4,
+      113.43333
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaan-Owoo-Mongolia",
+    "region_id": "mng_dornod",
+    "region": "mng_dornod",
+    "population": {
+      "1918": 1120,
+      "1935": 1301,
+      "1944": 1373,
+      "1956": 1590,
+      "1969": 2240,
+      "1979": 2891,
+      "1989": 3469,
+      "2001": 3613,
+      "2005": 3363,
+      "2010": 3485,
+      "2015": 3510,
+      "2020": 3803,
+      "2025": 4010
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Mardzad-Mongolia": {
+    "name": "Mardzad",
+    "other_names": [
+      "Hayrhan Dulaan Suma",
+      "Hairuhan-doran",
+      "Khairkhandulaan",
+      "Dulaan Hayrhan Suma",
+      "Dulan Khairkhan Somon",
+      "Dulan Khayrkhan somon"
+    ],
+    "coords": [
+      45.95,
+      102.05
+    ],
+    "country": "Mongolia",
+    "key": "Mardzad-Mongolia",
+    "region_id": "mng_uvurkhangai",
+    "region": "mng_uvurkhangai",
+    "population": {
+      "1918": 1271,
+      "1935": 1476,
+      "1944": 1558,
+      "1956": 1804,
+      "1969": 2543,
+      "1979": 3280,
+      "1989": 3936,
+      "2001": 4101,
+      "2005": 3357,
+      "2010": 3289,
+      "2015": 3480,
+      "2020": 3638,
+      "2025": 3427
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Arhust-Mongolia": {
+    "name": "Arhust",
+    "other_names": [
+      "Erdene",
+      "Erdeni Sumny Horshoo"
+    ],
+    "coords": [
+      47.79425,
+      107.88334
+    ],
+    "country": "Mongolia",
+    "key": "Arhust-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 1032,
+      "1935": 1198,
+      "1944": 1265,
+      "1956": 1465,
+      "1969": 2065,
+      "1979": 2663,
+      "1989": 3196,
+      "2001": 3330,
+      "2005": 3272,
+      "2010": 3468,
+      "2015": 3794,
+      "2020": 3906,
+      "2025": 3648
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Jargalant_Orkhon-Mongolia": {
+    "name": "Jargalant",
+    "other_names": [],
+    "coords": [
+      49.05666,
+      104.4017
+    ],
+    "country": "Mongolia",
+    "key": "Jargalant_Orkhon-Mongolia",
+    "region_id": "mng_orkhon",
+    "region": "mng_orkhon",
+    "population": {
+      "1918": 1015,
+      "1935": 1179,
+      "1944": 1244,
+      "1956": 1441,
+      "1969": 2031,
+      "1979": 2620,
+      "1989": 3145,
+      "2001": 3276,
+      "2005": 2623,
+      "2010": 2787,
+      "2015": 3714,
+      "2020": 3261,
+      "2025": 3096
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayantsagaan-Mongolia": {
+    "name": "Bayantsagaan",
+    "other_names": [
+      "Bayantsagaan Sum",
+      "Bajancagaan Sum",
+      "Bajancagaan",
+      "Bayantsagaan District"
+    ],
+    "coords": [
+      45.01142,
+      98.92828
+    ],
+    "country": "Mongolia",
+    "key": "Bayantsagaan-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 1168,
+      "1935": 1356,
+      "1944": 1431,
+      "1956": 1658,
+      "1969": 2335,
+      "1979": 3014,
+      "1989": 3616,
+      "2001": 3767,
+      "2005": 3334,
+      "2010": 3077,
+      "2015": 3262,
+      "2020": 3424,
+      "2025": 3265
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayanhoshuu_Khovd-Mongolia": {
+    "name": "Bayanhoshuu",
+    "other_names": [
+      "Mingat Suma",
+      "Мянгад",
+      "Myangad",
+      "Mjangad",
+      "Bayanhushuu"
+    ],
+    "coords": [
+      48.23333,
+      91.91667
+    ],
+    "country": "Mongolia",
+    "key": "Bayanhoshuu_Khovd-Mongolia",
+    "region_id": "mng_khovd",
+    "region": "mng_khovd",
+    "population": {
+      "1918": 1132,
+      "1935": 1314,
+      "1944": 1387,
+      "1956": 1606,
+      "1969": 2264,
+      "1979": 2922,
+      "1989": 3505,
+      "2001": 3651,
+      "2005": 3082,
+      "2010": 3119,
+      "2015": 3319,
+      "2020": 3478,
+      "2025": 3544
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ongon-Mongolia": {
+    "name": "Ongon",
+    "other_names": [
+      "Buridu",
+      "Buride Suma",
+      "Buridu Somon",
+      "Buridu sumu",
+      "Burd"
+    ],
+    "coords": [
+      46.98259,
+      103.78389
+    ],
+    "country": "Mongolia",
+    "key": "Ongon-Mongolia",
+    "region_id": "mng_uvurkhangai",
+    "region": "mng_uvurkhangai",
+    "population": {
+      "1918": 1161,
+      "1935": 1349,
+      "1944": 1424,
+      "1956": 1649,
+      "1969": 2323,
+      "1979": 2998,
+      "1989": 3598,
+      "2001": 3747,
+      "2005": 3056,
+      "2010": 2700,
+      "2015": 2758,
+      "2020": 2818,
+      "2025": 2542
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayanlig-Mongolia": {
+    "name": "Bayanlig",
+    "other_names": [
+      "Bayanlig Sum",
+      "Bajanlig",
+      "Bayanlig District",
+      "Bajanlig Sum"
+    ],
+    "coords": [
+      44.54191,
+      100.82788
+    ],
+    "country": "Mongolia",
+    "key": "Bayanlig-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 1075,
+      "1935": 1248,
+      "1944": 1317,
+      "1956": 1526,
+      "1969": 2150,
+      "1979": 2774,
+      "1989": 3329,
+      "2001": 3467,
+      "2005": 2959,
+      "2010": 3009,
+      "2015": 3357,
+      "2020": 3557,
+      "2025": 3401
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Havirga-Mongolia": {
+    "name": "Havirga",
+    "other_names": [
+      "Ongon",
+      "Eleste",
+      "Elesete",
+      "Eleste Somon"
+    ],
+    "coords": [
+      45.66667,
+      113.08333
+    ],
+    "country": "Mongolia",
+    "key": "Havirga-Mongolia",
+    "region_id": "mng_sukhbaatar",
+    "region": "mng_sukhbaatar",
+    "population": {
+      "1918": 1214,
+      "1935": 1410,
+      "1944": 1488,
+      "1956": 1723,
+      "1969": 2428,
+      "1979": 3133,
+      "1989": 3759,
+      "2001": 3915,
+      "2005": 3876,
+      "2010": 3486,
+      "2015": 3808,
+      "2020": 3944,
+      "2025": 3647
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Uubulan-Mongolia": {
+    "name": "Uubulan",
+    "other_names": [
+      "Hayrhan",
+      "Hayrhan Suma",
+      "Hayrhan sumu",
+      "Khajrkhan",
+      "Khairkhan"
+    ],
+    "coords": [
+      48.60885,
+      101.93424
+    ],
+    "country": "Mongolia",
+    "key": "Uubulan-Mongolia",
+    "region_id": "mng_arkhangai",
+    "region": "mng_arkhangai",
+    "population": {
+      "1918": 1114,
+      "1935": 1293,
+      "1944": 1365,
+      "1956": 1580,
+      "1969": 2226,
+      "1979": 2874,
+      "1989": 3448,
+      "2001": 3592,
+      "2005": 3460,
+      "2010": 3256,
+      "2015": 3493,
+      "2020": 3478,
+      "2025": 3298
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Rashaant_Khuvsgul-Mongolia": {
+    "name": "Rashaant",
+    "other_names": [
+      "Arshantu Khure",
+      "Arshaanta Suma",
+      "Arshaantu",
+      "Arshant",
+      "Arshantu Somon"
+    ],
+    "coords": [
+      49.12667,
+      101.42806
+    ],
+    "country": "Mongolia",
+    "key": "Rashaant_Khuvsgul-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 984,
+      "1935": 1142,
+      "1944": 1206,
+      "1956": 1396,
+      "1969": 1967,
+      "1979": 2538,
+      "1989": 3046,
+      "2001": 3173,
+      "2005": 3092,
+      "2010": 3088,
+      "2015": 3385,
+      "2020": 3533,
+      "2025": 3440
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Mandal_Bulgan-Mongolia": {
+    "name": "Mandal",
+    "other_names": [
+      "Orkhon",
+      "Orhon",
+      "Орхон"
+    ],
+    "coords": [
+      48.63111,
+      103.52917
+    ],
+    "country": "Mongolia",
+    "key": "Mandal_Bulgan-Mongolia",
+    "region_id": "mng_bulgan",
+    "region": "mng_bulgan",
+    "population": {
+      "1918": 1190,
+      "1935": 1383,
+      "1944": 1460,
+      "1956": 1690,
+      "1969": 2382,
+      "1979": 3073,
+      "1989": 3688,
+      "2001": 3842,
+      "2005": 2956,
+      "2010": 2739,
+      "2015": 3515,
+      "2020": 3641,
+      "2025": 3245
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Shiveegovĭ-Mongolia": {
+    "name": "Shiveegovĭ",
+    "other_names": [
+      "Shiveegovi",
+      "Shivehehgov'",
+      "Шивээговь"
+    ],
+    "coords": [
+      46.10558,
+      108.62061
+    ],
+    "country": "Mongolia",
+    "key": "Shiveegovĭ-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1918": 794,
+      "1935": 922,
+      "1944": 973,
+      "1956": 1128,
+      "1969": 1589,
+      "1979": 2050,
+      "1989": 2460,
+      "2001": 2562,
+      "2005": 2606,
+      "2010": 2699,
+      "2015": 3300,
+      "2020": 3802,
+      "2025": 3757
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Haylaastay-Mongolia": {
+    "name": "Haylaastay",
+    "other_names": [
+      "Khajlaastaj",
+      "Sakhe Bataar",
+      "Sukhbaatar",
+      "Suhbaatar"
+    ],
+    "coords": [
+      46.77076,
+      113.88248
+    ],
+    "country": "Mongolia",
+    "key": "Haylaastay-Mongolia",
+    "region_id": "mng_sukhbaatar",
+    "region": "mng_sukhbaatar",
+    "population": {
+      "1918": 1062,
+      "1935": 1233,
+      "1944": 1301,
+      "1956": 1507,
+      "1969": 2124,
+      "1979": 2740,
+      "1989": 3288,
+      "2001": 3426,
+      "2005": 3520,
+      "2010": 3107,
+      "2015": 3288,
+      "2020": 3593,
+      "2025": 3857
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Taygan-Mongolia": {
+    "name": "Taygan",
+    "other_names": [
+      "Delger Suma",
+      "Delger",
+      "Del'ger sumu",
+      "Delger Somon"
+    ],
+    "coords": [
+      46.35356,
+      97.36633
+    ],
+    "country": "Mongolia",
+    "key": "Taygan-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 1223,
+      "1935": 1419,
+      "1944": 1498,
+      "1956": 1735,
+      "1969": 2446,
+      "1979": 3155,
+      "1989": 3786,
+      "2001": 3944,
+      "2005": 3330,
+      "2010": 3157,
+      "2015": 3227,
+      "2020": 3369,
+      "2025": 3218
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Buyant_Khovd-Mongolia": {
+    "name": "Buyant",
+    "other_names": [
+      "Bujant",
+      "Буянт"
+    ],
+    "coords": [
+      48.06667,
+      91.81667
+    ],
+    "country": "Mongolia",
+    "key": "Buyant_Khovd-Mongolia",
+    "region_id": "mng_khovd",
+    "region": "mng_khovd",
+    "population": {
+      "1918": 950,
+      "1935": 1102,
+      "1944": 1164,
+      "1956": 1347,
+      "1969": 1899,
+      "1979": 2450,
+      "1989": 2940,
+      "2001": 3063,
+      "2005": 2686,
+      "2010": 2550,
+      "2015": 3038,
+      "2020": 3376,
+      "2025": 3395
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Avdzaga-Mongolia": {
+    "name": "Avdzaga",
+    "other_names": [
+      "Gurvanbulag",
+      "Gurban-Bulag",
+      "Gurban Bulagiin Somon",
+      "Gurban Bulagan",
+      "Gurban Bulagiin Suma"
+    ],
+    "coords": [
+      47.63333,
+      103.51667
+    ],
+    "country": "Mongolia",
+    "key": "Avdzaga-Mongolia",
+    "region_id": "mng_bulgan",
+    "region": "mng_bulgan",
+    "population": {
+      "1918": 1166,
+      "1935": 1353,
+      "1944": 1429,
+      "1956": 1654,
+      "1969": 2331,
+      "1979": 3008,
+      "1989": 3610,
+      "2001": 3759,
+      "2005": 3259,
+      "2010": 2902,
+      "2015": 3200,
+      "2020": 3353,
+      "2025": 3216
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayantöhöm-Mongolia": {
+    "name": "Bayantöhöm",
+    "other_names": [
+      "Buren",
+      "Bayantohom",
+      "Büren"
+    ],
+    "coords": [
+      46.91667,
+      105.05
+    ],
+    "country": "Mongolia",
+    "key": "Bayantöhöm-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 1186,
+      "1935": 1377,
+      "1944": 1454,
+      "1956": 1683,
+      "1969": 2372,
+      "1979": 3060,
+      "1989": 3672,
+      "2001": 3825,
+      "2005": 3310,
+      "2010": 3023,
+      "2015": 3129,
+      "2020": 3096,
+      "2025": 2996
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dashbalbar-Mongolia": {
+    "name": "Dashbalbar",
+    "other_names": [
+      "Dashi Balbar Suma",
+      "Dashi Balbariin Somon",
+      "Dashi balbar sumu",
+      "Dashi Balbaron Somon"
+    ],
+    "coords": [
+      49.54571,
+      114.40287
+    ],
+    "country": "Mongolia",
+    "key": "Dashbalbar-Mongolia",
+    "region_id": "mng_dornod",
+    "region": "mng_dornod",
+    "population": {
+      "1918": 1134,
+      "1935": 1317,
+      "1944": 1391,
+      "1956": 1609,
+      "1969": 2268,
+      "1979": 2927,
+      "1989": 3513,
+      "2001": 3659,
+      "2005": 3240,
+      "2010": 3070,
+      "2015": 3275,
+      "2020": 3503,
+      "2025": 3715
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ayrag-Mongolia": {
+    "name": "Ayrag",
+    "other_names": [
+      "Airag District",
+      "Airag",
+      "Ajrag Sum",
+      "Ayrag Sum",
+      "Ajrag"
+    ],
+    "coords": [
+      45.79434,
+      109.31671
+    ],
+    "country": "Mongolia",
+    "key": "Ayrag-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1918": 1136,
+      "1935": 1319,
+      "1944": 1392,
+      "1956": 1613,
+      "1969": 2272,
+      "1979": 2932,
+      "1989": 3519,
+      "2001": 3665,
+      "2005": 3761,
+      "2010": 3753,
+      "2015": 3877,
+      "2020": 3921,
+      "2025": 3856
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Teshig-Mongolia": {
+    "name": "Teshig",
+    "other_names": [
+      "Tehshig",
+      "Teshig somon",
+      "Teshig Suma",
+      "Teshig Sume"
+    ],
+    "coords": [
+      49.94669,
+      102.66123
+    ],
+    "country": "Mongolia",
+    "key": "Teshig-Mongolia",
+    "region_id": "mng_bulgan",
+    "region": "mng_bulgan",
+    "population": {
+      "1918": 986,
+      "1935": 1145,
+      "1944": 1209,
+      "1956": 1400,
+      "1969": 1973,
+      "1979": 2545,
+      "1989": 3055,
+      "2001": 3182,
+      "2005": 3203,
+      "2010": 2939,
+      "2015": 3264,
+      "2020": 3372,
+      "2025": 3273
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Halhgol-Mongolia": {
+    "name": "Halhgol",
+    "other_names": [
+      "Khalkhin Gol",
+      "Khalkhgol"
+    ],
+    "coords": [
+      48.18333,
+      114.9
+    ],
+    "country": "Mongolia",
+    "key": "Halhgol-Mongolia",
+    "region_id": "mng_dornod",
+    "region": "mng_dornod",
+    "population": {
+      "1918": 1033,
+      "1935": 1199,
+      "1944": 1266,
+      "1956": 1465,
+      "1969": 2064,
+      "1979": 2664,
+      "1989": 3196,
+      "2001": 3330,
+      "2005": 2598,
+      "2010": 2820,
+      "2015": 2821,
+      "2020": 3107,
+      "2025": 3176
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Selenge Suma-Mongolia": {
+    "name": "Selenge Suma",
+    "other_names": [
+      "Selenge Sumu",
+      "Selenge",
+      "Selenge Somon"
+    ],
+    "coords": [
+      49.13333,
+      102.98333
+    ],
+    "country": "Mongolia",
+    "key": "Selenge Suma-Mongolia",
+    "region_id": "mng_bulgan",
+    "region": "mng_bulgan",
+    "population": {
+      "1918": 1116,
+      "1935": 1295,
+      "1944": 1368,
+      "1956": 1583,
+      "1969": 2232,
+      "1979": 2879,
+      "1989": 3455,
+      "2001": 3598,
+      "2005": 3088,
+      "2010": 3062,
+      "2015": 3327,
+      "2020": 3332,
+      "2025": 3290
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Hunt-Mongolia": {
+    "name": "Hunt",
+    "other_names": [
+      "Hangay Suma",
+      "Hangay sumu",
+      "Hangai",
+      "Khangai",
+      "Hangay"
+    ],
+    "coords": [
+      47.86667,
+      99.46667
+    ],
+    "country": "Mongolia",
+    "key": "Hunt-Mongolia",
+    "region_id": "mng_arkhangai",
+    "region": "mng_arkhangai",
+    "population": {
+      "1918": 1049,
+      "1935": 1218,
+      "1944": 1286,
+      "1956": 1488,
+      "1969": 2097,
+      "1979": 2706,
+      "1989": 3248,
+      "2001": 3383,
+      "2005": 2942,
+      "2010": 2614,
+      "2015": 3018,
+      "2020": 3113,
+      "2025": 2913
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Buyant_Zavkhan-Mongolia": {
+    "name": "Buyant",
+    "other_names": [
+      "Odkhan Khairkhan",
+      "Odhan Hayrhan",
+      "Otgon",
+      "Odkhan Khayrkhan Somon",
+      "Odhon Hayrhan Suma"
+    ],
+    "coords": [
+      47.21211,
+      97.60666
+    ],
+    "country": "Mongolia",
+    "key": "Buyant_Zavkhan-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 1076,
+      "1935": 1249,
+      "1944": 1318,
+      "1956": 1526,
+      "1969": 2151,
+      "1979": 2775,
+      "1989": 3331,
+      "2001": 3469,
+      "2005": 2509,
+      "2010": 2942,
+      "2015": 2622,
+      "2020": 2588,
+      "2025": 2398
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Rashaant_Bulgan-Mongolia": {
+    "name": "Rashaant",
+    "other_names": [],
+    "coords": [
+      48.5,
+      102.41667
+    ],
+    "country": "Mongolia",
+    "key": "Rashaant_Bulgan-Mongolia",
+    "region_id": "mng_bulgan",
+    "region": "mng_bulgan",
+    "population": {
+      "1918": 1031,
+      "1935": 1196,
+      "1944": 1263,
+      "1956": 1462,
+      "1969": 2062,
+      "1979": 2660,
+      "1989": 3192,
+      "2001": 3324,
+      "2005": 3077,
+      "2010": 2769,
+      "2015": 3025,
+      "2020": 3111,
+      "2025": 2935
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Altanbulag_Tuv-Mongolia": {
+    "name": "Altanbulag",
+    "other_names": [],
+    "coords": [
+      47.7,
+      106.4
+    ],
+    "country": "Mongolia",
+    "key": "Altanbulag_Tuv-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 1040,
+      "1935": 1208,
+      "1944": 1274,
+      "1956": 1475,
+      "1969": 2080,
+      "1979": 2683,
+      "1989": 3220,
+      "2001": 3354,
+      "2005": 2921,
+      "2010": 2804,
+      "2015": 3015,
+      "2020": 3163,
+      "2025": 2986
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayan_GoviAltai-Mongolia": {
+    "name": "Bayan",
+    "other_names": [
+      "Bayan Uula Suma",
+      "Bayan Ula Somon",
+      "Bayan-Uul",
+      "Bayan-Ula",
+      "Bayan uula",
+      "Bayan uula sumu"
+    ],
+    "coords": [
+      46.9929,
+      95.19962
+    ],
+    "country": "Mongolia",
+    "key": "Bayan_GoviAltai-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 1120,
+      "1935": 1301,
+      "1944": 1373,
+      "1956": 1590,
+      "1969": 2240,
+      "1979": 2890,
+      "1989": 3468,
+      "2001": 3613,
+      "2005": 2949,
+      "2010": 2956,
+      "2015": 3197,
+      "2020": 3202,
+      "2025": 3201
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Sergelen-Mongolia": {
+    "name": "Sergelen",
+    "other_names": [
+      "Tubshin shiree sumu",
+      "Tubshin Shiree Suma",
+      "Tuvshinshiree",
+      "Tebshin-Shire Somon",
+      "Tubshin shiree"
+    ],
+    "coords": [
+      46.2,
+      111.81667
+    ],
+    "country": "Mongolia",
+    "key": "Sergelen-Mongolia",
+    "region_id": "mng_sukhbaatar",
+    "region": "mng_sukhbaatar",
+    "population": {
+      "1918": 1093,
+      "1935": 1269,
+      "1944": 1340,
+      "1956": 1551,
+      "1969": 2186,
+      "1979": 2821,
+      "1989": 3386,
+      "2001": 3526,
+      "2005": 3443,
+      "2010": 2989,
+      "2015": 3342,
+      "2020": 3557,
+      "2025": 3496
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Orgil_Tuv-Mongolia": {
+    "name": "Orgil",
+    "other_names": [
+      "Tseel"
+    ],
+    "coords": [
+      48.4538,
+      105.31769
+    ],
+    "country": "Mongolia",
+    "key": "Orgil_Tuv-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 1030,
+      "1935": 1196,
+      "1944": 1262,
+      "1956": 1461,
+      "1969": 2059,
+      "1979": 2656,
+      "1989": 3188,
+      "2001": 3320,
+      "2005": 2363,
+      "2010": 2268,
+      "2015": 2417,
+      "2020": 2515,
+      "2025": 2476
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Urdgol-Mongolia": {
+    "name": "Urdgol",
+    "other_names": [
+      "Chandman’",
+      "Chindamani",
+      "Chandmanĭ",
+      "Chandman'",
+      "Chandmani"
+    ],
+    "coords": [
+      47.83333,
+      92.65
+    ],
+    "country": "Mongolia",
+    "key": "Urdgol-Mongolia",
+    "region_id": "mng_khovd",
+    "region": "mng_khovd",
+    "population": {
+      "1918": 1013,
+      "1935": 1176,
+      "1944": 1242,
+      "1956": 1437,
+      "1969": 2025,
+      "1979": 2613,
+      "1989": 3136,
+      "2001": 3266,
+      "2005": 2598,
+      "2010": 2717,
+      "2015": 2775,
+      "2020": 2949,
+      "2025": 2852
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dzuunmod_Zavkhan-Mongolia": {
+    "name": "Dzuunmod",
+    "other_names": [
+      "Ider tsetserlig somon",
+      "Ider",
+      "Ider'iin sumu",
+      "Idehr"
+    ],
+    "coords": [
+      48.21987,
+      97.3744
+    ],
+    "country": "Mongolia",
+    "key": "Dzuunmod_Zavkhan-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 1049,
+      "1935": 1218,
+      "1944": 1286,
+      "1956": 1489,
+      "1969": 2097,
+      "1979": 2707,
+      "1989": 3248,
+      "2001": 3383,
+      "2005": 1940,
+      "2010": 2361,
+      "2015": 2482,
+      "2020": 2548,
+      "2025": 2455
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bor-Üdzüür-Mongolia": {
+    "name": "Bor-Üdzüür",
+    "other_names": [
+      "Altay sumu",
+      "Altay Suma",
+      "Altay",
+      "Altay Somon",
+      "Altai"
+    ],
+    "coords": [
+      45.8,
+      92.28333
+    ],
+    "country": "Mongolia",
+    "key": "Bor-Üdzüür-Mongolia",
+    "region_id": "mng_khovd",
+    "region": "mng_khovd",
+    "population": {
+      "1918": 918,
+      "1935": 1066,
+      "1944": 1126,
+      "1956": 1304,
+      "1969": 1837,
+      "1979": 2371,
+      "1989": 2844,
+      "2001": 2963,
+      "2005": 2690,
+      "2010": 2878,
+      "2015": 2964,
+      "2020": 3232,
+      "2025": 3148
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Orhon-Mongolia": {
+    "name": "Orhon",
+    "other_names": [
+      "Orkhon",
+      "Harosha",
+      "Орхон"
+    ],
+    "coords": [
+      49.8325,
+      106.13639
+    ],
+    "country": "Mongolia",
+    "key": "Orhon-Mongolia",
+    "region_id": "mng_selenge",
+    "region": "mng_selenge",
+    "population": {
+      "1918": 993,
+      "1935": 1154,
+      "1944": 1218,
+      "1956": 1410,
+      "1969": 1987,
+      "1979": 2563,
+      "1989": 3076,
+      "2001": 3204,
+      "2005": 2734,
+      "2010": 3027,
+      "2015": 3013,
+      "2020": 3124,
+      "2025": 2986
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Nomgon Sum-Mongolia": {
+    "name": "Nomgon Sum",
+    "other_names": [
+      "Nomogan sumu",
+      "Nomogan",
+      "Nomgon",
+      "Nomogon"
+    ],
+    "coords": [
+      42.41462,
+      105.0564
+    ],
+    "country": "Mongolia",
+    "key": "Nomgon Sum-Mongolia",
+    "region_id": "mng_umnugovi",
+    "region": "mng_umnugovi",
+    "population": {
+      "1918": 947,
+      "1935": 1099,
+      "1944": 1161,
+      "1956": 1344,
+      "1969": 1893,
+      "1979": 2443,
+      "1989": 2932,
+      "2001": 3054,
+      "2005": 3110,
+      "2010": 3162,
+      "2015": 2449,
+      "2020": 2424,
+      "2025": 2127
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Sharga_Bulgan-Mongolia": {
+    "name": "Sharga",
+    "other_names": [
+      "Bayan Agta Sume",
+      "Bayan-Agt",
+      "Bajan-Agt",
+      "Bayan Agta Suma",
+      "Bayan Agta"
+    ],
+    "coords": [
+      49.04192,
+      102.08925
+    ],
+    "country": "Mongolia",
+    "key": "Sharga_Bulgan-Mongolia",
+    "region_id": "mng_bulgan",
+    "region": "mng_bulgan",
+    "population": {
+      "1918": 906,
+      "1935": 1052,
+      "1944": 1110,
+      "1956": 1285,
+      "1969": 1811,
+      "1979": 2337,
+      "1989": 2805,
+      "2001": 2922,
+      "2005": 2867,
+      "2010": 2842,
+      "2015": 3155,
+      "2020": 3387,
+      "2025": 3375
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Har-Us-Mongolia": {
+    "name": "Har-Us",
+    "other_names": [
+      "Erdeneburen",
+      "Erdeni Bürin Suma",
+      "Erdenebüren",
+      "Erdeni Burin Suma"
+    ],
+    "coords": [
+      48.48333,
+      91.43333
+    ],
+    "country": "Mongolia",
+    "key": "Har-Us-Mongolia",
+    "region_id": "mng_khovd",
+    "region": "mng_khovd",
+    "population": {
+      "1918": 1097,
+      "1935": 1275,
+      "1944": 1346,
+      "1956": 1558,
+      "1969": 2196,
+      "1979": 2834,
+      "1989": 3400,
+      "2001": 3542,
+      "2005": 3239,
+      "2010": 2716,
+      "2015": 2542,
+      "2020": 2619,
+      "2025": 2515
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dzüünbulag-Mongolia": {
+    "name": "Dzüünbulag",
+    "other_names": [
+      "Madat",
+      "Matad",
+      "Mamat-Somon",
+      "Matad Suma",
+      "Madat sumu"
+    ],
+    "coords": [
+      46.95343,
+      115.29396
+    ],
+    "country": "Mongolia",
+    "key": "Dzüünbulag-Mongolia",
+    "region_id": "mng_dornod",
+    "region": "mng_dornod",
+    "population": {
+      "1918": 755,
+      "1935": 877,
+      "1944": 926,
+      "1956": 1072,
+      "1969": 1511,
+      "1979": 1949,
+      "1989": 2339,
+      "2001": 2437,
+      "2005": 2454,
+      "2010": 2437,
+      "2015": 3151,
+      "2020": 3396,
+      "2025": 3223
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ergel-Mongolia": {
+    "name": "Ergel",
+    "other_names": [
+      "Khatanbulag",
+      "Hatanbulag",
+      "Hatau Bulag Suma",
+      "Haton bulag sumu",
+      "Hatan Bulag Suma"
+    ],
+    "coords": [
+      43.15,
+      109.13333
+    ],
+    "country": "Mongolia",
+    "key": "Ergel-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1918": 993,
+      "1935": 1154,
+      "1944": 1217,
+      "1956": 1410,
+      "1969": 1987,
+      "1979": 2563,
+      "1989": 3075,
+      "2001": 3204,
+      "2005": 3123,
+      "2010": 2938,
+      "2015": 2813,
+      "2020": 2877,
+      "2025": 2720
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tavin-Mongolia": {
+    "name": "Tavin",
+    "other_names": [
+      "Adaatsag"
+    ],
+    "coords": [
+      46.39194,
+      105.73517
+    ],
+    "country": "Mongolia",
+    "key": "Tavin-Mongolia",
+    "region_id": "mng_dundgovi",
+    "region": "mng_dundgovi",
+    "population": {
+      "1918": 958,
+      "1935": 1112,
+      "1944": 1174,
+      "1956": 1359,
+      "1969": 1915,
+      "1979": 2471,
+      "1989": 2966,
+      "2001": 3090,
+      "2005": 2819,
+      "2010": 2522,
+      "2015": 2709,
+      "2020": 2710,
+      "2025": 2440
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Övögdiy-Mongolia": {
+    "name": "Övögdiy",
+    "other_names": [
+      "Ovgodiy",
+      "Telmen",
+      "Tehlmehn",
+      "OEvoegdiy",
+      "Ovogdiy",
+      "Tel'min sumu"
+    ],
+    "coords": [
+      48.64278,
+      97.61861
+    ],
+    "country": "Mongolia",
+    "key": "Övögdiy-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 1073,
+      "1935": 1246,
+      "1944": 1316,
+      "1956": 1523,
+      "1969": 2146,
+      "1979": 2768,
+      "1989": 3323,
+      "2001": 3461,
+      "2005": 2855,
+      "2010": 2752,
+      "2015": 2891,
+      "2020": 3058,
+      "2025": 3078
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Horiult-Mongolia": {
+    "name": "Horiult",
+    "other_names": [
+      "Bogd",
+      "Bogda Uula",
+      "Bogda ula sumu",
+      "Bogda ula somon",
+      "Bogdo Ula Sume"
+    ],
+    "coords": [
+      45.2,
+      100.76667
+    ],
+    "country": "Mongolia",
+    "key": "Horiult-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 1051,
+      "1935": 1221,
+      "1944": 1289,
+      "1956": 1492,
+      "1969": 2103,
+      "1979": 2713,
+      "1989": 3256,
+      "2001": 3392,
+      "2005": 2983,
+      "2010": 2902,
+      "2015": 3165,
+      "2020": 3269,
+      "2025": 3094
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsetsegnuur-Mongolia": {
+    "name": "Tsetsegnuur",
+    "other_names": [
+      "Tsetseg Somon",
+      "Tsetseg Suma",
+      "Tsetseg nuur sumu",
+      "Tsetseg Nuur",
+      "Tsetseg"
+    ],
+    "coords": [
+      46.6,
+      93.26667
+    ],
+    "country": "Mongolia",
+    "key": "Tsetsegnuur-Mongolia",
+    "region_id": "mng_khovd",
+    "region": "mng_khovd",
+    "population": {
+      "1918": 820,
+      "1935": 951,
+      "1944": 1004,
+      "1956": 1163,
+      "1969": 1639,
+      "1979": 2115,
+      "1989": 2538,
+      "2001": 2643,
+      "2005": 2321,
+      "2010": 2262,
+      "2015": 2819,
+      "2020": 3083,
+      "2025": 3148
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Lün-Mongolia": {
+    "name": "Lün",
+    "other_names": [
+      "Lung Somon",
+      "Lung Suma",
+      "Lun",
+      "Lung",
+      "Lun Suma"
+    ],
+    "coords": [
+      47.86667,
+      105.25
+    ],
+    "country": "Mongolia",
+    "key": "Lün-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 926,
+      "1935": 1076,
+      "1944": 1135,
+      "1956": 1315,
+      "1969": 1852,
+      "1979": 2389,
+      "1989": 2867,
+      "2001": 2987,
+      "2005": 2316,
+      "2010": 2267,
+      "2015": 2418,
+      "2020": 2333,
+      "2025": 2275
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ovoot-Mongolia": {
+    "name": "Ovoot",
+    "other_names": [
+      "Dariganga sumu",
+      "Daringanga",
+      "Dariganga",
+      "Dariganga somon",
+      "Dariganga Suma"
+    ],
+    "coords": [
+      45.30423,
+      113.84977
+    ],
+    "country": "Mongolia",
+    "key": "Ovoot-Mongolia",
+    "region_id": "mng_sukhbaatar",
+    "region": "mng_sukhbaatar",
+    "population": {
+      "1918": 905,
+      "1935": 1051,
+      "1944": 1109,
+      "1956": 1284,
+      "1969": 1810,
+      "1979": 2336,
+      "1989": 2802,
+      "2001": 2919,
+      "2005": 2955,
+      "2010": 2774,
+      "2015": 3025,
+      "2020": 3194,
+      "2025": 3282
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Avraga-Mongolia": {
+    "name": "Avraga",
+    "other_names": [
+      "Delger Haan Suma",
+      "Delger Khan",
+      "Delgerkhaan",
+      "Delger Han Sumu",
+      "Avarga",
+      "Delger Han"
+    ],
+    "coords": [
+      47.17851,
+      109.18968
+    ],
+    "country": "Mongolia",
+    "key": "Avraga-Mongolia",
+    "region_id": "mng_khentii",
+    "region": "mng_khentii",
+    "population": {
+      "1918": 1036,
+      "1935": 1203,
+      "1944": 1270,
+      "1956": 1470,
+      "1969": 2072,
+      "1979": 2673,
+      "1989": 3208,
+      "2001": 3342,
+      "2005": 2533,
+      "2010": 2425,
+      "2015": 2405,
+      "2020": 2636,
+      "2025": 2513
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Naranbulag_Dornod-Mongolia": {
+    "name": "Naranbulag",
+    "other_names": [
+      "Bayan Dun Suma",
+      "Bayan düng sumu",
+      "Bayandun",
+      "Bayan Dung Suma",
+      "Bayan Düng Suma",
+      "Bayan dung sumu"
+    ],
+    "coords": [
+      49.2436,
+      113.37427
+    ],
+    "country": "Mongolia",
+    "key": "Naranbulag_Dornod-Mongolia",
+    "region_id": "mng_dornod",
+    "region": "mng_dornod",
+    "population": {
+      "1918": 813,
+      "1935": 944,
+      "1944": 997,
+      "1956": 1155,
+      "1969": 1626,
+      "1979": 2098,
+      "1989": 2518,
+      "2001": 2623,
+      "2005": 2607,
+      "2010": 2620,
+      "2015": 2773,
+      "2020": 2925,
+      "2025": 2945
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Darvi-Mongolia": {
+    "name": "Darvi",
+    "other_names": [
+      "Darbi Sume",
+      "Darbi",
+      "Darbi Suma",
+      "Darbi sumu",
+      "Darbi Somon"
+    ],
+    "coords": [
+      46.93678,
+      93.61673
+    ],
+    "country": "Mongolia",
+    "key": "Darvi-Mongolia",
+    "region_id": "mng_khovd",
+    "region": "mng_khovd",
+    "population": {
+      "1918": 935,
+      "1935": 1085,
+      "1944": 1146,
+      "1956": 1327,
+      "1969": 1869,
+      "1979": 2412,
+      "1989": 2895,
+      "2001": 3016,
+      "2005": 2336,
+      "2010": 2552,
+      "2015": 2845,
+      "2020": 3060,
+      "2025": 3188
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayan-Ovoo-Mongolia": {
+    "name": "Bayan-Ovoo",
+    "other_names": [
+      "Bajan-Obo",
+      "Datal",
+      "Dadal",
+      "Datal Sume"
+    ],
+    "coords": [
+      49.01667,
+      111.63333
+    ],
+    "country": "Mongolia",
+    "key": "Bayan-Ovoo-Mongolia",
+    "region_id": "mng_khentii",
+    "region": "mng_khentii",
+    "population": {
+      "1918": 798,
+      "1935": 927,
+      "1944": 978,
+      "1956": 1132,
+      "1969": 1596,
+      "1979": 2059,
+      "1989": 2472,
+      "2001": 2574,
+      "2005": 2512,
+      "2010": 2399,
+      "2015": 2747,
+      "2020": 3055,
+      "2025": 3023
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Burgaltay-Mongolia": {
+    "name": "Burgaltay",
+    "other_names": [
+      "Barun-Burehn",
+      "Baruunburen",
+      "Barun-Burin Somon",
+      "Baruun Buriin Suma",
+      "Baruun Büriin Suma"
+    ],
+    "coords": [
+      49.265,
+      104.74348
+    ],
+    "country": "Mongolia",
+    "key": "Burgaltay-Mongolia",
+    "region_id": "mng_selenge",
+    "region": "mng_selenge",
+    "population": {
+      "1918": 932,
+      "1935": 1083,
+      "1944": 1143,
+      "1956": 1324,
+      "1969": 1864,
+      "1979": 2406,
+      "1989": 2887,
+      "2001": 3007,
+      "2005": 2321,
+      "2010": 2645,
+      "2015": 3004,
+      "2020": 3042,
+      "2025": 2976
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Buyant_BayanUlgii-Mongolia": {
+    "name": "Buyant",
+    "other_names": [
+      "Bujant",
+      "Буянт"
+    ],
+    "coords": [
+      48.57967,
+      89.5475
+    ],
+    "country": "Mongolia",
+    "key": "Buyant_BayanUlgii-Mongolia",
+    "region_id": "mng_bayan_ulgii",
+    "region": "mng_bayan_ulgii",
+    "population": {
+      "1918": 892,
+      "1935": 1035,
+      "1944": 1093,
+      "1956": 1265,
+      "1969": 1782,
+      "1979": 2300,
+      "1989": 2760,
+      "2001": 2875,
+      "2005": 2701,
+      "2010": 2177,
+      "2015": 2441,
+      "2020": 2597,
+      "2025": 2580
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsagaanhayrhan-Mongolia": {
+    "name": "Tsagaanhayrhan",
+    "other_names": [
+      "Möndööhöö",
+      "Tsagaankhaïrkhan",
+      "Mondoohoo",
+      "Tsagaankhairkhan"
+    ],
+    "coords": [
+      49.4,
+      94.23333
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaanhayrhan-Mongolia",
+    "region_id": "mng_uvs",
+    "region": "mng_uvs",
+    "population": {
+      "1918": 1010,
+      "1935": 1173,
+      "1944": 1238,
+      "1956": 1435,
+      "1969": 2021,
+      "1979": 2607,
+      "1989": 3129,
+      "2001": 3259,
+      "2005": 2519,
+      "2010": 2238,
+      "2015": 2105,
+      "2020": 2170,
+      "2025": 2138
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Haliun-Mongolia": {
+    "name": "Haliun",
+    "other_names": [
+      "Khaliun",
+      "Halium"
+    ],
+    "coords": [
+      45.9296,
+      96.16239
+    ],
+    "country": "Mongolia",
+    "key": "Haliun-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 1028,
+      "1935": 1195,
+      "1944": 1261,
+      "1956": 1460,
+      "1969": 2057,
+      "1979": 2654,
+      "1989": 3185,
+      "2001": 3318,
+      "2005": 2834,
+      "2010": 2551,
+      "2015": 2508,
+      "2020": 2613,
+      "2025": 2489
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Chandmanĭ-Mongolia": {
+    "name": "Chandmanĭ",
+    "other_names": [
+      "Яру",
+      "Yaruu",
+      "Jaru",
+      "Chandmani"
+    ],
+    "coords": [
+      48.11523,
+      96.7662
+    ],
+    "country": "Mongolia",
+    "key": "Chandmanĭ-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 935,
+      "1935": 1086,
+      "1944": 1146,
+      "1956": 1327,
+      "1969": 1869,
+      "1979": 2412,
+      "1989": 2895,
+      "2001": 3016,
+      "2005": 2407,
+      "2010": 1991,
+      "2015": 1871,
+      "2020": 1966,
+      "2025": 1940
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Eg-Uur-Mongolia": {
+    "name": "Eg-Uur",
+    "other_names": [
+      "Ehrdehneh-Bulgan",
+      "Erdenebulgan",
+      "Erdeni Bulagan Suma",
+      "Erdeni Bulagan Sume"
+    ],
+    "coords": [
+      50.10944,
+      101.57528
+    ],
+    "country": "Mongolia",
+    "key": "Eg-Uur-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 942,
+      "1935": 1094,
+      "1944": 1155,
+      "1956": 1338,
+      "1969": 1884,
+      "1979": 2432,
+      "1989": 2918,
+      "2001": 3040,
+      "2005": 2846,
+      "2010": 2692,
+      "2015": 2954,
+      "2020": 3236,
+      "2025": 3255
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dashinchilling-Mongolia": {
+    "name": "Dashinchilling",
+    "other_names": [
+      "Dashinchiling",
+      "Dashinchilen",
+      "Dashichiling sumu",
+      "Dashinchilin Suma",
+      "Dashichiling"
+    ],
+    "coords": [
+      47.85,
+      104.05
+    ],
+    "country": "Mongolia",
+    "key": "Dashinchilling-Mongolia",
+    "region_id": "mng_bulgan",
+    "region": "mng_bulgan",
+    "population": {
+      "1918": 833,
+      "1935": 967,
+      "1944": 1022,
+      "1956": 1182,
+      "1969": 1667,
+      "1979": 2150,
+      "1989": 2580,
+      "2001": 2687,
+      "2005": 2308,
+      "2010": 2142,
+      "2015": 2650,
+      "2020": 2916,
+      "2025": 2732
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dzür-Mongolia": {
+    "name": "Dzür",
+    "other_names": [
+      "Tes"
+    ],
+    "coords": [
+      49.65796,
+      95.79323
+    ],
+    "country": "Mongolia",
+    "key": "Dzür-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 945,
+      "1935": 1097,
+      "1944": 1158,
+      "1956": 1341,
+      "1969": 1890,
+      "1979": 2439,
+      "1989": 2926,
+      "2001": 3048,
+      "2005": 3048,
+      "2010": 2872,
+      "2015": 2859,
+      "2020": 2899,
+      "2025": 2660
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Örgön-Mongolia": {
+    "name": "Örgön",
+    "other_names": [
+      "Bayangovi",
+      "Bayangow'",
+      "Bayangovĭ"
+    ],
+    "coords": [
+      44.73637,
+      100.39135
+    ],
+    "country": "Mongolia",
+    "key": "Örgön-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 804,
+      "1935": 934,
+      "1944": 985,
+      "1956": 1141,
+      "1969": 1609,
+      "1979": 2076,
+      "1989": 2490,
+      "2001": 2594,
+      "2005": 2378,
+      "2010": 2411,
+      "2015": 2556,
+      "2020": 2780,
+      "2025": 2742
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsagaanders-Mongolia": {
+    "name": "Tsagaanders",
+    "other_names": [
+      "Bayantumen",
+      "Bain Tumen",
+      "Cagandehrs",
+      "Bayantümen"
+    ],
+    "coords": [
+      48.05,
+      114.36667
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaanders-Mongolia",
+    "region_id": "mng_dornod",
+    "region": "mng_dornod",
+    "population": {
+      "1918": 591,
+      "1935": 687,
+      "1944": 725,
+      "1956": 840,
+      "1969": 1183,
+      "1979": 1526,
+      "1989": 1832,
+      "2001": 1908,
+      "2005": 1731,
+      "2010": 1748,
+      "2015": 1975,
+      "2020": 2432,
+      "2025": 2799
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsomog-Mongolia": {
+    "name": "Tsomog",
+    "other_names": [
+      "Dalanjargalan"
+    ],
+    "coords": [
+      45.91667,
+      109.06667
+    ],
+    "country": "Mongolia",
+    "key": "Tsomog-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1918": 781,
+      "1935": 907,
+      "1944": 957,
+      "1956": 1109,
+      "1969": 1562,
+      "1979": 2016,
+      "1989": 2419,
+      "2001": 2520,
+      "2005": 2587,
+      "2010": 2667,
+      "2015": 2822,
+      "2020": 3199,
+      "2025": 2937
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ögöömör-Mongolia": {
+    "name": "Ögöömör",
+    "other_names": [
+      "Hanhongor",
+      "Haan Hongor Suma",
+      "Khankhongor",
+      "Han hongor sumu",
+      "Hongor Suma"
+    ],
+    "coords": [
+      43.78336,
+      104.48067
+    ],
+    "country": "Mongolia",
+    "key": "Ögöömör-Mongolia",
+    "region_id": "mng_umnugovi",
+    "region": "mng_umnugovi",
+    "population": {
+      "1918": 937,
+      "1935": 1088,
+      "1944": 1149,
+      "1956": 1330,
+      "1969": 1876,
+      "1979": 2420,
+      "1989": 2904,
+      "2001": 3025,
+      "2005": 2905,
+      "2010": 2710,
+      "2015": 2078,
+      "2020": 1999,
+      "2025": 1845
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsalgar-Mongolia": {
+    "name": "Tsalgar",
+    "other_names": [
+      "Malchin",
+      "Malchin Suma",
+      "Malchin somon",
+      "Malchin sumu",
+      "Malchin Sume"
+    ],
+    "coords": [
+      49.71667,
+      93.26667
+    ],
+    "country": "Mongolia",
+    "key": "Tsalgar-Mongolia",
+    "region_id": "mng_uvs",
+    "region": "mng_uvs",
+    "population": {
+      "1918": 865,
+      "1935": 1004,
+      "1944": 1060,
+      "1956": 1227,
+      "1969": 1729,
+      "1979": 2231,
+      "1989": 2677,
+      "2001": 2789,
+      "2005": 2619,
+      "2010": 2209,
+      "2015": 2253,
+      "2020": 2289,
+      "2025": 2200
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Choibalsan-Mongolia": {
+    "name": "Choibalsan",
+    "other_names": [
+      "Bajan Tүmehn",
+      "Bajan Tumen",
+      "Baintōmenhashū",
+      "Bain Tumen",
+      "Baintomenhashu"
+    ],
+    "coords": [
+      48.07257,
+      114.53264
+    ],
+    "country": "Mongolia",
+    "key": "Choibalsan-Mongolia",
+    "region_id": "mng_dornod",
+    "region": "mng_dornod",
+    "population": {
+      "1918": 869,
+      "1935": 1009,
+      "1944": 1066,
+      "1956": 1233,
+      "1969": 1738,
+      "1979": 2243,
+      "1989": 2691,
+      "2001": 2803,
+      "2005": 2566,
+      "2010": 2348,
+      "2015": 2391,
+      "2020": 2556,
+      "2025": 2486
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Höhbürd-Mongolia": {
+    "name": "Höhbürd",
+    "other_names": [
+      "Bayan-Ovoo",
+      "Bayan-Owoo"
+    ],
+    "coords": [
+      46.28575,
+      100.44834
+    ],
+    "country": "Mongolia",
+    "key": "Höhbürd-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 873,
+      "1935": 1014,
+      "1944": 1070,
+      "1956": 1239,
+      "1969": 1747,
+      "1979": 2254,
+      "1989": 2704,
+      "2001": 2817,
+      "2005": 2541,
+      "2010": 2085,
+      "2015": 2360,
+      "2020": 2448,
+      "2025": 2248
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Darhan-Mongolia": {
+    "name": "Darhan",
+    "other_names": [
+      "Buregkhangai",
+      "Bureghangay",
+      "Boorgu hangay sumu",
+      "Burg somon",
+      "Bureg Hangay Suma"
+    ],
+    "coords": [
+      48.25463,
+      103.88054
+    ],
+    "country": "Mongolia",
+    "key": "Darhan-Mongolia",
+    "region_id": "mng_bulgan",
+    "region": "mng_bulgan",
+    "population": {
+      "1918": 831,
+      "1935": 965,
+      "1944": 1019,
+      "1956": 1180,
+      "1969": 1663,
+      "1979": 2145,
+      "1989": 2574,
+      "2001": 2681,
+      "2005": 2174,
+      "2010": 2255,
+      "2015": 2756,
+      "2020": 2854,
+      "2025": 2996
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Uldz-Mongolia": {
+    "name": "Uldz",
+    "other_names": [
+      "Norbolin",
+      "Norvulin",
+      "Norowlin",
+      "Norovlin"
+    ],
+    "coords": [
+      48.69028,
+      111.99463
+    ],
+    "country": "Mongolia",
+    "key": "Uldz-Mongolia",
+    "region_id": "mng_khentii",
+    "region": "mng_khentii",
+    "population": {
+      "1918": 881,
+      "1935": 1024,
+      "1944": 1081,
+      "1956": 1252,
+      "1969": 1764,
+      "1979": 2276,
+      "1989": 2731,
+      "2001": 2845,
+      "2005": 2327,
+      "2010": 2114,
+      "2015": 2282,
+      "2020": 2609,
+      "2025": 2887
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayan Uula Sumu-Mongolia": {
+    "name": "Bayan Uula Sumu",
+    "other_names": [
+      "Baruun Bayan Uula Suma",
+      "Bayan Uula Suma",
+      "Baruunbayan-Ulaan",
+      "Bayan Ula Sume",
+      "Barun Bayan Ulan somon"
+    ],
+    "coords": [
+      45.16667,
+      101.4
+    ],
+    "country": "Mongolia",
+    "key": "Bayan Uula Sumu-Mongolia",
+    "region_id": "mng_uvurkhangai",
+    "region": "mng_uvurkhangai",
+    "population": {
+      "1918": 949,
+      "1935": 1102,
+      "1944": 1163,
+      "1956": 1347,
+      "1969": 1897,
+      "1979": 2448,
+      "1989": 2938,
+      "2001": 3060,
+      "2005": 2588,
+      "2010": 2454,
+      "2015": 2796,
+      "2020": 2909,
+      "2025": 2518
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Hujirt-Mongolia": {
+    "name": "Hujirt",
+    "other_names": [
+      "Gal Sharyin Somon",
+      "Gal-Sharoyn Somon",
+      "Gal-Sharyyn Somon",
+      "Gal-Sharain-Somon",
+      "Gal-Sharyn-Somon",
+      "Galshar"
+    ],
+    "coords": [
+      46.58333,
+      110.76667
+    ],
+    "country": "Mongolia",
+    "key": "Hujirt-Mongolia",
+    "region_id": "mng_khentii",
+    "region": "mng_khentii",
+    "population": {
+      "1918": 910,
+      "1935": 1057,
+      "1944": 1115,
+      "1956": 1291,
+      "1969": 1820,
+      "1979": 2349,
+      "1989": 2819,
+      "2001": 2936,
+      "2005": 2605,
+      "2010": 2044,
+      "2015": 2158,
+      "2020": 2245,
+      "2025": 2202
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bugat_Uvs-Mongolia": {
+    "name": "Bugat",
+    "other_names": [
+      "Khyargas",
+      "Hirgis sumu",
+      "Hirgis",
+      "Hyargas",
+      "Hirgis Suma"
+    ],
+    "coords": [
+      49.53333,
+      93.81667
+    ],
+    "country": "Mongolia",
+    "key": "Bugat_Uvs-Mongolia",
+    "region_id": "mng_uvs",
+    "region": "mng_uvs",
+    "population": {
+      "1918": 867,
+      "1935": 1006,
+      "1944": 1062,
+      "1956": 1230,
+      "1969": 1733,
+      "1979": 2236,
+      "1989": 2683,
+      "2001": 2795,
+      "2005": 2443,
+      "2010": 2373,
+      "2015": 2329,
+      "2020": 2489,
+      "2025": 2388
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Altay-Mongolia": {
+    "name": "Altay",
+    "other_names": [
+      "Bayan Uula",
+      "Bajan-Ula",
+      "Bayan-Ula",
+      "Bayantes",
+      "Bayan-Ula somon"
+    ],
+    "coords": [
+      49.70317,
+      96.3592
+    ],
+    "country": "Mongolia",
+    "key": "Altay-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 853,
+      "1935": 990,
+      "1944": 1045,
+      "1956": 1210,
+      "1969": 1705,
+      "1979": 2201,
+      "1989": 2640,
+      "2001": 2750,
+      "2005": 2898,
+      "2010": 2525,
+      "2015": 2605,
+      "2020": 2685,
+      "2025": 2553
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Höviyn Am-Mongolia": {
+    "name": "Höviyn Am",
+    "other_names": [
+      "Gurban bulag",
+      "Gurvanbulag",
+      "Gurban Buluk Sume",
+      "Gurban Bulak Somon",
+      "Gurban Bulag Suma",
+      "Gurban Bulak"
+    ],
+    "coords": [
+      47.23123,
+      98.5714
+    ],
+    "country": "Mongolia",
+    "key": "Höviyn Am-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 836,
+      "1935": 971,
+      "1944": 1025,
+      "1956": 1187,
+      "1969": 1673,
+      "1979": 2158,
+      "1989": 2589,
+      "2001": 2697,
+      "2005": 2406,
+      "2010": 2106,
+      "2015": 2025,
+      "2020": 2170,
+      "2025": 2075
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Üydzen-Mongolia": {
+    "name": "Üydzen",
+    "other_names": [
+      "Manlai",
+      "Manlay Somon",
+      "Manlay",
+      "Manlai-Somon",
+      "Manlay Suma"
+    ],
+    "coords": [
+      44.08216,
+      106.86985
+    ],
+    "country": "Mongolia",
+    "key": "Üydzen-Mongolia",
+    "region_id": "mng_umnugovi",
+    "region": "mng_umnugovi",
+    "population": {
+      "1918": 825,
+      "1935": 958,
+      "1944": 1012,
+      "1956": 1171,
+      "1969": 1650,
+      "1979": 2129,
+      "1989": 2555,
+      "2001": 2662,
+      "2005": 2735,
+      "2010": 2938,
+      "2015": 2569,
+      "2020": 2744,
+      "2025": 2604
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Turt-Mongolia": {
+    "name": "Turt",
+    "other_names": [
+      "Hanh",
+      "Hanga",
+      "Khankh",
+      "Hangin",
+      "Hanga Sumu",
+      "Hanga Suma"
+    ],
+    "coords": [
+      51.50725,
+      100.66257
+    ],
+    "country": "Mongolia",
+    "key": "Turt-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 745,
+      "1935": 866,
+      "1944": 913,
+      "1956": 1058,
+      "1969": 1491,
+      "1979": 1924,
+      "1989": 2308,
+      "2001": 2404,
+      "2005": 2371,
+      "2010": 2429,
+      "2015": 2718,
+      "2020": 3025,
+      "2025": 3026
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Chandmanĭ_Dornogovi-Mongolia": {
+    "name": "Chandmanĭ",
+    "other_names": [
+      "Altanshiree",
+      "Chandmani"
+    ],
+    "coords": [
+      45.53333,
+      110.46667
+    ],
+    "country": "Mongolia",
+    "key": "Chandmanĭ_Dornogovi-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1918": 543,
+      "1935": 631,
+      "1944": 666,
+      "1956": 771,
+      "1969": 1086,
+      "1979": 1402,
+      "1989": 1682,
+      "2001": 1752,
+      "2005": 1683,
+      "2010": 1391,
+      "2015": 1360,
+      "2020": 1432,
+      "2025": 3015
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Erhet-Mongolia": {
+    "name": "Erhet",
+    "other_names": [
+      "Mogot",
+      "Mogod Suma",
+      "Mogod",
+      "Mogot somon"
+    ],
+    "coords": [
+      48.27394,
+      102.9812
+    ],
+    "country": "Mongolia",
+    "key": "Erhet-Mongolia",
+    "region_id": "mng_bulgan",
+    "region": "mng_bulgan",
+    "population": {
+      "1918": 907,
+      "1935": 1054,
+      "1944": 1112,
+      "1956": 1288,
+      "1969": 1815,
+      "1979": 2342,
+      "1989": 2809,
+      "2001": 2926,
+      "2005": 2679,
+      "2010": 2561,
+      "2015": 2783,
+      "2020": 2768,
+      "2025": 2660
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dzüyl-Mongolia": {
+    "name": "Dzüyl",
+    "other_names": [
+      "Tonhil",
+      "Tonhil Suma",
+      "Tonhil Sumu",
+      "Tonkhil Somon",
+      "Tonkhil"
+    ],
+    "coords": [
+      46.30686,
+      93.90409
+    ],
+    "country": "Mongolia",
+    "key": "Dzüyl-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 809,
+      "1935": 939,
+      "1944": 992,
+      "1956": 1149,
+      "1969": 1618,
+      "1979": 2088,
+      "1989": 2505,
+      "2001": 2610,
+      "2005": 2173,
+      "2010": 2135,
+      "2015": 2015,
+      "2020": 2087,
+      "2025": 1994
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bulagiyn Denj-Mongolia": {
+    "name": "Bulagiyn Denj",
+    "other_names": [
+      "Bulgan"
+    ],
+    "coords": [
+      47.31869,
+      101.11576
+    ],
+    "country": "Mongolia",
+    "key": "Bulagiyn Denj-Mongolia",
+    "region_id": "mng_arkhangai",
+    "region": "mng_arkhangai",
+    "population": {
+      "1918": 770,
+      "1935": 895,
+      "1944": 944,
+      "1956": 1093,
+      "1969": 1540,
+      "1979": 1988,
+      "1989": 2385,
+      "2001": 2484,
+      "2005": 2447,
+      "2010": 2439,
+      "2015": 2639,
+      "2020": 2914,
+      "2025": 2972
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dzogsool-Mongolia": {
+    "name": "Dzogsool",
+    "other_names": [
+      "Bayan Tsagaan Suma",
+      "Bayan-Tsagan",
+      "Bayan Tsagaan Sumu",
+      "Bayan Tsagan Somon",
+      "Bayantsagaan"
+    ],
+    "coords": [
+      46.8,
+      107.15
+    ],
+    "country": "Mongolia",
+    "key": "Dzogsool-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 852,
+      "1935": 989,
+      "1944": 1044,
+      "1956": 1209,
+      "1969": 1704,
+      "1979": 2198,
+      "1989": 2639,
+      "2001": 2749,
+      "2005": 2240,
+      "2010": 1835,
+      "2015": 1773,
+      "2020": 1843,
+      "2025": 1801
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Hovd-Mongolia": {
+    "name": "Hovd",
+    "other_names": [
+      "Hovd Sum",
+      "Khovd District",
+      "Khovd",
+      "Khovd Sum"
+    ],
+    "coords": [
+      49.2743,
+      90.91375
+    ],
+    "country": "Mongolia",
+    "key": "Hovd-Mongolia",
+    "region_id": "mng_uvs",
+    "region": "mng_uvs",
+    "population": {
+      "1918": 922,
+      "1935": 1071,
+      "1944": 1130,
+      "1956": 1309,
+      "1969": 1845,
+      "1979": 2380,
+      "1989": 2856,
+      "2001": 2975,
+      "2005": 2523,
+      "2010": 2277,
+      "2015": 2463,
+      "2020": 2652,
+      "2025": 2545
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Hanhöhiy-Mongolia": {
+    "name": "Hanhöhiy",
+    "other_names": [
+      "Hanhohiy",
+      "Tümentsogt",
+      "Tumentsogt"
+    ],
+    "coords": [
+      47.61667,
+      112.13333
+    ],
+    "country": "Mongolia",
+    "key": "Hanhöhiy-Mongolia",
+    "region_id": "mng_sukhbaatar",
+    "region": "mng_sukhbaatar",
+    "population": {
+      "1918": 915,
+      "1935": 1062,
+      "1944": 1122,
+      "1956": 1299,
+      "1969": 1831,
+      "1979": 2362,
+      "1989": 2835,
+      "2001": 2952,
+      "2005": 2744,
+      "2010": 2401,
+      "2015": 2527,
+      "2020": 2651,
+      "2025": 2617
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Buyanbat-Mongolia": {
+    "name": "Buyanbat",
+    "other_names": [
+      "Jargalan",
+      "Dzhargalant",
+      "Dzhirgalant somon",
+      "Chzhirgalantu Somon",
+      "Chzhibgalantu Somon",
+      "Dzhirgalang"
+    ],
+    "coords": [
+      46.97838,
+      95.92532
+    ],
+    "country": "Mongolia",
+    "key": "Buyanbat-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 807,
+      "1935": 937,
+      "1944": 988,
+      "1956": 1145,
+      "1969": 1614,
+      "1979": 2082,
+      "1989": 2498,
+      "2001": 2602,
+      "2005": 2001,
+      "2010": 1674,
+      "2015": 1640,
+      "2020": 1715,
+      "2025": 1651
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bulgan-Mongolia": {
+    "name": "Bulgan",
+    "other_names": [
+      "Bulagan Bulag"
+    ],
+    "coords": [
+      44.09745,
+      103.54288
+    ],
+    "country": "Mongolia",
+    "key": "Bulgan-Mongolia",
+    "region_id": "mng_umnugovi",
+    "region": "mng_umnugovi",
+    "population": {
+      "1918": 769,
+      "1935": 894,
+      "1944": 944,
+      "1956": 1093,
+      "1969": 1540,
+      "1979": 1986,
+      "1989": 2384,
+      "2001": 2483,
+      "2005": 2495,
+      "2010": 2616,
+      "2015": 1963,
+      "2020": 1980,
+      "2025": 1702
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ulaan-Uul-Mongolia": {
+    "name": "Ulaan-Uul",
+    "other_names": [
+      "Erdeni Sume",
+      "Erdeni Suma",
+      "Erdeni Somon",
+      "Erdene",
+      "Erdeni"
+    ],
+    "coords": [
+      44.33333,
+      111.23333
+    ],
+    "country": "Mongolia",
+    "key": "Ulaan-Uul-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1918": 829,
+      "1935": 963,
+      "1944": 1017,
+      "1956": 1178,
+      "1969": 1660,
+      "1979": 2142,
+      "1989": 2570,
+      "2001": 2677,
+      "2005": 2500,
+      "2010": 2394,
+      "2015": 2292,
+      "2020": 2289,
+      "2025": 2256
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayangol-Mongolia": {
+    "name": "Bayangol",
+    "other_names": [
+      "Bugat"
+    ],
+    "coords": [
+      45.55655,
+      94.36449
+    ],
+    "country": "Mongolia",
+    "key": "Bayangol-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 895,
+      "1935": 1038,
+      "1944": 1097,
+      "1956": 1269,
+      "1969": 1789,
+      "1979": 2309,
+      "1989": 2771,
+      "2001": 2885,
+      "2005": 2767,
+      "2010": 2262,
+      "2015": 2330,
+      "2020": 2307,
+      "2025": 2248
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Balgatay-Mongolia": {
+    "name": "Balgatay",
+    "other_names": [
+      "Shiluustei",
+      "Shilusutu",
+      "Shilusutu Sume",
+      "Shiluustey"
+    ],
+    "coords": [
+      46.9,
+      97.15
+    ],
+    "country": "Mongolia",
+    "key": "Balgatay-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 886,
+      "1935": 1029,
+      "1944": 1086,
+      "1956": 1258,
+      "1969": 1771,
+      "1979": 2286,
+      "1989": 2744,
+      "2001": 2858,
+      "2005": 2481,
+      "2010": 2118,
+      "2015": 1861,
+      "2020": 1909,
+      "2025": 1801
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bulgan_Khuvsgul-Mongolia": {
+    "name": "Bulgan",
+    "other_names": [
+      "Tsagaan-Uur",
+      "Tsagaan Uur Suma",
+      "Tsagaan Üür Suma",
+      "Cagan-Ur",
+      "Tsagaan uure sumu"
+    ],
+    "coords": [
+      50.54194,
+      101.51417
+    ],
+    "country": "Mongolia",
+    "key": "Bulgan_Khuvsgul-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 737,
+      "1935": 856,
+      "1944": 903,
+      "1956": 1046,
+      "1969": 1475,
+      "1979": 1903,
+      "1989": 2283,
+      "2001": 2378,
+      "2005": 2267,
+      "2010": 2215,
+      "2015": 2487,
+      "2020": 2627,
+      "2025": 2622
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Jargalant_GoviAltai-Mongolia": {
+    "name": "Jargalant",
+    "other_names": [
+      "Bigger",
+      "Biger",
+      "Beger Somon",
+      "Biger Suma",
+      "Beger"
+    ],
+    "coords": [
+      45.70954,
+      97.17596
+    ],
+    "country": "Mongolia",
+    "key": "Jargalant_GoviAltai-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 765,
+      "1935": 888,
+      "1944": 937,
+      "1956": 1085,
+      "1969": 1530,
+      "1979": 1974,
+      "1989": 2368,
+      "2001": 2467,
+      "2005": 2199,
+      "2010": 1983,
+      "2015": 1963,
+      "2020": 2071,
+      "2025": 2020
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayan_Dornogovi-Mongolia": {
+    "name": "Bayan",
+    "other_names": [
+      "Ihe hete sumu",
+      "Ikhe-Khete",
+      "Ihhet",
+      "Ikhkhet",
+      "Ihe hete"
+    ],
+    "coords": [
+      46.25,
+      110.16667
+    ],
+    "country": "Mongolia",
+    "key": "Bayan_Dornogovi-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1918": 890,
+      "1935": 1032,
+      "1944": 1090,
+      "1956": 1262,
+      "1969": 1778,
+      "1979": 2295,
+      "1989": 2754,
+      "2001": 2869,
+      "2005": 2316,
+      "2010": 2289,
+      "2015": 2206,
+      "2020": 2235,
+      "2025": 2126
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dalay-Mongolia": {
+    "name": "Dalay",
+    "other_names": [
+      "Baishintu",
+      "Baishinte",
+      "Bayandalai",
+      "Bayan Dalai Baishintu Khit",
+      "Bayandalay"
+    ],
+    "coords": [
+      43.46787,
+      103.51284
+    ],
+    "country": "Mongolia",
+    "key": "Dalay-Mongolia",
+    "region_id": "mng_umnugovi",
+    "region": "mng_umnugovi",
+    "population": {
+      "1918": 756,
+      "1935": 879,
+      "1944": 927,
+      "1956": 1074,
+      "1969": 1513,
+      "1979": 1951,
+      "1989": 2342,
+      "2001": 2439,
+      "2005": 2373,
+      "2010": 2485,
+      "2015": 1929,
+      "2020": 1946,
+      "2025": 1721
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Talshand-Mongolia": {
+    "name": "Talshand",
+    "other_names": [
+      "Chindamani",
+      "Chindamani Somon",
+      "Chandmanĭ",
+      "Chindamani Suma",
+      "Chandmani"
+    ],
+    "coords": [
+      45.33333,
+      97.98333
+    ],
+    "country": "Mongolia",
+    "key": "Talshand-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 886,
+      "1935": 1029,
+      "1944": 1086,
+      "1956": 1258,
+      "1969": 1772,
+      "1979": 2287,
+      "1989": 2744,
+      "2001": 2859,
+      "2005": 2251,
+      "2010": 2190,
+      "2015": 2312,
+      "2020": 2415,
+      "2025": 2402
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Sayhan-Ovoo-Mongolia": {
+    "name": "Sayhan-Ovoo",
+    "other_names": [
+      "Sajkhan-Ovoo",
+      "Сайхан-Овоо",
+      "Sajkhan-Ovoo Sum",
+      "Saikhan-Ovoo",
+      "Sayhan-Ovoo Sum"
+    ],
+    "coords": [
+      45.4464,
+      103.89977
+    ],
+    "country": "Mongolia",
+    "key": "Sayhan-Ovoo-Mongolia",
+    "region_id": "mng_dundgovi",
+    "region": "mng_dundgovi",
+    "population": {
+      "1918": 784,
+      "1935": 911,
+      "1944": 961,
+      "1956": 1113,
+      "1969": 1568,
+      "1979": 2024,
+      "1989": 2428,
+      "2001": 2530,
+      "2005": 2368,
+      "2010": 2087,
+      "2015": 2086,
+      "2020": 2043,
+      "2025": 1964
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dzalaa-Mongolia": {
+    "name": "Dzalaa",
+    "other_names": [
+      "Shinejinst"
+    ],
+    "coords": [
+      44.53333,
+      99.26667
+    ],
+    "country": "Mongolia",
+    "key": "Dzalaa-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 729,
+      "1935": 847,
+      "1944": 893,
+      "1956": 1034,
+      "1969": 1457,
+      "1979": 1881,
+      "1989": 2257,
+      "2001": 2350,
+      "2005": 2104,
+      "2010": 2057,
+      "2015": 2225,
+      "2020": 2411,
+      "2025": 2549
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tseel-Mongolia": {
+    "name": "Tseel",
+    "other_names": [
+      "Tseel Suma",
+      "Tseel' Somon",
+      "Tseel' sumu",
+      "Tseel’ Somon"
+    ],
+    "coords": [
+      45.56667,
+      95.86667
+    ],
+    "country": "Mongolia",
+    "key": "Tseel-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 793,
+      "1935": 920,
+      "1944": 971,
+      "1956": 1124,
+      "1969": 1584,
+      "1979": 2044,
+      "1989": 2454,
+      "2001": 2556,
+      "2005": 1934,
+      "2010": 1909,
+      "2015": 2039,
+      "2020": 2184,
+      "2025": 2095
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Holboo-Mongolia": {
+    "name": "Holboo",
+    "other_names": [
+      "Sandamargatsa somon",
+      "Santmargats",
+      "Sandamargatsa",
+      "Sandamargatsa Suma",
+      "Saidamargatsa"
+    ],
+    "coords": [
+      48.58876,
+      95.43257
+    ],
+    "country": "Mongolia",
+    "key": "Holboo-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 739,
+      "1935": 859,
+      "1944": 906,
+      "1956": 1049,
+      "1969": 1479,
+      "1979": 1908,
+      "1989": 2289,
+      "2001": 2385,
+      "2005": 2814,
+      "2010": 1717,
+      "2015": 1640,
+      "2020": 1652,
+      "2025": 1601
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayan-Adarga-Mongolia": {
+    "name": "Bayan-Adarga",
+    "other_names": [
+      "Bajan-Adarga Sum",
+      "Bajan-Adarga",
+      "Bayan-Adarga Sum",
+      "Баян-Адарга"
+    ],
+    "coords": [
+      48.54661,
+      111.08345
+    ],
+    "country": "Mongolia",
+    "key": "Bayan-Adarga-Mongolia",
+    "region_id": "mng_khentii",
+    "region": "mng_khentii",
+    "population": {
+      "1918": 695,
+      "1935": 807,
+      "1944": 852,
+      "1956": 986,
+      "1969": 1390,
+      "1979": 1794,
+      "1989": 2152,
+      "2001": 2242,
+      "2005": 2322,
+      "2010": 2113,
+      "2015": 2296,
+      "2020": 2354,
+      "2025": 2450
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Sergelen_Dornod-Mongolia": {
+    "name": "Sergelen",
+    "other_names": [],
+    "coords": [
+      48.56667,
+      114.08333
+    ],
+    "country": "Mongolia",
+    "key": "Sergelen_Dornod-Mongolia",
+    "region_id": "mng_dornod",
+    "region": "mng_dornod",
+    "population": {
+      "1918": 728,
+      "1935": 846,
+      "1944": 893,
+      "1956": 1034,
+      "1969": 1456,
+      "1979": 1879,
+      "1989": 2255,
+      "2001": 2349,
+      "2005": 1954,
+      "2010": 1859,
+      "2015": 1774,
+      "2020": 1867,
+      "2025": 1886
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Amardalay-Mongolia": {
+    "name": "Amardalay",
+    "other_names": [
+      "Delgertsogt",
+      "Delger Tsogto Suma",
+      "Delger Tsogtuin Khure",
+      "Delger Tsogto",
+      "Delger Tsogtu Somon",
+      "Del'ger tsogtu sumu"
+    ],
+    "coords": [
+      46.12572,
+      106.37426
+    ],
+    "country": "Mongolia",
+    "key": "Amardalay-Mongolia",
+    "region_id": "mng_dundgovi",
+    "region": "mng_dundgovi",
+    "population": {
+      "1918": 774,
+      "1935": 899,
+      "1944": 950,
+      "1956": 1099,
+      "1969": 1549,
+      "1979": 2000,
+      "1989": 2399,
+      "2001": 2499,
+      "2005": 2067,
+      "2010": 1502,
+      "2015": 1526,
+      "2020": 1621,
+      "2025": 1429
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ulaanjirem-Mongolia": {
+    "name": "Ulaanjirem",
+    "other_names": [
+      "Holot Sumu",
+      "Horuto",
+      "Holodo Suma",
+      "Khuld",
+      "Holodo",
+      "Huld"
+    ],
+    "coords": [
+      45.05,
+      105.56667
+    ],
+    "country": "Mongolia",
+    "key": "Ulaanjirem-Mongolia",
+    "region_id": "mng_dundgovi",
+    "region": "mng_dundgovi",
+    "population": {
+      "1918": 728,
+      "1935": 846,
+      "1944": 892,
+      "1956": 1033,
+      "1969": 1456,
+      "1979": 1879,
+      "1989": 2255,
+      "2001": 2349,
+      "2005": 2147,
+      "2010": 1822,
+      "2015": 2153,
+      "2020": 2215,
+      "2025": 1983
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dzavhan-Mongolia": {
+    "name": "Dzavhan",
+    "other_names": [
+      "Zavkhan Sum",
+      "Dzavhan Sum",
+      "Zavkhan",
+      "Завхан",
+      "Zavhan District"
+    ],
+    "coords": [
+      48.80551,
+      93.10913
+    ],
+    "country": "Mongolia",
+    "key": "Dzavhan-Mongolia",
+    "region_id": "mng_uvs",
+    "region": "mng_uvs",
+    "population": {
+      "1918": 738,
+      "1935": 857,
+      "1944": 904,
+      "1956": 1047,
+      "1969": 1476,
+      "1979": 1904,
+      "1989": 2285,
+      "2001": 2380,
+      "2005": 1937,
+      "2010": 1703,
+      "2015": 1685,
+      "2020": 1782,
+      "2025": 1754
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Harmod-Mongolia": {
+    "name": "Harmod",
+    "other_names": [
+      "Sagil",
+      "Sagli",
+      "Sagli Suma",
+      "Sagli Sume"
+    ],
+    "coords": [
+      50.3413,
+      91.60641
+    ],
+    "country": "Mongolia",
+    "key": "Harmod-Mongolia",
+    "region_id": "mng_uvs",
+    "region": "mng_uvs",
+    "population": {
+      "1918": 702,
+      "1935": 815,
+      "1944": 861,
+      "1956": 996,
+      "1969": 1404,
+      "1979": 1812,
+      "1989": 2175,
+      "2001": 2265,
+      "2005": 2030,
+      "2010": 2061,
+      "2015": 2090,
+      "2020": 2267,
+      "2025": 2282
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tegsh-Mongolia": {
+    "name": "Tegsh",
+    "other_names": [
+      "Tsetsen-Uul"
+    ],
+    "coords": [
+      48.75132,
+      95.99974
+    ],
+    "country": "Mongolia",
+    "key": "Tegsh-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 786,
+      "1935": 913,
+      "1944": 965,
+      "1956": 1116,
+      "1969": 1573,
+      "1979": 2030,
+      "1989": 2436,
+      "2001": 2538,
+      "2005": 2053,
+      "2010": 1722,
+      "2015": 1733,
+      "2020": 1658,
+      "2025": 1480
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayan_Khentii-Mongolia": {
+    "name": "Bayan",
+    "other_names": [
+      "Bayan Hudag",
+      "Bayanhutag",
+      "Bayankhutag",
+      "Baan Khuduk"
+    ],
+    "coords": [
+      47.16667,
+      110.81667
+    ],
+    "country": "Mongolia",
+    "key": "Bayan_Khentii-Mongolia",
+    "region_id": "mng_khentii",
+    "region": "mng_khentii",
+    "population": {
+      "1918": 719,
+      "1935": 834,
+      "1944": 881,
+      "1956": 1020,
+      "1969": 1437,
+      "1979": 1855,
+      "1989": 2226,
+      "2001": 2318,
+      "2005": 2099,
+      "2010": 1955,
+      "2015": 2112,
+      "2020": 2435,
+      "2025": 2346
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsant-Mongolia": {
+    "name": "Tsant",
+    "other_names": [
+      "Deren Suma",
+      "Deren sumu",
+      "Deren Somon",
+      "Dereng",
+      "Deren"
+    ],
+    "coords": [
+      46.18333,
+      106.71667
+    ],
+    "country": "Mongolia",
+    "key": "Tsant-Mongolia",
+    "region_id": "mng_dundgovi",
+    "region": "mng_dundgovi",
+    "population": {
+      "1918": 763,
+      "1935": 885,
+      "1944": 934,
+      "1956": 1082,
+      "1969": 1524,
+      "1979": 1967,
+      "1989": 2360,
+      "2001": 2459,
+      "2005": 2317,
+      "2010": 1917,
+      "2015": 2036,
+      "2020": 2161,
+      "2025": 2092
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Delgermörön-Mongolia": {
+    "name": "Delgermörön",
+    "other_names": [
+      "Hureemaral",
+      "Khureemaral",
+      "Khüreemaral"
+    ],
+    "coords": [
+      46.40946,
+      98.28712
+    ],
+    "country": "Mongolia",
+    "key": "Delgermörön-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 727,
+      "1935": 845,
+      "1944": 892,
+      "1956": 1033,
+      "1969": 1456,
+      "1979": 1878,
+      "1989": 2253,
+      "2001": 2347,
+      "2005": 1906,
+      "2010": 1658,
+      "2015": 1650,
+      "2020": 1684,
+      "2025": 1649
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayasgalant-Mongolia": {
+    "name": "Bayasgalant",
+    "other_names": [
+      "Bayanjargalan"
+    ],
+    "coords": [
+      47.17945,
+      108.25996
+    ],
+    "country": "Mongolia",
+    "key": "Bayasgalant-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 508,
+      "1935": 590,
+      "1944": 624,
+      "1956": 722,
+      "1969": 1017,
+      "1979": 1313,
+      "1989": 1575,
+      "2001": 1641,
+      "2005": 1409,
+      "2010": 1396,
+      "2015": 1446,
+      "2020": 1505,
+      "2025": 2244
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsahir-Mongolia": {
+    "name": "Tsahir",
+    "other_names": [
+      "Tsakhir",
+      "Cakhir",
+      "Tsahir sumu",
+      "Tsahir Suma"
+    ],
+    "coords": [
+      48.07972,
+      98.85167
+    ],
+    "country": "Mongolia",
+    "key": "Tsahir-Mongolia",
+    "region_id": "mng_arkhangai",
+    "region": "mng_arkhangai",
+    "population": {
+      "1918": 710,
+      "1935": 825,
+      "1944": 870,
+      "1956": 1008,
+      "1969": 1420,
+      "1979": 1833,
+      "1989": 2199,
+      "2001": 2290,
+      "2005": 2130,
+      "2010": 2150,
+      "2015": 2412,
+      "2020": 2510,
+      "2025": 2490
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Sharhulsan-Mongolia": {
+    "name": "Sharhulsan",
+    "other_names": [
+      "Mandal-Obo",
+      "Mandal-Ovoo",
+      "Mandal Oboo",
+      "Mandal Obo Somon",
+      "Mandal Oboo Suma"
+    ],
+    "coords": [
+      44.65,
+      104.05
+    ],
+    "country": "Mongolia",
+    "key": "Sharhulsan-Mongolia",
+    "region_id": "mng_umnugovi",
+    "region": "mng_umnugovi",
+    "population": {
+      "1918": 773,
+      "1935": 897,
+      "1944": 947,
+      "1956": 1097,
+      "1969": 1545,
+      "1979": 1994,
+      "1989": 2393,
+      "2001": 2493,
+      "2005": 2234,
+      "2010": 2289,
+      "2015": 1653,
+      "2020": 1657,
+      "2025": 1544
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Hujirt_Tuv-Mongolia": {
+    "name": "Hujirt",
+    "other_names": [
+      "Del'ger han sumu",
+      "Delger Haan Suma",
+      "Delger somon",
+      "Del'ger-khan-Sumu",
+      "Delgerkhaan",
+      "Delger han"
+    ],
+    "coords": [
+      46.6,
+      104.58333
+    ],
+    "country": "Mongolia",
+    "key": "Hujirt_Tuv-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 784,
+      "1935": 909,
+      "1944": 961,
+      "1956": 1112,
+      "1969": 1567,
+      "1979": 2022,
+      "1989": 2426,
+      "2001": 2528,
+      "2005": 2048,
+      "2010": 1776,
+      "2015": 1728,
+      "2020": 1861,
+      "2025": 1853
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Altai-Mongolia": {
+    "name": "Altai",
+    "other_names": [
+      "Altaj",
+      "Altay",
+      "Jusenbulag",
+      "Altaï"
+    ],
+    "coords": [
+      46.37222,
+      96.25833
+    ],
+    "country": "Mongolia",
+    "key": "Altai-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 716,
+      "1935": 832,
+      "1944": 878,
+      "1956": 1017,
+      "1969": 1433,
+      "1979": 1849,
+      "1989": 2219,
+      "2001": 2311,
+      "2005": 2151,
+      "2010": 1974,
+      "2015": 1985,
+      "2020": 2000,
+      "2025": 1792
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Arguut-Mongolia": {
+    "name": "Arguut",
+    "other_names": [
+      "Guchin Suma",
+      "Guchin usu sumu",
+      "Guchin-Us",
+      "Guchin Usa Suma",
+      "Guchin",
+      "Guchin somon"
+    ],
+    "coords": [
+      45.46278,
+      102.42056
+    ],
+    "country": "Mongolia",
+    "key": "Arguut-Mongolia",
+    "region_id": "mng_uvurkhangai",
+    "region": "mng_uvurkhangai",
+    "population": {
+      "1918": 759,
+      "1935": 882,
+      "1944": 931,
+      "1956": 1078,
+      "1969": 1519,
+      "1979": 1960,
+      "1989": 2351,
+      "2001": 2450,
+      "2005": 2086,
+      "2010": 2112,
+      "2015": 2200,
+      "2020": 2249,
+      "2025": 2055
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dzag-Mongolia": {
+    "name": "Dzag",
+    "other_names": [
+      "Zag Sum",
+      "Zag",
+      "Dzag Sum",
+      "Zag District"
+    ],
+    "coords": [
+      46.93725,
+      99.16655
+    ],
+    "country": "Mongolia",
+    "key": "Dzag-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 705,
+      "1935": 819,
+      "1944": 865,
+      "1956": 1001,
+      "1969": 1410,
+      "1979": 1820,
+      "1989": 2184,
+      "2001": 2275,
+      "2005": 2084,
+      "2010": 1865,
+      "2015": 1920,
+      "2020": 2003,
+      "2025": 1936
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Sharga_GoviAltai-Mongolia": {
+    "name": "Sharga",
+    "other_names": [],
+    "coords": [
+      46.25,
+      95.26667
+    ],
+    "country": "Mongolia",
+    "key": "Sharga_GoviAltai-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 760,
+      "1935": 883,
+      "1944": 932,
+      "1956": 1079,
+      "1969": 1520,
+      "1979": 1961,
+      "1989": 2354,
+      "2001": 2452,
+      "2005": 2320,
+      "2010": 1917,
+      "2015": 2037,
+      "2020": 2040,
+      "2025": 2029
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Eg-Mongolia": {
+    "name": "Eg",
+    "other_names": [
+      "Batshireht",
+      "Batshireet",
+      "Батширэт"
+    ],
+    "coords": [
+      48.68333,
+      110.18333
+    ],
+    "country": "Mongolia",
+    "key": "Eg-Mongolia",
+    "region_id": "mng_khentii",
+    "region": "mng_khentii",
+    "population": {
+      "1918": 737,
+      "1935": 856,
+      "1944": 903,
+      "1956": 1046,
+      "1969": 1475,
+      "1979": 1903,
+      "1989": 2283,
+      "2001": 2378,
+      "2005": 2089,
+      "2010": 1999,
+      "2015": 2244,
+      "2020": 2423,
+      "2025": 2367
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Sangiyn Dalay-Mongolia": {
+    "name": "Sangiyn Dalay",
+    "other_names": [
+      "Erdeni Sume",
+      "Erdeni Suma",
+      "Erdeni Somon",
+      "Erdene",
+      "Erdeni"
+    ],
+    "coords": [
+      45.13333,
+      97.75
+    ],
+    "country": "Mongolia",
+    "key": "Sangiyn Dalay-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 748,
+      "1935": 868,
+      "1944": 917,
+      "1956": 1061,
+      "1969": 1494,
+      "1979": 1929,
+      "1989": 2314,
+      "2001": 2411,
+      "2005": 2093,
+      "2010": 2297,
+      "2015": 2203,
+      "2020": 2354,
+      "2025": 2303
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bodĭ-Mongolia": {
+    "name": "Bodĭ",
+    "other_names": [
+      "Dzhinsetu",
+      "Jinst",
+      "Djinsetu Sume",
+      "Chzhinsetu somon",
+      "Dzhinsetu-Sumu",
+      "Dzhinsetu somon"
+    ],
+    "coords": [
+      45.41171,
+      100.574
+    ],
+    "country": "Mongolia",
+    "key": "Bodĭ-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 717,
+      "1935": 833,
+      "1944": 879,
+      "1956": 1017,
+      "1969": 1434,
+      "1979": 1850,
+      "1989": 2221,
+      "2001": 2313,
+      "2005": 1930,
+      "2010": 1901,
+      "2015": 2083,
+      "2020": 2217,
+      "2025": 2096
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Altan-Mongolia": {
+    "name": "Altan",
+    "other_names": [
+      "Erdenekhairkhan",
+      "Erdenehayrhan",
+      "Erdenekhaïrkhan"
+    ],
+    "coords": [
+      48.11667,
+      95.71667
+    ],
+    "country": "Mongolia",
+    "key": "Altan-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 763,
+      "1935": 886,
+      "1944": 935,
+      "1956": 1082,
+      "1969": 1526,
+      "1979": 1969,
+      "1989": 2362,
+      "2001": 2461,
+      "2005": 1846,
+      "2010": 1542,
+      "2015": 1635,
+      "2020": 1827,
+      "2025": 1797
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Maanĭt-Mongolia": {
+    "name": "Maanĭt",
+    "other_names": [
+      "Bayan Uula Suma",
+      "Bayan ula sumu",
+      "Bayan Suma",
+      "Bayan",
+      "Bayan Somon"
+    ],
+    "coords": [
+      47.25,
+      107.53333
+    ],
+    "country": "Mongolia",
+    "key": "Maanĭt-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 660,
+      "1935": 767,
+      "1944": 809,
+      "1956": 937,
+      "1969": 1321,
+      "1979": 1704,
+      "1989": 2045,
+      "2001": 2130,
+      "2005": 1885,
+      "2010": 1808,
+      "2015": 1993,
+      "2020": 2165,
+      "2025": 1985
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Jargalthaan-Mongolia": {
+    "name": "Jargalthaan",
+    "other_names": [
+      "Jargaltkhaan"
+    ],
+    "coords": [
+      47.49308,
+      109.47258
+    ],
+    "country": "Mongolia",
+    "key": "Jargalthaan-Mongolia",
+    "region_id": "mng_khentii",
+    "region": "mng_khentii",
+    "population": {
+      "1918": 619,
+      "1935": 719,
+      "1944": 759,
+      "1956": 879,
+      "1969": 1239,
+      "1979": 1598,
+      "1989": 1917,
+      "2001": 1997,
+      "2005": 1834,
+      "2010": 1737,
+      "2015": 1922,
+      "2020": 2133,
+      "2025": 2051
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dund-Urt-Mongolia": {
+    "name": "Dund-Urt",
+    "other_names": [
+      "Bayan tsogtu sumu",
+      "Bayan Tsogtu Somon",
+      "Bayantsogt",
+      "Bayan Tsogto Suma",
+      "Bayan Tsogtu",
+      "Bayan-tsokuto"
+    ],
+    "coords": [
+      48.03791,
+      105.9219
+    ],
+    "country": "Mongolia",
+    "key": "Dund-Urt-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 729,
+      "1935": 847,
+      "1944": 893,
+      "1956": 1035,
+      "1969": 1459,
+      "1979": 1881,
+      "1989": 2257,
+      "2001": 2352,
+      "2005": 1899,
+      "2010": 1925,
+      "2015": 1883,
+      "2020": 1773,
+      "2025": 1815
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Havtsal-Mongolia": {
+    "name": "Havtsal",
+    "other_names": [
+      "Turgen",
+      "Türgen",
+      "Turgehn",
+      "Тургэн"
+    ],
+    "coords": [
+      50.1,
+      91.66667
+    ],
+    "country": "Mongolia",
+    "key": "Havtsal-Mongolia",
+    "region_id": "mng_uvs",
+    "region": "mng_uvs",
+    "population": {
+      "1918": 684,
+      "1935": 795,
+      "1944": 838,
+      "1956": 971,
+      "1969": 1369,
+      "1979": 1766,
+      "1989": 2119,
+      "2001": 2208,
+      "2005": 1809,
+      "2010": 1977,
+      "2015": 2053,
+      "2020": 2059,
+      "2025": 2049
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayanbulag-Mongolia": {
+    "name": "Bayanbulag",
+    "other_names": [
+      "Bayan bulag sumu",
+      "Bayan Bulak Somon",
+      "Bayan Bulag Suma",
+      "Bayan Bulak"
+    ],
+    "coords": [
+      46.80981,
+      98.09006
+    ],
+    "country": "Mongolia",
+    "key": "Bayanbulag-Mongolia",
+    "region_id": "mng_bayankhongor",
+    "region": "mng_bayankhongor",
+    "population": {
+      "1918": 723,
+      "1935": 840,
+      "1944": 887,
+      "1956": 1027,
+      "1969": 1448,
+      "1979": 1867,
+      "1989": 2241,
+      "2001": 2335,
+      "2005": 2172,
+      "2010": 1859,
+      "2015": 1769,
+      "2020": 1903,
+      "2025": 1777
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bugat_Bulgan-Mongolia": {
+    "name": "Bugat",
+    "other_names": [
+      "Бугат"
+    ],
+    "coords": [
+      49.06667,
+      103.66583
+    ],
+    "country": "Mongolia",
+    "key": "Bugat_Bulgan-Mongolia",
+    "region_id": "mng_bulgan",
+    "region": "mng_bulgan",
+    "population": {
+      "1918": 690,
+      "1935": 800,
+      "1944": 845,
+      "1956": 978,
+      "1969": 1379,
+      "1979": 1779,
+      "1989": 2134,
+      "2001": 2224,
+      "2005": 1945,
+      "2010": 1826,
+      "2015": 2286,
+      "2020": 2293,
+      "2025": 2320
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Duut-Mongolia": {
+    "name": "Duut",
+    "other_names": [],
+    "coords": [
+      47.51667,
+      91.63333
+    ],
+    "country": "Mongolia",
+    "key": "Duut-Mongolia",
+    "region_id": "mng_khovd",
+    "region": "mng_khovd",
+    "population": {
+      "1918": 680,
+      "1935": 790,
+      "1944": 833,
+      "1956": 965,
+      "1969": 1360,
+      "1979": 1755,
+      "1989": 2106,
+      "2001": 2194,
+      "2005": 1915,
+      "2010": 1912,
+      "2015": 1963,
+      "2020": 2003,
+      "2025": 1707
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsagaan-Ovoo_Dundgovi-Mongolia": {
+    "name": "Tsagaan-Ovoo",
+    "other_names": [
+      "Luus",
+      "Lus Somon",
+      "Lus",
+      "Los",
+      "Loosa sumu"
+    ],
+    "coords": [
+      45.50719,
+      105.75594
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaan-Ovoo_Dundgovi-Mongolia",
+    "region_id": "mng_dundgovi",
+    "region": "mng_dundgovi",
+    "population": {
+      "1918": 622,
+      "1935": 723,
+      "1944": 763,
+      "1956": 884,
+      "1969": 1245,
+      "1979": 1606,
+      "1989": 1927,
+      "2001": 2007,
+      "2005": 1756,
+      "2010": 1592,
+      "2015": 1669,
+      "2020": 1750,
+      "2025": 1618
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Songino-Mongolia": {
+    "name": "Songino",
+    "other_names": [
+      "Songina sumu",
+      "Songina",
+      "Songina somon",
+      "Songino District"
+    ],
+    "coords": [
+      48.88333,
+      95.88333
+    ],
+    "country": "Mongolia",
+    "key": "Songino-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 693,
+      "1935": 805,
+      "1944": 849,
+      "1956": 983,
+      "1969": 1385,
+      "1979": 1787,
+      "1989": 2145,
+      "2001": 2235,
+      "2005": 1971,
+      "2010": 1627,
+      "2015": 1564,
+      "2020": 1582,
+      "2025": 1579
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Enhtal-Mongolia": {
+    "name": "Enhtal",
+    "other_names": [
+      "Sant",
+      "Энхтал",
+      "Ehnkhtal"
+    ],
+    "coords": [
+      49.2475,
+      105.37361
+    ],
+    "country": "Mongolia",
+    "key": "Enhtal-Mongolia",
+    "region_id": "mng_selenge",
+    "region": "mng_selenge",
+    "population": {
+      "1918": 643,
+      "1935": 747,
+      "1944": 788,
+      "1956": 912,
+      "1969": 1286,
+      "1979": 1660,
+      "1989": 1991,
+      "2001": 2074,
+      "2005": 2041,
+      "2010": 2015,
+      "2015": 1993,
+      "2020": 2049,
+      "2025": 1955
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsoohor-Mongolia": {
+    "name": "Tsoohor",
+    "other_names": [
+      "Hurmeiin Suma",
+      "Hürmeiin Suma",
+      "Hurmiin Suma",
+      "Hurmen",
+      "Hürmen",
+      "Khurmen"
+    ],
+    "coords": [
+      43.30657,
+      104.07417
+    ],
+    "country": "Mongolia",
+    "key": "Tsoohor-Mongolia",
+    "region_id": "mng_umnugovi",
+    "region": "mng_umnugovi",
+    "population": {
+      "1918": 664,
+      "1935": 771,
+      "1944": 815,
+      "1956": 943,
+      "1969": 1328,
+      "1979": 1714,
+      "1989": 2057,
+      "2001": 2142,
+      "2005": 2035,
+      "2010": 2055,
+      "2015": 1580,
+      "2020": 1559,
+      "2025": 1366
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Öndörhoshuu-Mongolia": {
+    "name": "Öndörhoshuu",
+    "other_names": [
+      "Bulgan",
+      "Öndörhushuu",
+      "OEndoerhushuu"
+    ],
+    "coords": [
+      48.0,
+      113.93333
+    ],
+    "country": "Mongolia",
+    "key": "Öndörhoshuu-Mongolia",
+    "region_id": "mng_dornod",
+    "region": "mng_dornod",
+    "population": {
+      "1918": 671,
+      "1935": 779,
+      "1944": 822,
+      "1956": 952,
+      "1969": 1342,
+      "1979": 1731,
+      "1989": 2078,
+      "2001": 2165,
+      "2005": 1961,
+      "2010": 1717,
+      "2015": 1766,
+      "2020": 2116,
+      "2025": 2250
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Hungiy-Mongolia": {
+    "name": "Hungiy",
+    "other_names": [
+      "Urgomal somon",
+      "Urgomal",
+      "Urgamal Suma",
+      "Urgamal"
+    ],
+    "coords": [
+      48.51672,
+      94.29428
+    ],
+    "country": "Mongolia",
+    "key": "Hungiy-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 684,
+      "1935": 794,
+      "1944": 838,
+      "1956": 971,
+      "1969": 1367,
+      "1979": 1765,
+      "1989": 2117,
+      "2001": 2205,
+      "2005": 1832,
+      "2010": 1286,
+      "2015": 1275,
+      "2020": 1382,
+      "2025": 1288
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Hushaat-Mongolia": {
+    "name": "Hushaat",
+    "other_names": [
+      "Hushaat District",
+      "Hushaat Sum",
+      "Khushaat Sum",
+      "Khushaat"
+    ],
+    "coords": [
+      49.88269,
+      105.65758
+    ],
+    "country": "Mongolia",
+    "key": "Hushaat-Mongolia",
+    "region_id": "mng_selenge",
+    "region": "mng_selenge",
+    "population": {
+      "1918": 379,
+      "1935": 440,
+      "1944": 465,
+      "1956": 538,
+      "1969": 759,
+      "1979": 978,
+      "1989": 1174,
+      "2001": 1223,
+      "2005": 1803,
+      "2010": 1506,
+      "2015": 1708,
+      "2020": 1925,
+      "2025": 1854
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Narst-Mongolia": {
+    "name": "Narst",
+    "other_names": [
+      "Arhustai",
+      "Arkhust",
+      "Arhust"
+    ],
+    "coords": [
+      47.716,
+      107.79734
+    ],
+    "country": "Mongolia",
+    "key": "Narst-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 627,
+      "1935": 728,
+      "1944": 769,
+      "1956": 890,
+      "1969": 1254,
+      "1979": 1618,
+      "1989": 1943,
+      "2001": 2023,
+      "2005": 1571,
+      "2010": 1217,
+      "2015": 1218,
+      "2020": 1305,
+      "2025": 1245
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsenhermandal-Mongolia": {
+    "name": "Tsenhermandal",
+    "other_names": [
+      "Cehnkhehrmandal",
+      "Tsenhermandal Sum",
+      "Cehnkhehrmandal Sum",
+      "Tsenkhermandal"
+    ],
+    "coords": [
+      47.73886,
+      109.05029
+    ],
+    "country": "Mongolia",
+    "key": "Tsenhermandal-Mongolia",
+    "region_id": "mng_khentii",
+    "region": "mng_khentii",
+    "population": {
+      "1918": 577,
+      "1935": 670,
+      "1944": 707,
+      "1956": 818,
+      "1969": 1153,
+      "1979": 1488,
+      "1989": 1785,
+      "2001": 1860,
+      "2005": 1522,
+      "2010": 1533,
+      "2015": 1788,
+      "2020": 2008,
+      "2025": 1942
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Uliastay-Mongolia": {
+    "name": "Uliastay",
+    "other_names": [
+      "Chzhibkhalantu",
+      "Javkhlant",
+      "Chzhibkholantu sumu",
+      "Chdzibkhalantu",
+      "Chzhibgalantu Somon",
+      "Djibkhlantu"
+    ],
+    "coords": [
+      47.74167,
+      96.84444
+    ],
+    "country": "Mongolia",
+    "key": "Uliastay-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 510,
+      "1935": 593,
+      "1944": 626,
+      "1956": 725,
+      "1969": 1020,
+      "1979": 1317,
+      "1989": 1581,
+      "2001": 1646,
+      "2005": 1690,
+      "2010": 1817,
+      "2015": 1921,
+      "2020": 1885,
+      "2025": 1882
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsagaannuur_Khuvsgul-Mongolia": {
+    "name": "Tsagaannuur",
+    "other_names": [
+      "Dood-Nuur",
+      "Tsagan-Nur",
+      "Cagan-Nur",
+      "Цаган-Нур"
+    ],
+    "coords": [
+      51.35639,
+      99.34444
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaannuur_Khuvsgul-Mongolia",
+    "region_id": "mng_khuvsgul",
+    "region": "mng_khuvsgul",
+    "population": {
+      "1918": 432,
+      "1935": 503,
+      "1944": 531,
+      "1956": 614,
+      "1969": 865,
+      "1979": 1116,
+      "1989": 1340,
+      "2001": 1396,
+      "2005": 1368,
+      "2010": 1496,
+      "2015": 1866,
+      "2020": 2074,
+      "2025": 2083
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Darvi_GoviAltai-Mongolia": {
+    "name": "Darvi",
+    "other_names": [
+      "Dariv",
+      "Darbi Sume",
+      "Darbi",
+      "Darbi Suma",
+      "Darbi sumu",
+      "Daribi Somon"
+    ],
+    "coords": [
+      46.45,
+      94.11667
+    ],
+    "country": "Mongolia",
+    "key": "Darvi_GoviAltai-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 629,
+      "1935": 730,
+      "1944": 771,
+      "1956": 893,
+      "1969": 1257,
+      "1979": 1622,
+      "1989": 1947,
+      "2001": 2027,
+      "2005": 1783,
+      "2010": 1793,
+      "2015": 1857,
+      "2020": 1824,
+      "2025": 1751
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Hongor_Dornogovi-Mongolia": {
+    "name": "Hongor",
+    "other_names": [
+      "Del'gir Somon",
+      "Delgerekh",
+      "Delger Suma",
+      "Delger",
+      "Delger Somon",
+      "Del'gerehu"
+    ],
+    "coords": [
+      45.8,
+      111.2
+    ],
+    "country": "Mongolia",
+    "key": "Hongor_Dornogovi-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1918": 590,
+      "1935": 685,
+      "1944": 723,
+      "1956": 837,
+      "1969": 1180,
+      "1979": 1523,
+      "1989": 1827,
+      "2001": 1903,
+      "2005": 1733,
+      "2010": 1718,
+      "2015": 1800,
+      "2020": 1790,
+      "2025": 1859
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Doloon-Mongolia": {
+    "name": "Doloon",
+    "other_names": [
+      "Tsogt-Ovoo",
+      "Tsogt-Owoo"
+    ],
+    "coords": [
+      44.42446,
+      105.32078
+    ],
+    "country": "Mongolia",
+    "key": "Doloon-Mongolia",
+    "region_id": "mng_umnugovi",
+    "region": "mng_umnugovi",
+    "population": {
+      "1918": 590,
+      "1935": 685,
+      "1944": 723,
+      "1956": 838,
+      "1969": 1179,
+      "1979": 1522,
+      "1989": 1826,
+      "2001": 1903,
+      "2005": 1759,
+      "2010": 1856,
+      "2015": 1617,
+      "2020": 1796,
+      "2025": 1853
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Töhöm-Mongolia": {
+    "name": "Töhöm",
+    "other_names": [
+      "Mandaha Suma",
+      "Mandaho",
+      "Mandohu",
+      "Mandah",
+      "Mandakh"
+    ],
+    "coords": [
+      44.4,
+      108.25
+    ],
+    "country": "Mongolia",
+    "key": "Töhöm-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1918": 609,
+      "1935": 708,
+      "1944": 748,
+      "1956": 866,
+      "1969": 1220,
+      "1979": 1574,
+      "1989": 1889,
+      "2001": 1967,
+      "2005": 1765,
+      "2010": 1526,
+      "2015": 1579,
+      "2020": 1577,
+      "2025": 1693
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Ulaandel-Mongolia": {
+    "name": "Ulaandel",
+    "other_names": [
+      "Asahatay Suma",
+      "Asgat"
+    ],
+    "coords": [
+      46.36446,
+      113.577
+    ],
+    "country": "Mongolia",
+    "key": "Ulaandel-Mongolia",
+    "region_id": "mng_sukhbaatar",
+    "region": "mng_sukhbaatar",
+    "population": {
+      "1918": 591,
+      "1935": 686,
+      "1944": 724,
+      "1956": 838,
+      "1969": 1182,
+      "1979": 1525,
+      "1989": 1830,
+      "2001": 1906,
+      "2005": 1710,
+      "2010": 1719,
+      "2015": 1747,
+      "2020": 1947,
+      "2025": 1968
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Haldzan-Mongolia": {
+    "name": "Haldzan",
+    "other_names": [
+      "Haldzan Sum",
+      "Khalzan District",
+      "Khalzan Sum",
+      "Khalzan",
+      "Халзан"
+    ],
+    "coords": [
+      46.16129,
+      112.9501
+    ],
+    "country": "Mongolia",
+    "key": "Haldzan-Mongolia",
+    "region_id": "mng_sukhbaatar",
+    "region": "mng_sukhbaatar",
+    "population": {
+      "1918": 599,
+      "1935": 695,
+      "1944": 734,
+      "1956": 850,
+      "1969": 1197,
+      "1979": 1545,
+      "1989": 1854,
+      "2001": 1932,
+      "2005": 2001,
+      "2010": 1557,
+      "2015": 1651,
+      "2020": 1852,
+      "2025": 1689
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Argalant-Mongolia": {
+    "name": "Argalant",
+    "other_names": [
+      "Argalanta"
+    ],
+    "coords": [
+      47.94211,
+      105.89584
+    ],
+    "country": "Mongolia",
+    "key": "Argalant-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 602,
+      "1935": 700,
+      "1944": 739,
+      "1956": 856,
+      "1969": 1205,
+      "1979": 1554,
+      "1989": 1866,
+      "2001": 1944,
+      "2005": 1843,
+      "2010": 1609,
+      "2015": 1664,
+      "2020": 1552,
+      "2025": 1560
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dzüünhövöö-Mongolia": {
+    "name": "Dzüünhövöö",
+    "other_names": [
+      "Dabusutu uula",
+      "Dabustu uula sumu",
+      "Davst",
+      "Dabasata Suma",
+      "Dabusutu somon"
+    ],
+    "coords": [
+      50.60977,
+      92.4024
+    ],
+    "country": "Mongolia",
+    "key": "Dzüünhövöö-Mongolia",
+    "region_id": "mng_uvs",
+    "region": "mng_uvs",
+    "population": {
+      "1918": 560,
+      "1935": 650,
+      "1944": 686,
+      "1956": 795,
+      "1969": 1120,
+      "1979": 1445,
+      "1989": 1734,
+      "2001": 1806,
+      "2005": 1641,
+      "2010": 1545,
+      "2015": 1469,
+      "2020": 1495,
+      "2025": 1365
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Shiree-Mongolia": {
+    "name": "Shiree",
+    "other_names": [
+      "Tsagaan Hayrhan Suma",
+      "Tsagaankhaïrkhan",
+      "Tsagaanhayrhan",
+      "Tsagaan hayrhan sumu",
+      "Tsagaankhairkhan"
+    ],
+    "coords": [
+      47.49714,
+      96.80311
+    ],
+    "country": "Mongolia",
+    "key": "Shiree-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 560,
+      "1935": 651,
+      "1944": 686,
+      "1956": 795,
+      "1969": 1120,
+      "1979": 1445,
+      "1989": 1734,
+      "2001": 1806,
+      "2005": 1638,
+      "2010": 1288,
+      "2015": 1174,
+      "2020": 1256,
+      "2025": 1238
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Erdenetsogt_Umnugovi-Mongolia": {
+    "name": "Erdenetsogt",
+    "other_names": [
+      "Bayan-Ovoo",
+      "Bayan obo Somon",
+      "Bayan-Owoo",
+      "Bayan Obo",
+      "Bayan Oboo Suma"
+    ],
+    "coords": [
+      42.97238,
+      106.11866
+    ],
+    "country": "Mongolia",
+    "key": "Erdenetsogt_Umnugovi-Mongolia",
+    "region_id": "mng_umnugovi",
+    "region": "mng_umnugovi",
+    "population": {
+      "1918": 488,
+      "1935": 567,
+      "1944": 598,
+      "1956": 693,
+      "1969": 977,
+      "1979": 1261,
+      "1989": 1513,
+      "2001": 1575,
+      "2005": 1574,
+      "2010": 1743,
+      "2015": 1609,
+      "2020": 1767,
+      "2025": 1547
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Hajuu-Us-Mongolia": {
+    "name": "Hajuu-Us",
+    "other_names": [
+      "Ugtaal Suma",
+      "Govĭ-Ugtaal",
+      "Govi-Ugtaal",
+      "Ugtaal",
+      "Gow'-Ugtaal"
+    ],
+    "coords": [
+      46.04988,
+      107.48955
+    ],
+    "country": "Mongolia",
+    "key": "Hajuu-Us-Mongolia",
+    "region_id": "mng_dundgovi",
+    "region": "mng_dundgovi",
+    "population": {
+      "1918": 545,
+      "1935": 633,
+      "1944": 668,
+      "1956": 774,
+      "1969": 1090,
+      "1979": 1407,
+      "1989": 1688,
+      "2001": 1758,
+      "2005": 1496,
+      "2010": 1295,
+      "2015": 1490,
+      "2020": 1470,
+      "2025": 1314
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsagaanchuluut-Mongolia": {
+    "name": "Tsagaanchuluut",
+    "other_names": [],
+    "coords": [
+      47.11196,
+      96.67145
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaanchuluut-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 610,
+      "1935": 710,
+      "1944": 748,
+      "1956": 867,
+      "1969": 1222,
+      "1979": 1576,
+      "1989": 1891,
+      "2001": 1970,
+      "2005": 1512,
+      "2010": 1426,
+      "2015": 1324,
+      "2020": 1371,
+      "2025": 1271
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Nüden-Mongolia": {
+    "name": "Nüden",
+    "other_names": [
+      "Ulaanbadrakh",
+      "Ulaan Badaraha Suma",
+      "Ulaan badarahu",
+      "Nuden",
+      "Ulaan Badaraha Sumu"
+    ],
+    "coords": [
+      43.58333,
+      110.46667
+    ],
+    "country": "Mongolia",
+    "key": "Nüden-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1918": 567,
+      "1935": 659,
+      "1944": 695,
+      "1956": 805,
+      "1969": 1134,
+      "1979": 1463,
+      "1989": 1756,
+      "2001": 1829,
+      "2005": 1622,
+      "2010": 1565,
+      "2015": 1465,
+      "2020": 1518,
+      "2025": 1485
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Tsagaan-Olom-Mongolia": {
+    "name": "Tsagaan-Olom",
+    "other_names": [
+      "Tayshir",
+      "Tsagan olon",
+      "Taïshir",
+      "Tsagan Olom",
+      "Taishir"
+    ],
+    "coords": [
+      46.71327,
+      96.52588
+    ],
+    "country": "Mongolia",
+    "key": "Tsagaan-Olom-Mongolia",
+    "region_id": "mng_govi_altai",
+    "region": "mng_govi_altai",
+    "population": {
+      "1918": 535,
+      "1935": 621,
+      "1944": 656,
+      "1956": 759,
+      "1969": 1070,
+      "1979": 1381,
+      "1989": 1658,
+      "2001": 1726,
+      "2005": 1472,
+      "2010": 1466,
+      "2015": 1439,
+      "2020": 1627,
+      "2025": 1552
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Dzavhanmandal-Mongolia": {
+    "name": "Dzavhanmandal",
+    "other_names": [
+      "Dzavhanmandal Sum",
+      "Zavkhanmandal District",
+      "Завханмандал",
+      "Zavkhanmandal",
+      "Zavkhanmandal Sum"
+    ],
+    "coords": [
+      48.31106,
+      95.1071
+    ],
+    "country": "Mongolia",
+    "key": "Dzavhanmandal-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 415,
+      "1935": 483,
+      "1944": 509,
+      "1956": 589,
+      "1969": 830,
+      "1979": 1072,
+      "1989": 1286,
+      "2001": 1339,
+      "2005": 1666,
+      "2010": 982,
+      "2015": 1021,
+      "2020": 1049,
+      "2025": 1034
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayandelger-Mongolia": {
+    "name": "Bayandelger",
+    "other_names": [
+      "Bain-delger Somon",
+      "Bayan Delger Suma",
+      "Bayan-Del'ger Somon",
+      "Bayan del'ger sumu",
+      "Bayan Delger Sume"
+    ],
+    "coords": [
+      47.72732,
+      108.11062
+    ],
+    "country": "Mongolia",
+    "key": "Bayandelger-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 542,
+      "1935": 630,
+      "1944": 665,
+      "1956": 769,
+      "1969": 1085,
+      "1979": 1400,
+      "1989": 1679,
+      "2001": 1750,
+      "2005": 1238,
+      "2010": 1260,
+      "2015": 1407,
+      "2020": 1632,
+      "2025": 1650
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Hongor_Sukhbaatar-Mongolia": {
+    "name": "Hongor",
+    "other_names": [
+      "Naran"
+    ],
+    "coords": [
+      45.13507,
+      113.68378
+    ],
+    "country": "Mongolia",
+    "key": "Hongor_Sukhbaatar-Mongolia",
+    "region_id": "mng_sukhbaatar",
+    "region": "mng_sukhbaatar",
+    "population": {
+      "1918": 560,
+      "1935": 650,
+      "1944": 686,
+      "1956": 795,
+      "1969": 1119,
+      "1979": 1444,
+      "1989": 1733,
+      "2001": 1805,
+      "2005": 1709,
+      "2010": 1495,
+      "2015": 1655,
+      "2020": 1775,
+      "2025": 1802
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Noyon Suma-Mongolia": {
+    "name": "Noyon Suma",
+    "other_names": [
+      "Noyan Somon",
+      "Noyon",
+      "Hövüün",
+      "Noyan",
+      "Hovuun",
+      "Noin Somon"
+    ],
+    "coords": [
+      43.17361,
+      102.13194
+    ],
+    "country": "Mongolia",
+    "key": "Noyon Suma-Mongolia",
+    "region_id": "mng_umnugovi",
+    "region": "mng_umnugovi",
+    "population": {
+      "1918": 546,
+      "1935": 635,
+      "1944": 669,
+      "1956": 775,
+      "1969": 1092,
+      "1979": 1409,
+      "1989": 1691,
+      "2001": 1761,
+      "2005": 1598,
+      "2010": 1610,
+      "2015": 1373,
+      "2020": 1469,
+      "2025": 1350
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Haraat-Mongolia": {
+    "name": "Haraat",
+    "other_names": [
+      "Tsagaandelger",
+      "Tsagaan del'ger sumu",
+      "Tsagaan del’ger sumu",
+      "Tsagaan Delger Suma"
+    ],
+    "coords": [
+      46.41667,
+      107.65
+    ],
+    "country": "Mongolia",
+    "key": "Haraat-Mongolia",
+    "region_id": "mng_dundgovi",
+    "region": "mng_dundgovi",
+    "population": {
+      "1918": 501,
+      "1935": 581,
+      "1944": 614,
+      "1956": 711,
+      "1969": 1002,
+      "1979": 1293,
+      "1989": 1552,
+      "2001": 1616,
+      "2005": 1263,
+      "2010": 933,
+      "2015": 981,
+      "2020": 1044,
+      "2025": 981
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayanhangay-Mongolia": {
+    "name": "Bayanhangay",
+    "other_names": [
+      "Bajankhangaj Sum",
+      "Bajankhangaj",
+      "Bayanhangay Sum",
+      "Bayankhangai"
+    ],
+    "coords": [
+      47.9436,
+      105.55338
+    ],
+    "country": "Mongolia",
+    "key": "Bayanhangay-Mongolia",
+    "region_id": "mng_tuv",
+    "region": "mng_tuv",
+    "population": {
+      "1918": 494,
+      "1935": 573,
+      "1944": 606,
+      "1956": 701,
+      "1969": 988,
+      "1979": 1274,
+      "1989": 1530,
+      "2001": 1593,
+      "2005": 1428,
+      "2010": 1364,
+      "2015": 1401,
+      "2020": 1351,
+      "2025": 1354
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Gurvandzagal-Mongolia": {
+    "name": "Gurvandzagal",
+    "other_names": [
+      "Гурванзагал",
+      "Gurvanzagal",
+      "Gurvanzagal District",
+      "Гурванзагал сум",
+      "Gurvanzagal sum"
+    ],
+    "coords": [
+      49.12714,
+      114.883
+    ],
+    "country": "Mongolia",
+    "key": "Gurvandzagal-Mongolia",
+    "region_id": "mng_dornod",
+    "region": "mng_dornod",
+    "population": {
+      "1918": 437,
+      "1935": 507,
+      "1944": 535,
+      "1956": 619,
+      "1969": 873,
+      "1979": 1126,
+      "1989": 1351,
+      "2001": 1408,
+      "2005": 1343,
+      "2010": 1243,
+      "2015": 1337,
+      "2020": 1475,
+      "2025": 1477
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Öldziyt_Dornogovi-Mongolia": {
+    "name": "Öldziyt",
+    "other_names": [
+      "Saikhan Dulan Sume",
+      "Oldziyt",
+      "Sayhan Dulaan Suma",
+      "Saikhandulaan",
+      "Sayhan dulaan sumu"
+    ],
+    "coords": [
+      44.68333,
+      109.01667
+    ],
+    "country": "Mongolia",
+    "key": "Öldziyt_Dornogovi-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1918": 407,
+      "1935": 473,
+      "1944": 499,
+      "1956": 577,
+      "1969": 814,
+      "1979": 1050,
+      "1989": 1260,
+      "2001": 1312,
+      "2005": 1317,
+      "2010": 1219,
+      "2015": 1278,
+      "2020": 1370,
+      "2025": 1430
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Argatay-Mongolia": {
+    "name": "Argatay",
+    "other_names": [
+      "Bayan Jirgalanta Suma",
+      "Bain-chzhargalanta Somon",
+      "Bayanjargalan",
+      "Bain-Dzhirgalang-sumu",
+      "Bain-Dzhargalanta-somon"
+    ],
+    "coords": [
+      45.76667,
+      107.98333
+    ],
+    "country": "Mongolia",
+    "key": "Argatay-Mongolia",
+    "region_id": "mng_dundgovi",
+    "region": "mng_dundgovi",
+    "population": {
+      "1918": 420,
+      "1935": 488,
+      "1944": 514,
+      "1956": 596,
+      "1969": 840,
+      "1979": 1083,
+      "1989": 1300,
+      "2001": 1354,
+      "2005": 1138,
+      "2010": 1012,
+      "2015": 1161,
+      "2020": 1283,
+      "2025": 1315
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Bayantal-Mongolia": {
+    "name": "Bayantal",
+    "other_names": [
+      "Баянтал",
+      "Bajantal"
+    ],
+    "coords": [
+      46.56221,
+      108.30439
+    ],
+    "country": "Mongolia",
+    "key": "Bayantal-Mongolia",
+    "region_id": "mng_dornogovi",
+    "region": "mng_dornogovi",
+    "population": {
+      "1918": 274,
+      "1935": 318,
+      "1944": 336,
+      "1956": 389,
+      "1969": 548,
+      "1979": 708,
+      "1989": 849,
+      "2001": 885,
+      "2005": 728,
+      "2010": 744,
+      "2015": 1057,
+      "2020": 1051,
+      "2025": 1062
+    },
+    "sources": [
+      "JADE"
+    ]
+  },
+  "Asgat-Mongolia": {
+    "name": "Asgat",
+    "other_names": [],
+    "coords": [
+      49.51082,
+      96.79944
+    ],
+    "country": "Mongolia",
+    "key": "Asgat-Mongolia",
+    "region_id": "mng_zavkhan",
+    "region": "mng_zavkhan",
+    "population": {
+      "1918": 296,
+      "1935": 343,
+      "1944": 362,
+      "1956": 419,
+      "1969": 591,
+      "1979": 763,
+      "1989": 916,
+      "2001": 953,
+      "2005": 1023,
+      "2010": 810,
+      "2015": 913,
+      "2020": 997,
+      "2025": 893
+    },
+    "sources": [
+      "JADE"
+    ]
+  }
+}

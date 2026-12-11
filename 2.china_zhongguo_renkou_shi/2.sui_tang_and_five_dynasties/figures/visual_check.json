@@ -1,0 +1,38 @@
+{
+  "approved": true,
+  "inspected_at_gmt0": "2026-11-20T18:51:55Z",
+  "inspector": "read_file_optical_qa",
+  "polaris_visual_parity": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "figures": [
+    {
+      "file": "fig1_sui_tang_and_five_dynasties_spatial.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Equal-Area map of 13 Sui-Tang circuits and borderlands (589AD-960AD) with matched muted legend swatches and crisp callouts for Xi'an (950k), Luoyang (550k), Kaifeng (480k), Yangzhou (320k) and Chengdu (280k)."
+    },
+    {
+      "file": "fig2_sui_tang_and_five_dynasties_trajectory.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Sui-Tang trajectories depicting the 742AD Tianbao peak (74M), An Lushan northern collapse in Henan and Hebei Circuits, and Jiangnan Circuit surpassing northern plains above 13M."
+    },
+    {
+      "file": "fig3_sui_tang_and_five_dynasties_shares.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified stacked percentage share transition showing Jiangnan rising to lead all circuits after 755AD alongside Peak vs 960AD Terminal bars for ten leading circuits."
+    },
+    {
+      "file": "fig4_sui_tang_and_five_dynasties_settlements.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified log-log rank-size distribution (n=9.885 Tang-Five Dynasties administrative seats, deterministic caoshi/zhen, TGAZ, CBDB and TBRC loci) and top-15 bars led by Xi'an (980k), Luoyang (550k) and Yangzhou (340k)."
+    }
+  ],
+  "checked_at": "2026-11-20T18:51:55Z"
+}

@@ -1,0 +1,38 @@
+{
+  "approved": true,
+  "inspected_at_gmt0": "2026-11-20T18:51:55Z",
+  "inspector": "read_file_optical_qa",
+  "polaris_visual_parity": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "figures": [
+    {
+      "file": "fig1_pre_qin_to_northern_southern_dynasties_spatial.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Equal-Area vector map of 13 Chinese macro-basins (10000BC-589AD) with matched muted legend swatches and eight zero-overlap callouts including Nanjing (550k), Luoyang (520k), Xi'an (360k), Yecheng (320k) and Pingcheng (260k)."
+    },
+    {
+      "file": "fig2_pre_qin_to_northern_southern_dynasties_trajectory.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Neolithic-to-589AD curves capturing the Western Han 63M peak, Three Kingdoms trough and Northern-Southern recovery across 13 river basins with unobstructed +/-8% envelope."
+    },
+    {
+      "file": "fig3_pre_qin_to_northern_southern_dynasties_shares.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified macro-basin share shift toward the Lower and Middle Yangtze after 280AD alongside Peak vs 589AD Terminal bars led by the North China Yellow-Huai Plain (15,75M) and Guanzhong (10,71M)."
+    },
+    {
+      "file": "fig4_pre_qin_to_northern_southern_dynasties_settlements.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified log-log rank-size distribution (n=16.863 Early China C14, Hosner complexes, TGAZ, CBDB and CHGIS sites) and top-15 bars led by Nanjing (550k), Luoyang (520k), Xi'an (360k) and Yecheng (320k)."
+    }
+  ],
+  "checked_at": "2026-11-20T18:51:55Z"
+}

@@ -1,0 +1,23 @@
+{
+  "domain": "sites_east_asia",
+  "verified_by": "visual_auditor_agent",
+  "verified_at_utc": "2026-12-05T11:05:35Z",
+  "inspected_sheets": [
+    {
+      "file": "kriged_periods_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Refreshed 4-panel mid-period audit (n=4344 catchments; 06_qin_han_xiongnu_h6.png vs popc_1000.png): verifies crisp 5-arcminute fluvial corridors along Yellow, Wei, Yangtze, Sichuan, and Pearl basins, natural Taklamakan/Tarim rim oasis arcs with the western Tarim straight-edge wedge resolved, clean zeroing of Qinghai/Khovsgol/Poyang/Dongting lakes, smooth China-Mongolia continuity, and zero circular Voronoi blobs or modern megacity backprojection."
+    },
+    {
+      "file": "population_benchmarks_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Refreshed 4-panel late-period audit (n=4344 catchments; 09_liao_song_jin_yuan_h9.png vs popc_900.png): verifies southward demographic concentration across Yangtze, Poyang, Dongting, Pearl Delta, and Sichuan Basin with crisp valley containment, uninhabited Changtang/Taklamakan/Gobi suppression, smooth cross-border gradients into Mongolia, sharp local gradient structure (hp15=0,5239; dx=0,3542; anisotropy=1,1558), and zero urban leakage."
+    }
+  ]
+}

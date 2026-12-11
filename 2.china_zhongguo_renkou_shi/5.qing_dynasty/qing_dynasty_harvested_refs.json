@@ -1,0 +1,375 @@
+{
+  "stem": "qing_dynasty",
+  "valid_pdfs": [
+    "cao_shuji_2001_zhongguo_renkou_shi_vol5.pdf",
+    "shuji_cao_the_population_history_of_china_1368_195.pdf",
+    "cn_grand_canal_population.pdf",
+    "debin_ma_richard_von_glahn_the_cambridge_economic_.pdf",
+    "orlandi_2023_structural_demographic_analysis_of.pdf",
+    "deng_2016_china_s_gdp_per_capita_from_the_ha.pdf",
+    "ni_2020_china_s_road_in_the_great_divergen.pdf",
+    "hu_2020_a_micro_demographic_analysis_of_hu.pdf",
+    "xu_2015_urbanization_in_china_ca_1100_1900.pdf",
+    "lee_1984_qing_history_in_america_past_accom.pdf",
+    "korotayev_2011_a_trap_at_the_escape_from_the_trap.pdf",
+    "ma_2013_discovering_chinese_economic_histo.pdf",
+    "xu_2016_chinese_national_income_ca_1661_19.pdf",
+    "deng_2003_fact_or_fiction_re_examination_of_.pdf",
+    "lee_2014_climate_induced_agricultural_shrin.pdf",
+    "ma_2014_discovering_economic_history_in_fo.pdf",
+    "xue_2025_crowd_sourced_chinese_genealogies_.pdf",
+    "zhao_2010_china_s_below_replacement_fertilit.pdf"
+  ],
+  "bib_entries": [
+    {
+      "key": "Orlandi2023Structural",
+      "authors": "Georg Orlandi and Daniel Hoyer and Hongjun Zhao and James S. Bennett and Majid Benam and Kathryn Kohn",
+      "title": "Structural-demographic analysis of the Qing Dynasty (1644–1912) collapse in China",
+      "journal": "PLoS ONE",
+      "year": "2023",
+      "doi": "10.1371/journal.pone.0289748",
+      "url": "https://doi.org/10.1371/journal.pone.0289748",
+      "has_pdf": true
+    },
+    {
+      "key": "Zhang2016Insurgent",
+      "authors": "Yang Zhang",
+      "title": "Insurgent Dynamics: The Coming of the Chinese Rebellions, 1850-1873",
+      "journal": "Knowledge@UChicago (University of Chicago)",
+      "year": "2016",
+      "doi": "10.6082/te55d-z8145",
+      "url": "http://knowledge.uchicago.edu/record/1766",
+      "has_pdf": false
+    },
+    {
+      "key": "Schlesinger2012Qing",
+      "authors": "Jonathan Schlesinger",
+      "title": "The Qing Invention of Nature: Environment and Identity in Northeast China and Mongolia, 1750-1850",
+      "journal": "Digital Access to Scholarship at Harvard (DASH) (Harvard University)",
+      "year": "2012",
+      "doi": "",
+      "url": "http://nrs.harvard.edu/urn-3:HUL.InstRepos:9773744",
+      "has_pdf": false
+    },
+    {
+      "key": "Lee2012Tale",
+      "authors": "Harry Fung Lee and David D. Zhang",
+      "title": "A tale of two population crises in recent Chinese history",
+      "journal": "Climatic Change",
+      "year": "2012",
+      "doi": "10.1007/s10584-012-0490-9",
+      "url": "https://doi.org/10.1007/s10584-012-0490-9",
+      "has_pdf": false
+    },
+    {
+      "key": "Broadberry2026Economic",
+      "authors": "Stephen Broadberry and Hanhui Guan and David Daokui Li",
+      "title": "Economic trends in Qing China: A response to Rawski's bold claims",
+      "journal": "Asia‐Pacific Economic History Review",
+      "year": "2026",
+      "doi": "10.1111/aehr.70019",
+      "url": "https://doi.org/10.1111/aehr.70019",
+      "has_pdf": false
+    },
+    {
+      "key": "Gao2025Emergence",
+      "authors": "Jianbo Gao and Xin Hua Hou and Yang Cheng and Yu Ye and Yuxiao Wang and Jingsong Kong",
+      "title": "Emergence From the Complex Interactions of Epidemics, Droughts, and Floods: Insights From Ming and Qing Dynasties of China During 1470–1911",
+      "journal": "GeoHealth",
+      "year": "2025",
+      "doi": "10.1029/2024gh001224",
+      "url": "https://doi.org/10.1029/2024gh001224",
+      "has_pdf": false
+    },
+    {
+      "key": "Theaker2018Moving",
+      "authors": "Hannah Theaker",
+      "title": "Moving Muslims: the great northwestern rebellion and the transformation of Chinese Islam, 1860-1896",
+      "journal": "Oxford University Research Archive (ORA) (University of Oxford)",
+      "year": "2018",
+      "doi": "10.5287/ora-jvjng5mjq",
+      "url": "https://ora.ox.ac.uk/objects/uuid:1a52559c-829c-4738-b26c-d942d5476fb7",
+      "has_pdf": false
+    },
+    {
+      "key": "Deng2016China",
+      "authors": "Kent Deng and Patrick Karl O’Brien",
+      "title": "China’s GDP per capita from the Han Dynasty to communist times",
+      "journal": "London School of Economics and Political Science Research Online (London School of Economics and Political Science)",
+      "year": "2016",
+      "doi": "",
+      "url": "http://eprints.lse.ac.uk/64857/",
+      "has_pdf": true
+    },
+    {
+      "key": "Sng2013Taxation",
+      "authors": "Tuan‐Hwee Sng and Chiaki Moriguchi",
+      "title": "Taxation and Public Goods Provision in China and Japan before 1850",
+      "journal": "Institutional Repositories DataBase (IRDB)",
+      "year": "2013",
+      "doi": "",
+      "url": "https://hit-u.repo.nii.ac.jp/records/2053814",
+      "has_pdf": false
+    },
+    {
+      "key": "Ni2020China",
+      "authors": "Yuping Ni",
+      "title": "China’s Road in the Great Divergence: Qing’s Model of Economic Development in the 1644-1911 Era",
+      "journal": "University of Groningen research database (University of Groningen / Centre for Information Technology)",
+      "year": "2020",
+      "doi": "10.33612/diss.135977937",
+      "url": "https://doi.org/10.33612/diss.135977937",
+      "has_pdf": true
+    },
+    {
+      "key": "Mosca2020Imperialism",
+      "authors": "Matthew W. Mosca",
+      "title": "Imperialism and Colonialism in the Qing Context",
+      "journal": "Comparativ",
+      "year": "2020",
+      "doi": "10.26014/j.comp.2020.03-04.07",
+      "url": "https://doi.org/10.26014/j.comp.2020.03-04.07",
+      "has_pdf": false
+    },
+    {
+      "key": "Hu2020Micro",
+      "authors": "Sijie Hu",
+      "title": "A micro-demographic analysis of human fertility from Chinese genealogies, 1368-1911",
+      "journal": "London School of Economics and Political Science Theses Online (London School of Economics and Political Science)",
+      "year": "2020",
+      "doi": "10.21953/lse.00004223",
+      "url": "http://etheses.lse.ac.uk/4223/1/Hu__Micro-demographica-Analysis-human-fertility.pdf",
+      "has_pdf": true
+    },
+    {
+      "key": "Joohee2019Afterlife",
+      "authors": "Suh, Joohee",
+      "title": "The Afterlife of Corpses: A Social History of Unburied Dead Bodies in Qing China (1644-1911)",
+      "journal": "Open Scholarship Institutional Repository (Washington University in St. Louis)",
+      "year": "2019",
+      "doi": "10.7936/v4pt-9c47",
+      "url": "https://openscholarship.wustl.edu/art_sci_etds/1951",
+      "has_pdf": false
+    },
+    {
+      "key": "Leeuwen2018China",
+      "authors": "Bas van Leeuwen and Jan Luiten van Zanden",
+      "title": "China as a nation",
+      "journal": "Routledge eBooks",
+      "year": "2018",
+      "doi": "10.4324/9781315142739-1",
+      "url": "https://pure.knaw.nl/portal/en/publications/2ce3640b-632e-42d3-be14-6cf064fc20be",
+      "has_pdf": false
+    },
+    {
+      "key": "G2024Chinese",
+      "authors": "Rawski, T. G. and Li, Lillian M.",
+      "title": "Chinese History in Economic Perspective",
+      "journal": "University of California Press eBooks",
+      "year": "2024",
+      "doi": "10.1525/9780520377271",
+      "url": "https://works.swarthmore.edu/fac-history/168",
+      "has_pdf": false
+    },
+    {
+      "key": "Xu2015Urbanization",
+      "authors": "Yi Xu and Bas van Leeuwen and Jan Luiten van Zanden",
+      "title": "Urbanization in China, ca. 1100–1900",
+      "journal": "Frontiers of Economics in China",
+      "year": "2015",
+      "doi": "10.3868/s060-007-018-0018-9",
+      "url": "https://hdl.handle.net/20.500.11755/4948ace9-a455-4535-af32-7be50dbcf8d7",
+      "has_pdf": true
+    },
+    {
+      "key": "Hu2026Male",
+      "authors": "Sijie Hu",
+      "title": "Male marriage and social reproduction in Ming–Qing Chinese lineages: evidence from seven genealogies",
+      "journal": "The History of the Family",
+      "year": "2026",
+      "doi": "10.1080/1081602x.2026.2759744",
+      "url": "https://doi.org/10.1080/1081602x.2026.2759744",
+      "has_pdf": false
+    },
+    {
+      "key": "Lee1984Qing",
+      "authors": "James Lee",
+      "title": "Qing history in America: past accomplishments and present trends",
+      "journal": "CaltechAUTHORS (California Institute of Technology)",
+      "year": "1984",
+      "doi": "10.7907/vn431-96k44",
+      "url": "https://resolver.caltech.edu/CaltechAUTHORS:20100630-104523326",
+      "has_pdf": true
+    },
+    {
+      "key": "Korotayev2011Trap",
+      "authors": "Andrey Korotayev and Julia V. Zinkina and Svetlana Kobzeva and Justislav Bozhevolnov and Daria A. Khaltourina and Artemy Malkov",
+      "title": "A Trap At The Escape From The Trap? Demographic-Structural Factors of Political Instability in Modern Africa and West Asia",
+      "journal": "Cliodynamics The Journal of Quantitative History and Cultural Evolution",
+      "year": "2011",
+      "doi": "10.21237/c7clio22217",
+      "url": "https://doi.org/10.21237/c7clio22217",
+      "has_pdf": true
+    },
+    {
+      "key": "Ma2008Economic",
+      "authors": "Debin Ma",
+      "title": "Economic Growth in the Lower Yangzi Region of China in 1911–1937: A Quantitative and Historical Analysis",
+      "journal": "The Journal of Economic History",
+      "year": "2008",
+      "doi": "10.1017/s002205070800034x",
+      "url": "http://eprints.lse.ac.uk/32398/",
+      "has_pdf": false
+    },
+    {
+      "key": "Ma2013Discovering",
+      "authors": "Debin Ma and Weipeng Yuan",
+      "title": "Discovering Chinese economic history from footnotes : the living tale of a private merchant archive (1800-1850)",
+      "journal": "RePEc: Research Papers in Economics",
+      "year": "2013",
+      "doi": "10.82444/warw.33637168",
+      "url": "http://wrap.warwick.ac.uk/59319/1/WRAP_164-2013_debin_ma.pdf",
+      "has_pdf": true
+    },
+    {
+      "key": "Xu2016Chinese",
+      "authors": "Yi Xu and Zhihong Shi and Bas van Leeuwen and Yuping Ni and Zipeng Zhang and Ye Ma",
+      "title": "Chinese National Income, ca. 1661–1933",
+      "journal": "Asia‐Pacific Economic History Review",
+      "year": "2016",
+      "doi": "10.1111/aehr.12127",
+      "url": "https://doi.org/10.1111/aehr.12127",
+      "has_pdf": true
+    },
+    {
+      "key": "Deng2003Fact",
+      "authors": "Kent Deng",
+      "title": "Fact or Fiction? Re-examination of Chinese Premodern Population Statistics",
+      "journal": "London School of Economics and Political Science Research Online (London School of Economics and Political Science)",
+      "year": "2003",
+      "doi": "",
+      "url": "http://eprints.lse.ac.uk/22353/",
+      "has_pdf": true
+    },
+    {
+      "key": "Lee2014Climate",
+      "authors": "Harry Fung Lee",
+      "title": "Climate-induced agricultural shrinkage and overpopulation in late imperial China",
+      "journal": "Climate Research",
+      "year": "2014",
+      "doi": "10.3354/cr01215",
+      "url": "https://doi.org/10.3354/cr01215",
+      "has_pdf": true
+    },
+    {
+      "key": "Ma2014Discovering",
+      "authors": "Debin Ma and Weipeng Yuan",
+      "title": "Discovering economic history in footnotes: the story of Tŏng Tàishēng merchant archive (1790-1850) and the historiography of modern China",
+      "journal": "London School of Economics and Political Science Research Online (London School of Economics and Political Science)",
+      "year": "2014",
+      "doi": "",
+      "url": "http://eprints.lse.ac.uk/56332/",
+      "has_pdf": true
+    },
+    {
+      "key": "Hu2023Descendants",
+      "authors": "Sijie Hu",
+      "title": "Descendants over 300 years: Marital fertility in five lineages in Qing China",
+      "journal": "Asia‐Pacific Economic History Review",
+      "year": "2023",
+      "doi": "10.1111/aehr.12269",
+      "url": "https://doi.org/10.1111/aehr.12269",
+      "has_pdf": false
+    },
+    {
+      "key": "Campbell2005Deliberate",
+      "authors": "Cameron Dougall Campbell and James Lee",
+      "title": "Deliberate Fertility Control in Late Imperial China: Spacing and Stopping in the Qing Imperial Lineage",
+      "journal": "eScholarship (California Digital Library)",
+      "year": "2005",
+      "doi": "",
+      "url": "https://escholarship.org/uc/item/7f05s2n4",
+      "has_pdf": false
+    },
+    {
+      "key": "Wolf2007Fertility",
+      "authors": "Arthur P. Wolf and Theo Engelen",
+      "title": "Fertility and Fertility Control in Pre-Revolutionary China",
+      "journal": "The Journal of Interdisciplinary History",
+      "year": "2007",
+      "doi": "10.1162/jinh.2008.38.3.345",
+      "url": "https://doi.org/10.1162/jinh.2008.38.3.345",
+      "has_pdf": false
+    },
+    {
+      "key": "Xue2025Crowd",
+      "authors": "Melanie Meng Xue",
+      "title": "Crowd-Sourced Chinese Genealogies as a Tool for Historical Demography",
+      "journal": "SSRN Electronic Journal",
+      "year": "2025",
+      "doi": "10.2139/ssrn.5551196",
+      "url": "https://researchonline.lse.ac.uk/id/eprint/129939/",
+      "has_pdf": true
+    },
+    {
+      "key": "Kolk2017Demographic",
+      "authors": "Martin Kolk and Martin Hällsten",
+      "title": "Demographic and Educational Success of Lineages in Northern Sweden",
+      "journal": "Population and Development Review",
+      "year": "2017",
+      "doi": "10.1111/padr.12091",
+      "url": "https://doi.org/10.1111/padr.12091",
+      "has_pdf": false
+    },
+    {
+      "key": "Yu2022There",
+      "authors": "Jia Joya Yu and Yu Xie",
+      "title": "Is there a Chinese pattern of the second demographic transition?",
+      "journal": "China Population and Development Studies",
+      "year": "2022",
+      "doi": "10.1007/s42379-022-00113-0",
+      "url": "https://doi.org/10.1007/s42379-022-00113-0",
+      "has_pdf": false
+    },
+    {
+      "key": "Chen2020Introgression",
+      "authors": "Hao Chen and Min Huang and Bin Juan Yang and Zhongping Wu and Zheng Deng and Yong Hou",
+      "title": "Introgression of Eastern Chinese and Southern Chinese haplotypes contributes to the improvement of fertility and immunity in European modern pigs",
+      "journal": "GigaScience",
+      "year": "2020",
+      "doi": "10.1093/gigascience/giaa014",
+      "url": "https://doi.org/10.1093/gigascience/giaa014",
+      "has_pdf": false
+    },
+    {
+      "key": "Zhao2010China",
+      "authors": "Zhongwei Zhao and Zhigang Guo",
+      "title": "China’s Below Replacement Fertility: A Further Exploration",
+      "journal": "Canadian Studies in Population",
+      "year": "2010",
+      "doi": "10.25336/p6889n",
+      "url": "https://doi.org/10.25336/p6889n",
+      "has_pdf": true
+    },
+    {
+      "key": "Skirbekk2008Fertility",
+      "authors": "Vegard Skirbekk",
+      "title": "Fertility trends by social status",
+      "journal": "Demographic Research",
+      "year": "2008",
+      "doi": "10.4054/demres.2008.18.5",
+      "url": "https://doi.org/10.4054/demres.2008.18.5",
+      "has_pdf": false
+    },
+    {
+      "key": "Hu2020Survival",
+      "authors": "Sijie Hu",
+      "title": "Survival of the Confucians: social status and fertility in China, 1400-1900",
+      "journal": "London School of Economics and Political Science Research Online (London School of Economics and Political Science)",
+      "year": "2020",
+      "doi": "",
+      "url": "http://eprints.lse.ac.uk/104040/1/WP307.pdf",
+      "has_pdf": false
+    }
+  ]
+}

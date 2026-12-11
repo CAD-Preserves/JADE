@@ -1,0 +1,95 @@
+{
+  "schema_version": "4.0_adm123_attestation",
+  "region": "JADE",
+  "updated_at_utc": "2026-12-07T04:45:01Z",
+  "entries": [
+    {
+      "year_start": -10000,
+      "year_end": -222,
+      "adm1": "unattested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Pre-Qin Neolithic, Shang, Zhou, and nomadic steppe polities lack complete empire-wide HGIS polygon boundaries at sub-state administrative tiers."
+    },
+    {
+      "year_start": -221,
+      "year_end": 617,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "unattested",
+      "reason": "Qin-Sui provinces (Zhou/Steppe confederations) at ADM1 and commanderies/kingdoms (Jun/Guo) at ADM2 are attested via Tan Qixiang and CHGIS TS; continuous empire-wide county (Xian) polygon boundaries and steppe sub-polities are unattested."
+    },
+    {
+      "year_start": 618,
+      "year_end": 907,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "attested",
+      "reason": "Tang Dao circuits (ADM1), Zhou/Fu prefectures (ADM2), and 1,498 Xian counties (ADM3) are attested via Hartwell v5 0741 and Tibet Triad; Tibetan and nomadic steppe Khaganate counties remain unattested."
+    },
+    {
+      "year_start": 908,
+      "year_end": 959,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "unattested",
+      "reason": "Five Dynasties and Ten Kingdoms circuits/states (ADM1) and prefectures (ADM2) are attested via CHGIS TS; rapid wartime county realignments lack a complete county polygon shapefile."
+    },
+    {
+      "year_start": 960,
+      "year_end": 1368,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "attested",
+      "reason": "N.Song/Liao (1080), Jin/S.Song (1200), and Yuan (1290) provinces/circuits (ADM1), prefectures (ADM2), and Xian counties (ADM3) are attested via Hartwell v5; steppe khanate and Tibetan county layers are unattested."
+    },
+    {
+      "year_start": 1369,
+      "year_end": 1644,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "attested",
+      "reason": "Ming Sheng/Dusi (ADM1), CHGIS TS prefectures/Wei (ADM2), and 1,625 Hartwell 1391 counties (ADM3) are attested; Northern Yuan, Oirat, and Jurchen steppe sub-units remain unattested at ADM2/ADM3."
+    },
+    {
+      "year_start": 1645,
+      "year_end": 1859,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "unattested",
+      "reason": "Early-to-Mid Qing provinces/banner regions (ADM1) and CHGIS 1820 prefectures/leagues (ADM2) are attested; CHGIS 1820 provides county seats only as point locations rather than full ADM3 polygons."
+    },
+    {
+      "year_start": 1860,
+      "year_end": 1911,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "attested",
+      "reason": "Late Qing provinces/Manchuria/Xinjiang/Tibet/Mongolia aimags (ADM1), CHGIS 1911 prefectures (ADM2), and 1,985 CHGIS 1911 counties/banners/tings (ADM3) are attested; Tibetan local estates remain unattested at ADM3."
+    },
+    {
+      "year_start": 1912,
+      "year_end": 1949,
+      "adm1": "attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "ROC provinces, Manchukuo provinces, Colonial Taiwan prefectures, and MPR aimags are attested at ADM1; warlord-era China Proper lacks an empire-wide prefecture/county (ADM2/ADM3) polygon time series."
+    },
+    {
+      "year_start": 1950,
+      "year_end": 1981,
+      "adm1": "attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "PRC provinces (including 1949-1955 Rehe/Xikang/Suiyuan/Chahar/Pingyuan), Taiwan Province, HK, Macao, and Mongolia aimags are attested at ADM1 with 1953/1964 censuses; 1950-1981 mainland zhuanqu/diqu prefecture boundaries and pre-1982 sub-provincial censuses lack a complete historical GIS time series."
+    },
+    {
+      "year_start": 1982,
+      "year_end": 2026,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "attested",
+      "reason": "PRC provinces/SARs (ADM1), prefectures + 4 direct-controlled municipalities (ADM2), and counties/districts (ADM3 via Hartwell 1990 GIS 1982-2009 and LEIII/NBS 2010-2026) plus Taiwan Province -> 22/25 counties -> 368 townships and Mongolia aimags -> sums are fully attested."
+    }
+  ]
+}

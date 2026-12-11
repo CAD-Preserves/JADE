@@ -1,0 +1,38 @@
+{
+  "approved": true,
+  "inspected_at_gmt0": "2026-11-20T18:51:55Z",
+  "inspector": "read_file_optical_qa",
+  "polaris_visual_parity": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "figures": [
+    {
+      "file": "fig1_mongolia_modern_era_spatial.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified Equal-Area map of 21 Mongolian aimags and Ulaanbaatar (1912AD-2026AD) with exact legend colour parity and eight verified NSO callouts led by Ulaanbaatar (1,73M), Erdenet (106,8k), Darkhan (90,5k) and Kherlen (47,1k)."
+    },
+    {
+      "file": "fig2_mongolia_modern_era_trajectory.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified 1912AD-2026AD aimag trajectories illustrating Ulaanbaatar rapid post-1990 concentration to 1,81M alongside national growth from 600k to 3,62M with clean upper-left legend."
+    },
+    {
+      "file": "fig3_mongolia_modern_era_shares.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified share evolution charting Ulaanbaatar's climb from 8% in 1912AD to 50% of national population by 2026AD paired with Peak vs 2026AD Terminal aimag bars."
+    },
+    {
+      "file": "fig4_mongolia_modern_era_settlements.png",
+      "approved": true,
+      "polaris_visual_parity": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "notes": "Optically verified rank-size plot (n=253 NSO soum and city centres) displaying strong primate city dominance alongside top-15 bars from Ulaanbaatar (1,73M) down to Erdenebulgan (21,6k)."
+    }
+  ],
+  "checked_at": "2026-11-20T18:51:55Z"
+}

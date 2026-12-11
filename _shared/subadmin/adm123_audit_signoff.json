@@ -1,0 +1,259 @@
+{
+  "approved_at": "2026-12-07T05:00:30.227Z",
+  "auditor_conv_id": "7b65d4c4-77f3-4e71-b4ab-a85b3511cb62",
+  "auditor_role": "viscount_adm123_auditor",
+  "layers_verified": [
+    {
+      "adm_level": 2,
+      "layer_id": "chgis_v6_time_pref_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/qa_adm2_1820.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/JADE_adm2_1820.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/JADE_adm2_1900.png"
+      ],
+      "recorded_at": "2026-12-07T04:50:27.267Z",
+      "source": "https://sites.fas.harvard.edu/~chgis/",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "chgis_v6_1911_cnty_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/qa_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/JADE_adm3_1900.png"
+      ],
+      "recorded_at": "2026-12-07T04:50:27.359Z",
+      "source": "https://sites.fas.harvard.edu/~chgis/",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "hartwell_v5_lu_pref_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/JADE_adm2_800.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/JADE_adm2_1100.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/JADE_adm2_1300.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/JADE_adm2_1400.png"
+      ],
+      "recorded_at": "2026-12-07T04:50:27.447Z",
+      "source": "https://dataverse.harvard.edu/dataverse/chgis",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "hartwell_v5_xian_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/qa_adm3_800.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/qa_adm3_1300.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/JADE_adm3_800.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/JADE_adm3_1300.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/JADE_adm3_1400.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/JADE_adm3_1600.png"
+      ],
+      "recorded_at": "2026-12-07T04:50:27.543Z",
+      "source": "https://dataverse.harvard.edu/dataverse/chgis",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "ohm_east_asia_admin_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/JADE_adm1_1400.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/JADE_adm1_1600.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/JADE_adm1_1900.png"
+      ],
+      "recorded_at": "2026-12-07T04:50:27.641Z",
+      "source": "https://www.openhistoricalmap.org/",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "gb_leiii_prc_twn_mng_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/qa_adm1_2024.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/JADE_adm1_1953.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/JADE_adm1_1982.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/JADE_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/JADE_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T04:50:27.733Z",
+      "source": "https://www.geoboundaries.org/",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "gb_leiii_prc_twn_mng_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/qa_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/qa_adm2_2024.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/JADE_adm2_1982.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/JADE_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/JADE_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T04:50:27.828Z",
+      "source": "https://www.geoboundaries.org/",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "leiii_prc_counties_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/qa_adm3_2024.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/JADE_adm3_1982.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/JADE_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/JADE_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T04:50:27.921Z",
+      "source": "https://doi.org/10.7910/DVN/GB2020",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "svg_qin_han_jin_16k_nwei_sui_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/JADE_adm1_-200.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/JADE_adm1_100.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/han_195bc_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/sui_610ce_svg_blind_blend.png"
+      ],
+      "recorded_at": "2026-12-07T04:50:28.016Z",
+      "source": "https://commons.wikimedia.org/",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "svg_tibet_mongolia_roc_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/tibet_four_horns_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/mongolia_1636_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/qing_mongolia_1911_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/roc_1936_colored_svg_blind_blend.png"
+      ],
+      "recorded_at": "2026-12-07T04:50:28.109Z",
+      "source": "https://commons.wikimedia.org/",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "raster_qin210bc_turkic600_qing1689_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/qa_adm1_1820.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/qin_210bc_cmd_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/turkic_ew_600_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/qing_1689_blind_blend.png"
+      ],
+      "recorded_at": "2026-12-07T04:50:28.205Z",
+      "source": "https://commons.wikimedia.org/",
+      "tier": "raster_traced"
+    }
+  ],
+  "protocol_version": "9.0_adm123_swarm",
+  "region": "JADE",
+  "round": 2,
+  "status": "APPROVED",
+  "summary_notes": [
+    {
+      "note": "Round 2 approved across all 11 ADM1/2/3 layers: 2024 ADM1 unified (56 units, 0 nulls, pop 1442189027), 2024 ADM2 includes direct-controlled municipalities and HK/Macao SARs (711 units, pop 1438900052), 2024 ADM3 includes 106 Xinjiang counties/XPCC cities and Beijing parent links, 1953 ADM1 sealed Alxa gap (54 units, 0 nulls) and 1912-1981 ADM2 attestation aligned, Ming 1400/Song 1100/Qing 1820 province-scoped disambiguation verified, 100 CE Jing Province (6.27M) and 1600 CE Shaanxi Sheng (11.20M) populated, E_audit_and_spotcheck and audit_areal_masks passed with 0 errors."
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "visual_audits": [
+    {
+      "audited_at": "2026-12-07T03:46:46.269Z",
+      "auditor_id": "7b65d4c4-77f3-4e71-b4ab-a85b3511cb62",
+      "layer_id": "chgis_v6_1911_cnty_adm3",
+      "notes": "CHGIS v6 1911 county and banner polygons (1949-1974 divisions) align cleanly across China Proper, Manchuria, Xinjiang, and Mongolia with zero modern grid leakage.",
+      "png": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/JADE_adm3_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:47:26.727Z",
+      "auditor_id": "7b65d4c4-77f3-4e71-b4ab-a85b3511cb62",
+      "layer_id": "hartwell_v5_xian_adm3",
+      "notes": "Hartwell v5 county polygons across Tang 800, Yuan 1300, and Ming 1400/1600 (1454-1593 divisions) show crisp boundaries aligned to coastlines and rivers with zero modern grid leakage.",
+      "png": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/JADE_adm3_1300.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:48:21.491Z",
+      "auditor_id": "7b65d4c4-77f3-4e71-b4ab-a85b3511cb62",
+      "layer_id": "gb_leiii_prc_twn_mng_adm2",
+      "notes": "1953 ADM2 completely omits all mainland PRC prefectures (only Mongolia and Taiwan present), and 2024 ADM2 omits Chongqing, Beijing, Shanghai, and Tianjin leaving a white hole at Chongqing and a 106M deficit vs ADM1.",
+      "png": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/JADE_adm2_1953.png",
+      "status": "REJECT"
+    },
+    {
+      "audited_at": "2026-12-07T03:49:16.737Z",
+      "auditor_id": "7b65d4c4-77f3-4e71-b4ab-a85b3511cb62",
+      "layer_id": "svg_tibet_mongolia_roc_adm1",
+      "notes": "All four SVG blind blends (Tibet Four Horns, 1636 Mongolia, 1911 Qing Mongolia aimags/leagues, and 1936 ROC provinces) align cleanly to coastlines, rivers, and lakes with zero modern grid leakage.",
+      "png": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/georef/roc_1936_colored_svg_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:49:35.112Z",
+      "auditor_id": "7b65d4c4-77f3-4e71-b4ab-a85b3511cb62",
+      "layer_id": "raster_qin210bc_turkic600_qing1689_adm1",
+      "notes": "1820 ADM1 raster QA (41 units, enum 23, pop 387,497,200) and all three raster-traced georef blind blends (Qin 210 BC, Turkic 600 CE, Qing 1689) align cleanly to historical coastlines and river corridors.",
+      "png": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/qa_adm1_1820.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:53:17.885Z",
+      "auditor_id": "7b65d4c4-77f3-4e71-b4ab-a85b3511cb62",
+      "layer_id": "chgis_v6_time_pref_adm2",
+      "notes": "Round 2 verified: Alashan'elute Qi and Ejinatu'erhute Qi are now unenumerated (null), Ningxia Fu is 1510000 and Xining Fu is 709000, CHGIS 1820/1900 boundaries align cleanly.",
+      "png": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/JADE_adm2_1820.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:53:39.022Z",
+      "auditor_id": "7b65d4c4-77f3-4e71-b4ab-a85b3511cb62",
+      "layer_id": "hartwell_v5_lu_pref_adm2",
+      "notes": "Round 2 verified: province-scoped matching resolved all 1400 homophones (Fuzhou Jiangxi 1233969 vs Fujian 746096, Ganzhou Fu 396933 vs Wei null, Lu Zhou Shanxi 678776 vs Sichuan 141120 vs Luzhou Fu 482492) and 1100 Fu/Lu Zhou 500 outliers.",
+      "png": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/JADE_adm2_1400.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:54:00.158Z",
+      "auditor_id": "7b65d4c4-77f3-4e71-b4ab-a85b3511cb62",
+      "layer_id": "ohm_east_asia_admin_adm1",
+      "notes": "Round 2 verified: 1600 ADM1 Shaanxi Sheng is now populated at 11.2M (16/35 divisions enumerated across Ming provinces) with clean boundaries alongside 1400 and 1900 ADM1.",
+      "png": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/JADE_adm1_1600.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:54:21.978Z",
+      "auditor_id": "7b65d4c4-77f3-4e71-b4ab-a85b3511cb62",
+      "layer_id": "gb_leiii_prc_twn_mng_adm1",
+      "notes": "Round 2 verified: 2024 ADM1 unified Hong Kong SAR, Macao SAR, and Taiwan Province (56 divisions, 0 nulls, pop 1442189027) and 1953 ADM1 sealed Alxa/Gansu/Inner Mongolia gap (54 divisions, 0 nulls).",
+      "png": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/JADE_adm1_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:54:42.867Z",
+      "auditor_id": "7b65d4c4-77f3-4e71-b4ab-a85b3511cb62",
+      "layer_id": "gb_leiii_prc_twn_mng_adm2",
+      "notes": "Round 2 verified: 1982-2024 ADM2 now includes Beijing, Tianjin, Shanghai, Chongqing (31.9M), HK, and Macao SARs (2024 pop 1438900052 across 711 raster units, only 2 Mongolia sums null) and 1912-1981 attestation aligned.",
+      "png": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm2/JADE_adm2_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:55:04.087Z",
+      "auditor_id": "7b65d4c4-77f3-4e71-b4ab-a85b3511cb62",
+      "layer_id": "leiii_prc_counties_adm3",
+      "notes": "Round 2 verified: 2024 ADM3 now enumerates all 106 Xinjiang 65xxxx counties and XPCC cities (2963 units, pop 1395104139, only 40 TW townships null) and Beijing ADM3 districts cleanly map parent_unit_name to Beijing.",
+      "png": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm3/qa_adm3_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:55:25.438Z",
+      "auditor_id": "7b65d4c4-77f3-4e71-b4ab-a85b3511cb62",
+      "layer_id": "svg_qin_han_jin_16k_nwei_sui_adm1",
+      "notes": "Round 2 verified: 100 CE ADM1 Jing Province is now populated at 6.3M (13/23 divisions enumerated) alongside crisp Han 195 BC and Sui 610 CE SVG georef blind blends.",
+      "png": "histmap/1.data_raw/population_regional/JADE/_shared/subadmin/qa_visuals/adm1/JADE_adm1_100.png",
+      "status": "PASS"
+    }
+  ],
+  "worker_conv_id": "b621927b-7a15-437e-a7c1-d7d754aaab17"
+}

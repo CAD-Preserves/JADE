@@ -1,0 +1,455 @@
+{
+  "stem": "republican_and_transitional_era",
+  "valid_pdfs": [
+    "forbes_1981_muslim_separatism_in_northwest_c.pdf",
+    "gao_2018_risen_from_chaos_the_development.pdf",
+    "harris_2012_the_post_office_and_state_format.pdf",
+    "hernandez_2021_agents_of_modernity_japanese_mexic.pdf",
+    "hou_yangfang_2001_zhongguo_renkou_shi_vol6.pdf",
+    "ivings_2014_colonial_settlement_and_migrator.pdf",
+    "ivings_2014_colonial_settlement_and_migrator.pdf",
+    "jupp_1995_birthplaces_of_the_australian_peop.pdf",
+    "lee_1997_the_modern_women_s_movement_in_tai.pdf",
+    "lepore_2019_chinese_women_in_the_early_twent.pdf",
+    "lin_2023_a_longitudinal_historical_populati.pdf",
+    "roellinghoff_2020_no_man_s_land_de_indigenization_.pdf",
+    "roellinghoff_2020_no_man_s_land_de_indigenization_.pdf",
+    "shih_2012_taiwan_and_ireland_in_comparativ.pdf",
+    "shuji_cao_the_population_history_of_china_1368_195.pdf",
+    "su_2012_on_the_tread_of_traditional_carpen.pdf",
+    "yeh_2011_territorialising_colonial_enviro.pdf",
+    "yeh_2011_territorialising_colonial_enviro.pdf"
+  ],
+  "bib_entries": [
+    {
+      "key": "Liu2004Differential",
+      "authors": "Shiyung Liu",
+      "title": "Differential mortality in colonial Taiwan (1895-1945)",
+      "journal": "Annales de Démographie Historique",
+      "year": "2004",
+      "doi": "10.3917/adh.107.0229",
+      "url": "https://doi.org/10.3917/adh.107.0229",
+      "has_pdf": false
+    },
+    {
+      "key": "Barclay2017Outcasts",
+      "authors": "Paul D. Barclay",
+      "title": "Outcasts of Empire: Japan’s Rule on Taiwan’s “Savage Border,” 1874–1945",
+      "journal": "University of California Press eBooks",
+      "year": "2017",
+      "doi": "10.1525/luminos.41",
+      "url": "https://doi.org/10.1525/luminos.41",
+      "has_pdf": false
+    },
+    {
+      "key": "Shepherd2011Maternal",
+      "authors": "John Robert Shepherd and Marloes Schoonheim and Chang Tian-yun and Jan Kok",
+      "title": "9. Maternal mortality in Taiwan and the Netherlands, 1850-1945",
+      "journal": "Amsterdam University Press eBooks",
+      "year": "2011",
+      "doi": "10.1017/9789048514687.010",
+      "url": "https://doi.org/10.1515/9789048514687-010",
+      "has_pdf": false
+    },
+    {
+      "key": "Yeh2011Territorialising",
+      "authors": "Er-Jian Yeh",
+      "title": "Territorialising Colonial Environments:A Comparison of Colonial Sciences on Land Demarcation in Japanese Taiwan and British Malaya",
+      "journal": "Durham e-Theses (Durham University)",
+      "year": "2011",
+      "doi": "",
+      "url": "https://etheses.durham.ac.uk/id/eprint/3199/1/Er-Jian_Yeh_Territorialising_Colonial_Environments_2011.pdf",
+      "has_pdf": true
+    },
+    {
+      "key": "Ivings2014Colonial",
+      "authors": "Steven Ivings",
+      "title": "Colonial settlement and migratory labour in Karafuto 1905-1941",
+      "journal": "London School of Economics and Political Science Theses Online (London School of Economics and Political Science)",
+      "year": "2014",
+      "doi": "",
+      "url": "https://researchonline.lse.ac.uk/id/eprint/132088/1/Ivings_Colonial_Settlement_and_Migratory.pdf",
+      "has_pdf": true
+    },
+    {
+      "key": "Su2012Tread",
+      "authors": "Pei-Chi Su and Shang-Chia Chiou and Takeyuki Okubo",
+      "title": "ON THE TREAD OF TRADITIONAL CARPENTERS FROM JAPAN DURING JAPANESE COLONIAL PERIOD IN CHIAYI CITY",
+      "journal": "Journal of Architecture and Planning (Transactions of AIJ)",
+      "year": "2012",
+      "doi": "10.3130/aija.77.2271",
+      "url": "https://doi.org/10.3130/aija.77.2271",
+      "has_pdf": true
+    },
+    {
+      "key": "Jupp1995Birthplaces",
+      "authors": "James Jupp and Barry York",
+      "title": "Birthplaces of the Australian people: colonial \\& commonwealth censuses, 1828-1991",
+      "journal": "ANU Open Research (Australian National University)",
+      "year": "1995",
+      "doi": "",
+      "url": "http://hdl.handle.net/1885/283881",
+      "has_pdf": true
+    },
+    {
+      "key": "Barrett1980Short",
+      "authors": "Richard Barrett",
+      "title": "Short-Term Trends in Bastardy in Taiwan",
+      "journal": "Journal of Family History",
+      "year": "1980",
+      "doi": "10.1177/036319908000500303",
+      "url": "https://hdl.handle.net/2027.42/68002",
+      "has_pdf": false
+    },
+    {
+      "key": "Roellinghoff2020Land",
+      "authors": "Michael Roellinghoff",
+      "title": "No Man’s Land: De-Indigenization and the Doctrine of Terra Nullius in the Japanese Colonization of Hokkaido, 1869-1905",
+      "journal": "TSpace (University of Toronto)",
+      "year": "2020",
+      "doi": "",
+      "url": "http://hdl.handle.net/1807/101073",
+      "has_pdf": true
+    },
+    {
+      "key": "Homei2022Science",
+      "authors": "Aya Homei",
+      "title": "Science for Governing Japan's Population",
+      "journal": "Cambridge University Press eBooks",
+      "year": "2022",
+      "doi": "10.1017/9781009186827",
+      "url": "https://doi.org/10.1017/9781009186827",
+      "has_pdf": false
+    },
+    {
+      "key": "Riswick2020Between",
+      "authors": "Tim Riswick",
+      "title": "Between Rivalry and Support: The Impact of Brothers and Sisters on Infant and Child Mortality in the Netherlands (1863-1910) and Taiwan (1906-1945)",
+      "journal": "Radboud Repository (Radboud University)",
+      "year": "2020",
+      "doi": "",
+      "url": "http://hdl.handle.net/2066/226528",
+      "has_pdf": false
+    },
+    {
+      "key": "Chuang2006Positive",
+      "authors": "Ying-Chang Chuang and Theo Engelen and Arthur P. Wolf",
+      "title": "Positive or Preventive? : Reproduction in Taiwan and the Netherlands, 1850-1940",
+      "journal": "Scholarly Publication",
+      "year": "2006",
+      "doi": "10.26530/oapen_353797",
+      "url": "https://doi.org/10.26530/oapen_353797",
+      "has_pdf": false
+    },
+    {
+      "key": "ChengYuan2005Negotiating",
+      "authors": "Liu, Cheng-Yuan",
+      "title": "Negotiating colonialism in a Taiwanese sugar town",
+      "journal": "ANU Open Research (Australian National University)",
+      "year": "2005",
+      "doi": "10.25911/5d76346775c50",
+      "url": "http://hdl.handle.net/1885/10976",
+      "has_pdf": false
+    },
+    {
+      "key": "Shih2012Taiwan",
+      "authors": "Fang‐Long Shih and John Scott",
+      "title": "Taiwan and Ireland in comparative perspective",
+      "journal": "London School of Economics and Political Science Research Online (London School of Economics and Political Science)",
+      "year": "2012",
+      "doi": "",
+      "url": "http://eprints.lse.ac.uk/50979/1/__libfile_REPOSITORY_Content_Taiwan%20Culture%20Research%20Programme_Taiwan%20in%20Comparative%20Perspective_Taiwan%20in%20Comparative%20Perspective_vol%204.pdf",
+      "has_pdf": false
+    },
+    {
+      "key": "Hernandez2021Agents",
+      "authors": "Miguel A. Quirarte Hernandez",
+      "title": "AGENTS OF MODERNITY: JAPANESE MEXICANS AND TRANSPACIFIC POLITICS, 1897-1945",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": "2021",
+      "doi": "10.5281/zenodo.4711566",
+      "url": "https://zenodo.org/record/4711567",
+      "has_pdf": true
+    },
+    {
+      "key": "Homei2022Population",
+      "authors": "Aya Homei",
+      "title": "Population Statistics: Between Building a Modern State and Governing Imperial Subjects",
+      "journal": "Cambridge University Press eBooks",
+      "year": "2022",
+      "doi": "10.1017/9781009186827.002",
+      "url": "https://doi.org/10.1017/9781009186827.002",
+      "has_pdf": false
+    },
+    {
+      "key": "Lee2020Taipei",
+      "authors": "Yeonkyung Lee",
+      "title": "Taipei and Seoul’s Modern Urbanization under Japanese Colonial Rule: A Comparative Study from the Present-Day Context",
+      "journal": "Sustainability",
+      "year": "2020",
+      "doi": "10.3390/su12114772",
+      "url": "http://dx.doi.org/10.3390/su12114772",
+      "has_pdf": false
+    },
+    {
+      "key": "Park2015Salient",
+      "authors": "Chunwoong Park",
+      "title": "Salient professionals, a silent profession: the rise, prominence, and marginalization of lawyers in Korea under Japan’s rule 1906-1945",
+      "journal": "Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)",
+      "year": "2015",
+      "doi": "",
+      "url": "http://hdl.handle.net/2142/88260",
+      "has_pdf": false
+    },
+    {
+      "key": "Booth2017Colonial",
+      "authors": "Anne Booth",
+      "title": "Colonial Legacies: Economic and Social Development in East and Southeast Asia",
+      "journal": "University of Hawaii Press eBooks",
+      "year": "2017",
+      "doi": "10.1515/9780824861926",
+      "url": "https://doi.org/10.1515/9780824861926",
+      "has_pdf": false
+    },
+    {
+      "key": "Grijp2015Gift",
+      "authors": "Paul van der Grijp",
+      "title": "The gift of Tsochen Mam: private donations to national museums in Taiwan",
+      "journal": "Museum and Society",
+      "year": "2015",
+      "doi": "10.29311/mas.v13i3.331",
+      "url": "https://doi.org/10.29311/mas.v13i3.331",
+      "has_pdf": false
+    },
+    {
+      "key": "Piel2013Family",
+      "authors": "L. Halliday Piel",
+      "title": "The Family State and Forced Youth Migrations in Wartime Japan (1937–1945)",
+      "journal": "Revue d’histoire de l’enfance « irrégulière »",
+      "year": "2013",
+      "doi": "10.3917/rhei.015.0147",
+      "url": "https://doi.org/10.4000/rhei.3506",
+      "has_pdf": false
+    },
+    {
+      "key": "Homei2022Policy",
+      "authors": "Aya Homei",
+      "title": "Policy Experts: Tackling Japan’s “Population Problems”",
+      "journal": "Cambridge University Press eBooks",
+      "year": "2022",
+      "doi": "10.1017/9781009186827.004",
+      "url": "https://doi.org/10.1017/9781009186827.004",
+      "has_pdf": false
+    },
+    {
+      "key": "Lee1997Modern",
+      "authors": "Pei-jung Lee",
+      "title": "The modern women's movement in Taiwan : the changing role of Taiwanese women in a conscious and collective struggle toward equality",
+      "journal": "Saint Mary's University Institutional Repository (Saint Mary's University)",
+      "year": "1997",
+      "doi": "",
+      "url": "http://library2.smu.ca/xmlui/handle/01/22723",
+      "has_pdf": true
+    },
+    {
+      "key": "Sen1994Proletarianization",
+      "authors": "Yow-Suen Sen",
+      "title": "The proletarianization process and the transformation of Taiwan's working class",
+      "journal": "ScholarSpace (University of Hawaii at Manoa)",
+      "year": "1994",
+      "doi": "",
+      "url": "http://hdl.handle.net/10125/10302",
+      "has_pdf": false
+    },
+    {
+      "key": "Lin2023Longitudinal",
+      "authors": "Chia‐Chi Lin and Shu-juo Chen and Ying-Chang Chuang and Wen-shan Yang and James Wilkerson and Ying‐Hui Hsieh",
+      "title": "A Longitudinal Historical Population Database in Asia.",
+      "journal": "Radboud University Press eBooks",
+      "year": "2023",
+      "doi": "10.2307/jj.6445824.8",
+      "url": "http://dx.doi.org/10.2307/jj.6445824.8",
+      "has_pdf": true
+    },
+    {
+      "key": "Z2026Mapping",
+      "authors": "Liang Z and Liang Z and Xie L and Liang K and Hu J and Chen S",
+      "title": "Mapping the diverse trajectories of intrinsic capacity and their key drivers in China's aging population",
+      "journal": "Frontiers in public health",
+      "year": "2026",
+      "doi": "10.3389/fpubh.2026.1923924",
+      "url": "https://doi.org/10.3389/fpubh.2026.1923924",
+      "has_pdf": false
+    },
+    {
+      "key": "Y2026Long",
+      "authors": "Xiong Y and Duan X and Zhu J and Huang J and Pan B and Shao W",
+      "title": "Long-term trends in metabolic profiles across Chinese birth cohorts: A real-world big data analysis",
+      "journal": "Clinical and translational medicine",
+      "year": "2026",
+      "doi": "10.1002/ctm2.70660",
+      "url": "https://doi.org/10.1002/ctm2.70660",
+      "has_pdf": false
+    },
+    {
+      "key": "P2026Social",
+      "authors": "Duric P and Rajcevic S and Djekic Malbasa J and Prokic D and Milosevic L",
+      "title": "Social Participation for Health and Health Care Workers' Self-Management: Lessons from Socialist Yugoslavia for Contemporary Health Systems-A Systematic Review",
+      "journal": "Healthcare (Basel, Switzerland)",
+      "year": "2026",
+      "doi": "10.3390/healthcare14182933",
+      "url": "https://doi.org/10.3390/healthcare14182933",
+      "has_pdf": false
+    },
+    {
+      "key": "SA2026Past",
+      "authors": "Silfverdal SA",
+      "title": "Past and Present Vaccinations in Sweden",
+      "journal": "Acta paediatrica (Oslo, Norway : 1992)",
+      "year": "2026",
+      "doi": "10.1111/apa.70698",
+      "url": "https://doi.org/10.1111/apa.70698",
+      "has_pdf": false
+    },
+    {
+      "key": "L2026Abortion",
+      "authors": "Slade L and Deussen A and Dodd J",
+      "title": "Abortion-A brief description of the evolution of methods",
+      "journal": "Acta obstetricia et gynecologica Scandinavica",
+      "year": "2026",
+      "doi": "10.1111/aogs.70282",
+      "url": "https://doi.org/10.1111/aogs.70282",
+      "has_pdf": false
+    },
+    {
+      "key": "GA2026Role",
+      "authors": "Eroshenko GA and Balykova AN and Konanov DN and Karapetyan LA and Kukleva LM and Naryshkina EA",
+      "title": "The Role of the Caspian, Aral and Balkhash Lakes in the Spread and Preservation of Yersinia pestis in Eastern Europe and Central Asia in the 20th and 21st Centuries",
+      "journal": "Pathogens (Basel, Switzerland)",
+      "year": "2026",
+      "doi": "10.3390/pathogens15060568",
+      "url": "https://doi.org/10.3390/pathogens15060568",
+      "has_pdf": false
+    },
+    {
+      "key": "Z2026Sedimentary",
+      "authors": "Zhao Z and Bao L and Ye M and Zhang N",
+      "title": "Sedimentary Records of Organic Matter and Organochlorine Pesticides in a Eutrophic Shallow Plateau Lake: Implications for Eutrophication-Driven Pollutant Remobilization",
+      "journal": "Toxics",
+      "year": "2026",
+      "doi": "10.3390/toxics14080694",
+      "url": "https://doi.org/10.3390/toxics14080694",
+      "has_pdf": false
+    },
+    {
+      "key": "TB2026Climate",
+      "authors": "Cumming TB and Surendra H and Leder K and Anders KL",
+      "title": "How climate change affects mosquito-borne infectious disease: The different trajectories of malaria and dengue",
+      "journal": "Science advances",
+      "year": "2026",
+      "doi": "10.1126/sciadv.aei0953",
+      "url": "https://doi.org/10.1126/sciadv.aei0953",
+      "has_pdf": false
+    },
+    {
+      "key": "HY2026Competing",
+      "authors": "Wang HY",
+      "title": "Competing with the colonial scalpel: 'Peaceful atoms' in Cold War Taiwan",
+      "journal": "Medical history",
+      "year": "2026",
+      "doi": "10.1017/mdh.2026.10070",
+      "url": "https://doi.org/10.1017/mdh.2026.10070",
+      "has_pdf": false
+    },
+    {
+      "key": "RA2026Human",
+      "authors": "Jenkin RA and Keay KA",
+      "title": "The human foundations of anatomy at The University of Sydney: One hundred and one years of body procurement",
+      "journal": "Anatomical sciences education",
+      "year": "2026",
+      "doi": "10.1002/ase.70282",
+      "url": "https://doi.org/10.1002/ase.70282",
+      "has_pdf": false
+    },
+    {
+      "key": "Forbes1981Muslim",
+      "authors": "Andrew D. W. Forbes",
+      "title": "Muslim separatism in Northwest China during the Republican period, 1911-1949.",
+      "journal": "White Rose eTheses Online (University of Leeds, The University of Sheffield, University of York)",
+      "year": "1981",
+      "doi": "",
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/6748/1/367495.pdf",
+      "has_pdf": true
+    },
+    {
+      "key": "Harris2012Post",
+      "authors": "Lane J. Harris",
+      "title": "The Post Office and state formation in modern China, 1896-1949",
+      "journal": "Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)",
+      "year": "2012",
+      "doi": "",
+      "url": "http://hdl.handle.net/2142/31970",
+      "has_pdf": true
+    },
+    {
+      "key": "Lepore2019Chinese",
+      "authors": "Remy Lepore",
+      "title": "Chinese Women in the Early Twentieth Century: Activists and Rebels",
+      "journal": "CU Scholar (University of Colorado Boulder)",
+      "year": "2019",
+      "doi": "",
+      "url": "https://scholar.colorado.edu/concern/undergraduate_honors_theses/8g84mn13q",
+      "has_pdf": true
+    },
+    {
+      "key": "Gao2018Risen",
+      "authors": "Pei Gao",
+      "title": "Risen from Chaos: The Development of Modern Education in China, 1905‐1948",
+      "journal": "Asia‐Pacific Economic History Review",
+      "year": "2018",
+      "doi": "10.1111/aehr.12156",
+      "url": "https://researchonline.lse.ac.uk/id/eprint/134130/1/Gao_Risen_from_Chaos.pdf",
+      "has_pdf": true
+    },
+    {
+      "key": "Yeh2011Territorialising_2",
+      "authors": "Er-Jian Yeh",
+      "title": "Territorialising Colonial Environments:A Comparison of Colonial Sciences on Land Demarcation in Japanese Taiwan and British Malaya",
+      "journal": "Durham e-Theses (Durham University)",
+      "year": "2011",
+      "doi": "",
+      "url": "https://etheses.durham.ac.uk/id/eprint/3199/1/Er-Jian_Yeh_Territorialising_Colonial_Environments_2011.pdf",
+      "has_pdf": true
+    },
+    {
+      "key": "Ivings2014Colonial_2",
+      "authors": "Steven Ivings",
+      "title": "Colonial settlement and migratory labour in Karafuto 1905-1941",
+      "journal": "London School of Economics and Political Science Theses Online (London School of Economics and Political Science)",
+      "year": "2014",
+      "doi": "",
+      "url": "https://researchonline.lse.ac.uk/id/eprint/132088/1/Ivings_Colonial_Settlement_and_Migratory.pdf",
+      "has_pdf": true
+    },
+    {
+      "key": "Roellinghoff2020Land_2",
+      "authors": "Michael Roellinghoff",
+      "title": "No Man’s Land: De-Indigenization and the Doctrine of Terra Nullius in the Japanese Colonization of Hokkaido, 1869-1905",
+      "journal": "TSpace (University of Toronto)",
+      "year": "2020",
+      "doi": "",
+      "url": "http://hdl.handle.net/1807/101073",
+      "has_pdf": true
+    },
+    {
+      "key": "Shih2012Taiwan_2",
+      "authors": "Fang‐Long Shih and John Scott",
+      "title": "Taiwan and Ireland in comparative perspective",
+      "journal": "London School of Economics and Political Science Research Online (London School of Economics and Political Science)",
+      "year": "2012",
+      "doi": "",
+      "url": "http://eprints.lse.ac.uk/50979/1/__libfile_REPOSITORY_Content_Taiwan%20Culture%20Research%20Programme_Taiwan%20in%20Comparative%20Perspective_Taiwan%20in%20Comparative%20Perspective_vol%204.pdf",
+      "has_pdf": true
+    }
+  ]
+}
